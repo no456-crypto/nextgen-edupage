@@ -43,7 +43,7 @@
   --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px -12px rgb(20 80 60 / 0.12);
   --shadow-glow: 0 20px 60px -20px rgb(20 80 60 / 0.35);
   --gradient-emerald: linear-gradient(135deg, oklch(0.42 0.12 160), oklch(0.32 0.10 165));
-  --gradient-cream: linear-gradient(180deg, oklch(0.985 0.012 95), oklch(0.965 0.022 90));
+  --gradient-cream: linear-gradient(180deg, oklch(0.955 0.022 85), oklch(0.925 0.032 82));
 
   --animate-fade-in: fade-in 0.6s ease-out both;
   --animate-fade-up: fade-up 0.7s cubic-bezier(0.22,1,0.36,1) both;
@@ -71,9 +71,9 @@
 :root {
   --radius: 0.875rem;
 
-  /* Cream / ivory background */
-  --background: oklch(0.985 0.012 95);
-  --cream: oklch(0.965 0.022 90);
+  /* Warm beige background */
+  --background: oklch(0.955 0.022 85);
+  --cream: oklch(0.935 0.030 82);
   --foreground: oklch(0.22 0.025 160);
   --ink: oklch(0.18 0.020 160);
 
