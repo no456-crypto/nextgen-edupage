@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose, ProseLayout, CalloutCard } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/academics/senior-secondary")({
-  head: () => ({ meta: [{ title: "Senior Secondary (XI–XII) — St. Aurelia" }] }),
+  head: () => ({ meta: [{ title: "Senior Secondary (XI–XII) — Saint Mary's" }] }),
   component: () => (
     <SimplePage eyebrow="Academics" title="Senior Secondary · Classes XI & XII" breadcrumbs={[{ label: "Academics", to: "/academics" }, { label: "Senior Secondary" }]}>
       <ProseLayout sidebar={<CalloutCard title="Streams & combinations" items={["Science (PCM, PCB, PCMB)", "Commerce (with/without Maths)", "Humanities (with Economics, Psychology, Pol. Science)", "Optional 5th: CS, PE, Fine Art, Music"]} />}>

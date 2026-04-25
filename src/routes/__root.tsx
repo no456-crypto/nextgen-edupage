@@ -27,13 +27,13 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "St. Aurelia International School — Hisar, Haryana" },
+      { title: "Saint Mary's School — Hisar, Haryana" },
       {
         name: "description",
         content:
-          "St. Aurelia International School, Hisar — a CBSE co‑educational institution nurturing curious minds, compassionate hearts and confident leaders since 1998.",
+          "Saint Mary's School, Hisar — a CBSE co‑educational institution nurturing curious minds, compassionate hearts and confident leaders since 1998.",
       },
-      { property: "og:title", content: "St. Aurelia International School" },
+      { property: "og:title", content: "Saint Mary's School" },
       { property: "og:description", content: "Modern, value‑driven CBSE school in Hisar, Haryana." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

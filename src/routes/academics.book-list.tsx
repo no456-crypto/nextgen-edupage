@@ -9,7 +9,7 @@ const lists = [
 ];
 
 export const Route = createFileRoute("/academics/book-list")({
-  head: () => ({ meta: [{ title: "Book List 2025–26 — St. Aurelia" }] }),
+  head: () => ({ meta: [{ title: "Book List 2025–26 — Saint Mary's" }] }),
   component: () => (
     <SimplePage eyebrow="Academics" title="Book List · 2025–26" description="Class‑wise booklists for the upcoming session. Download the PDF for your child's grade." breadcrumbs={[{ label: "Academics", to: "/academics" }, { label: "Book List" }]}>
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">

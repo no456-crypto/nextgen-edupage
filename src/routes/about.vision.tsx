@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose, ProseLayout, CalloutCard } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/about/vision")({
-  head: () => ({ meta: [{ title: "Vision & Mission — St. Aurelia" }, { name: "description", content: "Our vision, mission and the values that guide every classroom." }] }),
+  head: () => ({ meta: [{ title: "Vision & Mission — Saint Mary's" }, { name: "description", content: "Our vision, mission and the values that guide every classroom." }] }),
   component: () => (
     <SimplePage
       eyebrow="About"

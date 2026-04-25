@@ -14,7 +14,7 @@ const members = [
 ];
 
 export const Route = createFileRoute("/about/management")({
-  head: () => ({ meta: [{ title: "School Management — St. Aurelia" }] }),
+  head: () => ({ meta: [{ title: "School Management — Saint Mary's" }] }),
   component: () => (
     <SimplePage eyebrow="About" title="School Management Committee" description="Our governing body brings together educators, parents and professionals committed to the long‑term flourishing of the school." breadcrumbs={[{ label: "About", to: "/about" }, { label: "Management" }]}>
       <GridList

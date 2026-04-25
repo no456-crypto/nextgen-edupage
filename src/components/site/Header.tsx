@@ -104,7 +104,7 @@ export function Header() {
               <GraduationCap className="h-5 w-5 text-primary-foreground" />
             </div>
             <div className="leading-tight">
-              <div className="font-display text-lg tracking-tight">St. Aurelia</div>
+              <div className="font-display text-lg tracking-tight">Saint Mary's</div>
               <div className="text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
                 International School
               </div>

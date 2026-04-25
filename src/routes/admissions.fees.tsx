@@ -12,7 +12,7 @@ const fees = [
 ];
 
 export const Route = createFileRoute("/admissions/fees")({
-  head: () => ({ meta: [{ title: "Fee Structure 2025–26 — St. Aurelia" }] }),
+  head: () => ({ meta: [{ title: "Fee Structure 2025–26 — Saint Mary's" }] }),
   component: () => (
     <SimplePage eyebrow="Admissions" title="Fee Structure · 2025–26" description="Fees listed in Indian Rupees. One‑time admission fee of ₹25,000 is payable at enrolment." breadcrumbs={[{ label: "Admissions" }, { label: "Fee Structure" }]}>
       <div className="overflow-x-auto rounded-2xl border border-border bg-card">
@@ -34,7 +34,7 @@ export const Route = createFileRoute("/admissions/fees")({
           </tbody>
         </table>
       </div>
-      <p className="mt-6 text-sm text-muted-foreground max-w-3xl">Transport, meals and uniform charges are billed separately. A 5% sibling concession applies. Sibling‑of‑alumni concessions and merit scholarships are available — please write to <a className="text-primary underline" href="mailto:admissions@staurelia.edu.in">admissions@staurelia.edu.in</a>.</p>
+      <p className="mt-6 text-sm text-muted-foreground max-w-3xl">Transport, meals and uniform charges are billed separately. A 5% sibling concession applies. Sibling‑of‑alumni concessions and merit scholarships are available — please write to <a className="text-primary underline" href="mailto:admissions@saintmarys.edu.in">admissions@saintmarys.edu.in</a>.</p>
     </SimplePage>
   ),
 });

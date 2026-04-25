@@ -13,7 +13,7 @@ export function Footer() {
                 <GraduationCap className="h-5 w-5 text-primary-foreground" />
               </div>
               <div>
-                <div className="font-display text-xl text-cream">St. Aurelia</div>
+                <div className="font-display text-xl text-cream">Saint Mary's</div>
                 <div className="text-[10px] uppercase tracking-[0.2em] text-cream/60">
                   International School
                 </div>
@@ -73,7 +73,7 @@ export function Footer() {
               </li>
               <li className="flex gap-3">
                 <Mail className="h-4 w-4 mt-0.5 text-gold shrink-0" />
-                <span>info@staurelia.edu.in</span>
+                <span>info@saintmarys.edu.in</span>
               </li>
             </ul>
             <div className="mt-6 rounded-xl bg-cream/5 border border-cream/10 p-4">
@@ -84,7 +84,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 pt-6 border-t border-cream/10 flex flex-col sm:flex-row justify-between gap-3 text-xs text-cream/50">
-          <div>© {new Date().getFullYear()} St. Aurelia International School. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} Saint Mary's School. All rights reserved.</div>
           <div className="flex gap-5">
             <Link to="/disclosure" className="hover:text-gold">Mandatory Disclosure</Link>
             <a href="#" className="hover:text-gold">Privacy</a>
