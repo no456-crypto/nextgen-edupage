@@ -33,10 +33,15 @@ export const Route = createRootRoute({
         content:
           "Saint Mary's School, Hisar — a CBSE co‑educational institution nurturing curious minds, compassionate hearts and confident leaders since 1998.",
       },
-      { property: "og:title", content: "Saint Mary's School" },
-      { property: "og:description", content: "Modern, value‑driven CBSE school in Hisar, Haryana." },
+      { property: "og:title", content: "Saint Mary's School — Hisar, Haryana" },
+      { property: "og:description", content: "NextGen School Portal is a modern, engaging school website platform." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Saint Mary's School — Hisar, Haryana" },
+      { name: "description", content: "NextGen School Portal is a modern, engaging school website platform." },
+      { name: "twitter:description", content: "NextGen School Portal is a modern, engaging school website platform." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/3c0057c1-04bf-4306-acf4-e9814d3131c8/id-preview-23bd6295--a226d5ed-4d9b-42bd-9fe2-1318637bc152.lovable.app-1777111331112.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/3c0057c1-04bf-4306-acf4-e9814d3131c8/id-preview-23bd6295--a226d5ed-4d9b-42bd-9fe2-1318637bc152.lovable.app-1777111331112.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
