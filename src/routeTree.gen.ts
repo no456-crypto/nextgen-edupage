@@ -10,33 +10,154 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutIndexRouteImport } from './routes/about.index'
+import { Route as AboutVisionRouteImport } from './routes/about.vision'
+import { Route as AboutPrincipalRouteImport } from './routes/about.principal'
+import { Route as AboutManagementRouteImport } from './routes/about.management'
+import { Route as AboutExcellenceRouteImport } from './routes/about.excellence'
+import { Route as AboutDirectorRouteImport } from './routes/about.director'
+import { Route as AboutChairmanRouteImport } from './routes/about.chairman'
+import { Route as AboutAnnualReportRouteImport } from './routes/about.annual-report'
+import { Route as AboutAimsRouteImport } from './routes/about.aims'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutIndexRoute = AboutIndexRouteImport.update({
+  id: '/about/',
+  path: '/about/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutVisionRoute = AboutVisionRouteImport.update({
+  id: '/about/vision',
+  path: '/about/vision',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutPrincipalRoute = AboutPrincipalRouteImport.update({
+  id: '/about/principal',
+  path: '/about/principal',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutManagementRoute = AboutManagementRouteImport.update({
+  id: '/about/management',
+  path: '/about/management',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutExcellenceRoute = AboutExcellenceRouteImport.update({
+  id: '/about/excellence',
+  path: '/about/excellence',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutDirectorRoute = AboutDirectorRouteImport.update({
+  id: '/about/director',
+  path: '/about/director',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutChairmanRoute = AboutChairmanRouteImport.update({
+  id: '/about/chairman',
+  path: '/about/chairman',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutAnnualReportRoute = AboutAnnualReportRouteImport.update({
+  id: '/about/annual-report',
+  path: '/about/annual-report',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutAimsRoute = AboutAimsRouteImport.update({
+  id: '/about/aims',
+  path: '/about/aims',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about/aims': typeof AboutAimsRoute
+  '/about/annual-report': typeof AboutAnnualReportRoute
+  '/about/chairman': typeof AboutChairmanRoute
+  '/about/director': typeof AboutDirectorRoute
+  '/about/excellence': typeof AboutExcellenceRoute
+  '/about/management': typeof AboutManagementRoute
+  '/about/principal': typeof AboutPrincipalRoute
+  '/about/vision': typeof AboutVisionRoute
+  '/about/': typeof AboutIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about/aims': typeof AboutAimsRoute
+  '/about/annual-report': typeof AboutAnnualReportRoute
+  '/about/chairman': typeof AboutChairmanRoute
+  '/about/director': typeof AboutDirectorRoute
+  '/about/excellence': typeof AboutExcellenceRoute
+  '/about/management': typeof AboutManagementRoute
+  '/about/principal': typeof AboutPrincipalRoute
+  '/about/vision': typeof AboutVisionRoute
+  '/about': typeof AboutIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about/aims': typeof AboutAimsRoute
+  '/about/annual-report': typeof AboutAnnualReportRoute
+  '/about/chairman': typeof AboutChairmanRoute
+  '/about/director': typeof AboutDirectorRoute
+  '/about/excellence': typeof AboutExcellenceRoute
+  '/about/management': typeof AboutManagementRoute
+  '/about/principal': typeof AboutPrincipalRoute
+  '/about/vision': typeof AboutVisionRoute
+  '/about/': typeof AboutIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about/aims'
+    | '/about/annual-report'
+    | '/about/chairman'
+    | '/about/director'
+    | '/about/excellence'
+    | '/about/management'
+    | '/about/principal'
+    | '/about/vision'
+    | '/about/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about/aims'
+    | '/about/annual-report'
+    | '/about/chairman'
+    | '/about/director'
+    | '/about/excellence'
+    | '/about/management'
+    | '/about/principal'
+    | '/about/vision'
+    | '/about'
+  id:
+    | '__root__'
+    | '/'
+    | '/about/aims'
+    | '/about/annual-report'
+    | '/about/chairman'
+    | '/about/director'
+    | '/about/excellence'
+    | '/about/management'
+    | '/about/principal'
+    | '/about/vision'
+    | '/about/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutAimsRoute: typeof AboutAimsRoute
+  AboutAnnualReportRoute: typeof AboutAnnualReportRoute
+  AboutChairmanRoute: typeof AboutChairmanRoute
+  AboutDirectorRoute: typeof AboutDirectorRoute
+  AboutExcellenceRoute: typeof AboutExcellenceRoute
+  AboutManagementRoute: typeof AboutManagementRoute
+  AboutPrincipalRoute: typeof AboutPrincipalRoute
+  AboutVisionRoute: typeof AboutVisionRoute
+  AboutIndexRoute: typeof AboutIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +169,83 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about/': {
+      id: '/about/'
+      path: '/about'
+      fullPath: '/about/'
+      preLoaderRoute: typeof AboutIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/vision': {
+      id: '/about/vision'
+      path: '/about/vision'
+      fullPath: '/about/vision'
+      preLoaderRoute: typeof AboutVisionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/principal': {
+      id: '/about/principal'
+      path: '/about/principal'
+      fullPath: '/about/principal'
+      preLoaderRoute: typeof AboutPrincipalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/management': {
+      id: '/about/management'
+      path: '/about/management'
+      fullPath: '/about/management'
+      preLoaderRoute: typeof AboutManagementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/excellence': {
+      id: '/about/excellence'
+      path: '/about/excellence'
+      fullPath: '/about/excellence'
+      preLoaderRoute: typeof AboutExcellenceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/director': {
+      id: '/about/director'
+      path: '/about/director'
+      fullPath: '/about/director'
+      preLoaderRoute: typeof AboutDirectorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/chairman': {
+      id: '/about/chairman'
+      path: '/about/chairman'
+      fullPath: '/about/chairman'
+      preLoaderRoute: typeof AboutChairmanRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/annual-report': {
+      id: '/about/annual-report'
+      path: '/about/annual-report'
+      fullPath: '/about/annual-report'
+      preLoaderRoute: typeof AboutAnnualReportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/aims': {
+      id: '/about/aims'
+      path: '/about/aims'
+      fullPath: '/about/aims'
+      preLoaderRoute: typeof AboutAimsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutAimsRoute: AboutAimsRoute,
+  AboutAnnualReportRoute: AboutAnnualReportRoute,
+  AboutChairmanRoute: AboutChairmanRoute,
+  AboutDirectorRoute: AboutDirectorRoute,
+  AboutExcellenceRoute: AboutExcellenceRoute,
+  AboutManagementRoute: AboutManagementRoute,
+  AboutPrincipalRoute: AboutPrincipalRoute,
+  AboutVisionRoute: AboutVisionRoute,
+  AboutIndexRoute: AboutIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

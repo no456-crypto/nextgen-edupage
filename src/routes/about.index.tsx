@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, ProseLayout, Prose, CalloutCard, Stat } from "@/components/site/SimplePage";
 
-export const Route = createFileRoute("/about")({
+export const Route = createFileRoute("/about/")({
   head: () => ({
     meta: [
       { title: "About Us — St. Aurelia International School" },
