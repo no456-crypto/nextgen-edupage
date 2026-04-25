@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, PersonCard } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/about/director")({
-  head: () => ({ meta: [{ title: "Director's Message — St. Aurelia" }] }),
+  head: () => ({ meta: [{ title: "Director's Message — Saint Mary's" }] }),
   component: () => (
     <SimplePage eyebrow="Leadership" title="Director's Message" breadcrumbs={[{ label: "About", to: "/about" }, { label: "Directors" }]}>
       <div className="grid lg:grid-cols-2 gap-6">

@@ -17,13 +17,13 @@ import culturalImg from "@/assets/cultural.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "St. Aurelia International School — Hisar | CBSE Co‑Ed" },
+      { title: "Saint Mary's School — Hisar | CBSE Co‑Ed" },
       {
         name: "description",
         content:
           "A modern CBSE co‑educational school in Hisar nurturing curiosity, character and leadership. Admissions open for 2025–26. Apply online today.",
       },
-      { property: "og:title", content: "St. Aurelia International School — Hisar" },
+      { property: "og:title", content: "Saint Mary's School — Hisar" },
       { property: "og:description", content: "Where curious minds grow into confident leaders." },
       { property: "og:image", content: heroImg },
     ],
@@ -35,7 +35,7 @@ const announcements = [
   "Admissions open for Session 2025–26 — Apply online today",
   "Annual Sports Meet · 14–16 December 2025",
   "Class XII Pre‑Board Date Sheet released",
-  "St. Aurelia ranked among Top 10 schools in Haryana — EducationWorld 2024",
+  "Saint Mary's ranked among Top 10 schools in Haryana — EducationWorld 2024",
   "Inter‑school Robotics Championship · 22 January 2026",
 ];
 
@@ -83,7 +83,7 @@ function Home() {
               <div className="relative aspect-[4/5] lg:aspect-[5/6] rounded-3xl overflow-hidden shadow-glow">
                 <img
                   src={heroImg}
-                  alt="St. Aurelia campus at golden hour"
+                  alt="Saint Mary's campus at golden hour"
                   width={1920}
                   height={1080}
                   className="absolute inset-0 h-full w-full object-cover"
@@ -136,7 +136,7 @@ function Home() {
             <FeatureCard icon={FileText} title="Important Information" description="Admission procedure, fee structure, transfer certificate and policies." to="/admissions/procedure" />
             <FeatureCard icon={Calendar} title="Exam Date Sheet" description="Latest examination schedules for Pre‑Board, Term and Annual exams." to="/date-sheet" />
             <FeatureCard icon={Trophy} title="Results" description="Board and class‑wise result publications, toppers and pass percentages." to="/results" />
-            <FeatureCard icon={GraduationCap} title="Apply for Admission" description="Begin your child's St. Aurelia journey — fill the online application." to="/admissions/apply" />
+            <FeatureCard icon={GraduationCap} title="Apply for Admission" description="Begin your child's Saint Mary's journey — fill the online application." to="/admissions/apply" />
           </div>
         </div>
       </section>
@@ -147,7 +147,7 @@ function Home() {
           <div className="grid lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-5">
               <SectionTitle
-                eyebrow="Why St. Aurelia"
+                eyebrow="Why Saint Mary's"
                 title="A school designed around how children actually learn."
                 description="We blend academic rigour with creativity, character and care — so every learner finds their path."
               />
@@ -254,7 +254,7 @@ function Home() {
             <div className="relative">
               <div className="text-xs uppercase tracking-[0.2em] text-gold mb-4">From the Principal</div>
               <p className="font-display text-2xl md:text-3xl lg:text-4xl leading-snug text-balance max-w-3xl">
-                "Education is not the filling of a pail, but the lighting of a fire. At St. Aurelia, we tend that fire — patiently, joyfully — every single day."
+                "Education is not the filling of a pail, but the lighting of a fire. At Saint Mary's, we tend that fire — patiently, joyfully — every single day."
               </p>
               <div className="mt-8 flex items-center gap-4">
                 <div className="h-12 w-12 rounded-full bg-cream/20 grid place-items-center font-display text-lg">
@@ -262,7 +262,7 @@ function Home() {
                 </div>
                 <div>
                   <div className="font-medium">Dr. Anjali Sharma</div>
-                  <div className="text-sm text-cream/70">Principal · St. Aurelia International School</div>
+                  <div className="text-sm text-cream/70">Principal · Saint Mary's School</div>
                 </div>
                 <Link to="/about/principal" className="ml-auto inline-flex items-center gap-1.5 text-sm font-medium text-gold hover:underline">
                   Read full message <ArrowRight className="h-4 w-4" />
@@ -278,7 +278,7 @@ function Home() {
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-10 items-center rounded-3xl border border-border bg-card p-8 lg:p-14 shadow-soft">
             <div>
-              <SectionTitle eyebrow="Admissions Open" title="Begin your child's St. Aurelia journey." description="Applications for Pre‑Nursery to Class XI are now open for the 2025–26 session." />
+              <SectionTitle eyebrow="Admissions Open" title="Begin your child's Saint Mary's journey." description="Applications for Pre‑Nursery to Class XI are now open for the 2025–26 session." />
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link to="/admissions/apply" className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow">
                   Apply Online <ArrowRight className="h-4 w-4" />

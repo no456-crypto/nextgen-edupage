@@ -13,7 +13,7 @@ const faqs = [
 ];
 
 export const Route = createFileRoute("/admissions/faqs")({
-  head: () => ({ meta: [{ title: "Admission FAQs — St. Aurelia" }] }),
+  head: () => ({ meta: [{ title: "Admission FAQs — Saint Mary's" }] }),
   component: () => (
     <SimplePage eyebrow="Admissions" title="Frequently Asked Questions" breadcrumbs={[{ label: "Admissions" }, { label: "FAQs" }]}>
       <div className="space-y-3 max-w-3xl">

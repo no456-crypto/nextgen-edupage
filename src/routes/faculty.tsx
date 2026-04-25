@@ -63,7 +63,7 @@ const groups = [
 export const Route = createFileRoute("/faculty")({
   head: () => ({
     meta: [
-      { title: "Our Faculty — St. Aurelia International School" },
+      { title: "Our Faculty — Saint Mary's School" },
       { name: "description", content: "180+ qualified teachers and educators across Administration, PGT, TGT, PRT, PET and counselling." },
     ],
   }),

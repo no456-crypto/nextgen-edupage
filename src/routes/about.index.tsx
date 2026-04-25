@@ -4,17 +4,17 @@ import { SimplePage, ProseLayout, Prose, CalloutCard, Stat } from "@/components/
 export const Route = createFileRoute("/about/")({
   head: () => ({
     meta: [
-      { title: "About Us — St. Aurelia International School" },
-      { name: "description", content: "Founded in 1998, St. Aurelia is a CBSE co‑educational school in Hisar known for academic excellence, inclusive culture and character formation." },
-      { property: "og:title", content: "About St. Aurelia International School" },
-      { property: "og:description", content: "Our story, philosophy, and the people who make St. Aurelia." },
+      { title: "About Us — Saint Mary's School" },
+      { name: "description", content: "Founded in 1998, Saint Mary's is a CBSE co‑educational school in Hisar known for academic excellence, inclusive culture and character formation." },
+      { property: "og:title", content: "About Saint Mary's School" },
+      { property: "og:description", content: "Our story, philosophy, and the people who make Saint Mary's." },
     ],
   }),
   component: () => (
     <SimplePage
       eyebrow="About"
       title="A school built on heart, rigour and imagination."
-      description="Founded in 1998 by educators who believed schools should feel like homes, St. Aurelia has grown into one of Hisar's most respected institutions — without losing the warmth that defined its first year."
+      description="Founded in 1998 by educators who believed schools should feel like homes, Saint Mary's has grown into one of Hisar's most respected institutions — without losing the warmth that defined its first year."
       breadcrumbs={[{ label: "Home", to: "/" }, { label: "About" }]}
     >
       <ProseLayout
@@ -36,7 +36,7 @@ export const Route = createFileRoute("/about/")({
         }
       >
         <Prose>
-          <p>St. Aurelia International School began with 87 students in three rented rooms on Civil Lines Road. Twenty‑seven years later, we welcome more than 2,400 students across Pre‑Nursery to Class XII on a 22‑acre purpose‑built campus.</p>
+          <p>Saint Mary's School began with 87 students in three rented rooms on Civil Lines Road. Twenty‑seven years later, we welcome more than 2,400 students across Pre‑Nursery to Class XII on a 22‑acre purpose‑built campus.</p>
           <h2>What hasn't changed</h2>
           <p>Our founders insisted on three things from day one: that every child should be known by name, that the arts and sciences belong on the same timetable, and that learning should feel like joy. Every classroom you visit today is still measured against those three commitments.</p>
           <h2>Affiliations & Recognition</h2>

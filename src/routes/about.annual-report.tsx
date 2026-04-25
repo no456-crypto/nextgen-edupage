@@ -10,7 +10,7 @@ const reports = [
 ];
 
 export const Route = createFileRoute("/about/annual-report")({
-  head: () => ({ meta: [{ title: "Annual Reports — St. Aurelia" }] }),
+  head: () => ({ meta: [{ title: "Annual Reports — Saint Mary's" }] }),
   component: () => (
     <SimplePage eyebrow="About" title="Annual Reports" description="A transparent yearly account of academics, finances, infrastructure and student life." breadcrumbs={[{ label: "About", to: "/about" }, { label: "Annual Report" }]}>
       <div className="grid sm:grid-cols-2 gap-5">

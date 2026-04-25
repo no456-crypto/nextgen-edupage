@@ -3,7 +3,7 @@ import { SimplePage, IconTile } from "@/components/site/SimplePage";
 import { BookOpen, Brain, Microscope, Globe2, Compass, Library, ArrowRight } from "lucide-react";
 
 export const Route = createFileRoute("/academics/")({
-  head: () => ({ meta: [{ title: "Academics — St. Aurelia" }, { name: "description", content: "Pre‑Nursery to Class XII CBSE curriculum, taught through inquiry, projects and lots of conversation." }] }),
+  head: () => ({ meta: [{ title: "Academics — Saint Mary's" }, { name: "description", content: "Pre‑Nursery to Class XII CBSE curriculum, taught through inquiry, projects and lots of conversation." }] }),
   component: () => (
     <SimplePage eyebrow="Academics" title="A curriculum that makes thinking visible." description="We follow the CBSE framework — and we treat it as a starting point, not a ceiling." breadcrumbs={[{ label: "Home", to: "/" }, { label: "Academics" }]}>
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">

@@ -18,7 +18,7 @@ const schema = z.object({
 });
 
 export const Route = createFileRoute("/admissions/apply")({
-  head: () => ({ meta: [{ title: "Apply Online — St. Aurelia Admissions" }, { name: "description", content: "Submit your child's online admission application for the 2025–26 session." }] }),
+  head: () => ({ meta: [{ title: "Apply Online — Saint Mary's Admissions" }, { name: "description", content: "Submit your child's online admission application for the 2025–26 session." }] }),
   component: ApplyPage,
 });
 
