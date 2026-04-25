@@ -44,65 +44,52 @@ function Home() {
     <SiteLayout>
       {/* HERO */}
       <section className="relative pt-24 lg:pt-28 overflow-hidden">
-        <div className="mx-auto max-w-7xl px-4 lg:px-8 pt-12 lg:pt-16 pb-16 lg:pb-24">
-          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            <div className="lg:col-span-6 relative z-10">
-              <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary-soft/60 px-3 py-1 text-xs uppercase tracking-[0.18em] text-primary mb-6 animate-fade-in">
-                <Sparkles className="h-3 w-3" /> Admissions 2025–26 Open
-              </div>
-              <h1 className="font-display text-5xl md:text-6xl lg:text-7xl leading-[1.05] text-balance animate-fade-up">
-                Where curious minds grow into <em className="text-primary not-italic">confident</em> leaders.
-              </h1>
-              <p className="mt-6 text-lg text-muted-foreground max-w-xl text-pretty animate-fade-up" style={{ animationDelay: "0.1s" }}>
-                A CBSE‑affiliated co‑educational institution in Hisar where rigorous academics, the arts, sport and service shape every child for life beyond school.
-              </p>
-              <div className="mt-8 flex flex-wrap gap-3 animate-fade-up" style={{ animationDelay: "0.2s" }}>
-                <Link to="/admissions/apply" className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow">
-                  Apply Online <ArrowRight className="h-4 w-4" />
-                </Link>
-                <Link to="/about" className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3 text-sm font-medium hover:border-primary hover:text-primary transition-colors">
-                  Discover the School
-                </Link>
-              </div>
-
-              <dl className="mt-12 grid grid-cols-3 gap-6 max-w-lg animate-fade-up" style={{ animationDelay: "0.3s" }}>
-                {[
-                  { v: "27+", l: "Years of excellence" },
-                  { v: "2,400", l: "Students" },
-                  { v: "180+", l: "Faculty members" },
-                ].map((s) => (
-                  <div key={s.l}>
-                    <dt className="font-display text-3xl text-primary">{s.v}</dt>
-                    <dd className="text-xs text-muted-foreground mt-1">{s.l}</dd>
-                  </div>
-                ))}
-              </dl>
+        <div className="mx-auto max-w-7xl px-4 lg:px-8 pt-12 lg:pt-16 pb-10 lg:pb-12">
+          <div className="max-w-3xl relative z-10">
+            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary-soft/60 px-3 py-1 text-xs uppercase tracking-[0.18em] text-primary mb-6 animate-fade-in">
+              <Sparkles className="h-3 w-3" /> Admissions 2025–26 Open
+            </div>
+            <h1 className="font-display text-5xl md:text-6xl lg:text-7xl leading-[1.05] text-balance animate-fade-up">
+              Where curious minds grow into <em className="text-primary not-italic">confident</em> leaders.
+            </h1>
+            <p className="mt-6 text-lg text-muted-foreground max-w-2xl text-pretty animate-fade-up" style={{ animationDelay: "0.1s" }}>
+              A CBSE‑affiliated co‑educational institution in Hisar where rigorous academics, the arts, sport and service shape every child for life beyond school.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3 animate-fade-up" style={{ animationDelay: "0.2s" }}>
+              <Link to="/admissions/apply" className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow">
+                Apply Online <ArrowRight className="h-4 w-4" />
+              </Link>
+              <Link to="/about" className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3 text-sm font-medium hover:border-primary hover:text-primary transition-colors">
+                Discover the School
+              </Link>
             </div>
 
-            <div className="lg:col-span-6 relative">
-              <div className="relative aspect-[4/3] lg:aspect-[5/4] rounded-3xl overflow-hidden shadow-glow bg-ink">
-                <img
-                  src={heroImg}
-                  alt="Saint Mary's School campus building"
-                  width={1920}
-                  height={1080}
-                  className="absolute inset-0 h-full w-full object-cover object-center"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/10 to-transparent" />
-                <div className="absolute bottom-6 left-6 right-6 text-cream">
-                  <div className="text-xs uppercase tracking-[0.2em] text-gold mb-2">Our Campus</div>
-                  <div className="font-display text-2xl">Tosham Road, Hisar</div>
+            <dl className="mt-12 grid grid-cols-3 gap-6 max-w-xl animate-fade-up" style={{ animationDelay: "0.3s" }}>
+              {[
+                { v: "27+", l: "Years of excellence" },
+                { v: "2,400", l: "Students" },
+                { v: "180+", l: "Faculty members" },
+              ].map((s) => (
+                <div key={s.l}>
+                  <dt className="font-display text-3xl text-primary">{s.v}</dt>
+                  <dd className="text-xs text-muted-foreground mt-1">{s.l}</dd>
                 </div>
-              </div>
-              <div className="hidden lg:block absolute -bottom-8 -left-8 rounded-2xl bg-card border border-border shadow-glow p-5 max-w-[220px] animate-scale-in" style={{ animationDelay: "0.5s" }}>
-                <div className="flex items-center gap-2 text-gold mb-2">
-                  {[...Array(5)].map((_, i) => <span key={i} className="text-xs">★</span>)}
-                </div>
-                <div className="text-sm font-medium">Top 10 in Haryana</div>
-                <div className="text-xs text-muted-foreground mt-0.5">EducationWorld India 2024</div>
-              </div>
-              <div className="absolute -z-10 -top-10 -right-10 h-72 w-72 rounded-full bg-gold/20 blur-3xl" />
-              <div className="absolute -z-10 -bottom-10 left-1/3 h-72 w-72 rounded-full bg-primary/20 blur-3xl" />
+              ))}
+            </dl>
+          </div>
+        </div>
+
+        {/* Full-width panoramic campus image */}
+        <div className="mx-auto max-w-[1600px] px-4 lg:px-8 pb-16 lg:pb-20">
+          <div className="relative rounded-3xl overflow-hidden shadow-glow bg-ink">
+            <img
+              src={heroImg}
+              alt="Saint Mary's School campus building, Tosham Road, Hisar"
+              className="block w-full h-auto"
+            />
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/80 via-ink/30 to-transparent p-6 lg:p-10">
+              <div className="text-xs uppercase tracking-[0.2em] text-gold mb-2">Our Campus</div>
+              <div className="font-display text-2xl lg:text-3xl text-cream">Tosham Road, Hisar</div>
             </div>
           </div>
         </div>
