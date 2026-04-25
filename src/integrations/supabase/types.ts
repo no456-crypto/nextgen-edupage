@@ -14,7 +14,114 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      admissions: {
+        Row: {
+          address: string | null
+          class_applying: string
+          created_at: string
+          date_of_birth: string
+          id: string
+          notes: string | null
+          parent_email: string
+          parent_name: string
+          parent_phone: string
+          previous_school: string | null
+          student_name: string
+        }
+        Insert: {
+          address?: string | null
+          class_applying: string
+          created_at?: string
+          date_of_birth: string
+          id?: string
+          notes?: string | null
+          parent_email: string
+          parent_name: string
+          parent_phone: string
+          previous_school?: string | null
+          student_name: string
+        }
+        Update: {
+          address?: string | null
+          class_applying?: string
+          created_at?: string
+          date_of_birth?: string
+          id?: string
+          notes?: string | null
+          parent_email?: string
+          parent_name?: string
+          parent_phone?: string
+          previous_school?: string | null
+          student_name?: string
+        }
+        Relationships: []
+      }
+      career_applications: {
+        Row: {
+          cover_letter: string | null
+          created_at: string
+          email: string
+          experience_years: number | null
+          full_name: string
+          id: string
+          phone: string
+          position: string
+          qualification: string | null
+        }
+        Insert: {
+          cover_letter?: string | null
+          created_at?: string
+          email: string
+          experience_years?: number | null
+          full_name: string
+          id?: string
+          phone: string
+          position: string
+          qualification?: string | null
+        }
+        Update: {
+          cover_letter?: string | null
+          created_at?: string
+          email?: string
+          experience_years?: number | null
+          full_name?: string
+          id?: string
+          phone?: string
+          position?: string
+          qualification?: string | null
+        }
+        Relationships: []
+      }
+      enquiries: {
+        Row: {
+          created_at: string
+          email: string
+          id: string
+          message: string
+          name: string
+          phone: string | null
+          subject: string | null
+        }
+        Insert: {
+          created_at?: string
+          email: string
+          id?: string
+          message: string
+          name: string
+          phone?: string | null
+          subject?: string | null
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          id?: string
+          message?: string
+          name?: string
+          phone?: string | null
+          subject?: string | null
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
