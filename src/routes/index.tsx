@@ -7,7 +7,7 @@ import {
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { FeatureCard } from "@/components/site/FeatureCard";
 import { SectionTitle } from "@/components/site/SectionTitle";
-import heroImg from "@/assets/hero-campus.jpg";
+import heroImg from "@/assets/campus-building.jpg";
 import classroomImg from "@/assets/students-classroom.jpg";
 import scienceImg from "@/assets/science-lab.jpg";
 import sportsImg from "@/assets/sports.jpg";
