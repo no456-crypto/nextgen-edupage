@@ -13,6 +13,11 @@ import { Route as FacultyRouteImport } from './routes/faculty'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AcademicsIndexRouteImport } from './routes/academics.index'
 import { Route as AboutIndexRouteImport } from './routes/about.index'
+import { Route as AdmissionsTcRouteImport } from './routes/admissions.tc'
+import { Route as AdmissionsProcedureRouteImport } from './routes/admissions.procedure'
+import { Route as AdmissionsFeesRouteImport } from './routes/admissions.fees'
+import { Route as AdmissionsFaqsRouteImport } from './routes/admissions.faqs'
+import { Route as AdmissionsApplyRouteImport } from './routes/admissions.apply'
 import { Route as AcademicsSeniorSecondaryRouteImport } from './routes/academics.senior-secondary'
 import { Route as AcademicsSecondaryRouteImport } from './routes/academics.secondary'
 import { Route as AcademicsPrimaryRouteImport } from './routes/academics.primary'
@@ -46,6 +51,31 @@ const AcademicsIndexRoute = AcademicsIndexRouteImport.update({
 const AboutIndexRoute = AboutIndexRouteImport.update({
   id: '/about/',
   path: '/about/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdmissionsTcRoute = AdmissionsTcRouteImport.update({
+  id: '/admissions/tc',
+  path: '/admissions/tc',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdmissionsProcedureRoute = AdmissionsProcedureRouteImport.update({
+  id: '/admissions/procedure',
+  path: '/admissions/procedure',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdmissionsFeesRoute = AdmissionsFeesRouteImport.update({
+  id: '/admissions/fees',
+  path: '/admissions/fees',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdmissionsFaqsRoute = AdmissionsFaqsRouteImport.update({
+  id: '/admissions/faqs',
+  path: '/admissions/faqs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdmissionsApplyRoute = AdmissionsApplyRouteImport.update({
+  id: '/admissions/apply',
+  path: '/admissions/apply',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AcademicsSeniorSecondaryRoute =
@@ -137,6 +167,11 @@ export interface FileRoutesByFullPath {
   '/academics/primary': typeof AcademicsPrimaryRoute
   '/academics/secondary': typeof AcademicsSecondaryRoute
   '/academics/senior-secondary': typeof AcademicsSeniorSecondaryRoute
+  '/admissions/apply': typeof AdmissionsApplyRoute
+  '/admissions/faqs': typeof AdmissionsFaqsRoute
+  '/admissions/fees': typeof AdmissionsFeesRoute
+  '/admissions/procedure': typeof AdmissionsProcedureRoute
+  '/admissions/tc': typeof AdmissionsTcRoute
   '/about/': typeof AboutIndexRoute
   '/academics/': typeof AcademicsIndexRoute
 }
@@ -157,6 +192,11 @@ export interface FileRoutesByTo {
   '/academics/primary': typeof AcademicsPrimaryRoute
   '/academics/secondary': typeof AcademicsSecondaryRoute
   '/academics/senior-secondary': typeof AcademicsSeniorSecondaryRoute
+  '/admissions/apply': typeof AdmissionsApplyRoute
+  '/admissions/faqs': typeof AdmissionsFaqsRoute
+  '/admissions/fees': typeof AdmissionsFeesRoute
+  '/admissions/procedure': typeof AdmissionsProcedureRoute
+  '/admissions/tc': typeof AdmissionsTcRoute
   '/about': typeof AboutIndexRoute
   '/academics': typeof AcademicsIndexRoute
 }
@@ -178,6 +218,11 @@ export interface FileRoutesById {
   '/academics/primary': typeof AcademicsPrimaryRoute
   '/academics/secondary': typeof AcademicsSecondaryRoute
   '/academics/senior-secondary': typeof AcademicsSeniorSecondaryRoute
+  '/admissions/apply': typeof AdmissionsApplyRoute
+  '/admissions/faqs': typeof AdmissionsFaqsRoute
+  '/admissions/fees': typeof AdmissionsFeesRoute
+  '/admissions/procedure': typeof AdmissionsProcedureRoute
+  '/admissions/tc': typeof AdmissionsTcRoute
   '/about/': typeof AboutIndexRoute
   '/academics/': typeof AcademicsIndexRoute
 }
@@ -200,6 +245,11 @@ export interface FileRouteTypes {
     | '/academics/primary'
     | '/academics/secondary'
     | '/academics/senior-secondary'
+    | '/admissions/apply'
+    | '/admissions/faqs'
+    | '/admissions/fees'
+    | '/admissions/procedure'
+    | '/admissions/tc'
     | '/about/'
     | '/academics/'
   fileRoutesByTo: FileRoutesByTo
@@ -220,6 +270,11 @@ export interface FileRouteTypes {
     | '/academics/primary'
     | '/academics/secondary'
     | '/academics/senior-secondary'
+    | '/admissions/apply'
+    | '/admissions/faqs'
+    | '/admissions/fees'
+    | '/admissions/procedure'
+    | '/admissions/tc'
     | '/about'
     | '/academics'
   id:
@@ -240,6 +295,11 @@ export interface FileRouteTypes {
     | '/academics/primary'
     | '/academics/secondary'
     | '/academics/senior-secondary'
+    | '/admissions/apply'
+    | '/admissions/faqs'
+    | '/admissions/fees'
+    | '/admissions/procedure'
+    | '/admissions/tc'
     | '/about/'
     | '/academics/'
   fileRoutesById: FileRoutesById
@@ -261,6 +321,11 @@ export interface RootRouteChildren {
   AcademicsPrimaryRoute: typeof AcademicsPrimaryRoute
   AcademicsSecondaryRoute: typeof AcademicsSecondaryRoute
   AcademicsSeniorSecondaryRoute: typeof AcademicsSeniorSecondaryRoute
+  AdmissionsApplyRoute: typeof AdmissionsApplyRoute
+  AdmissionsFaqsRoute: typeof AdmissionsFaqsRoute
+  AdmissionsFeesRoute: typeof AdmissionsFeesRoute
+  AdmissionsProcedureRoute: typeof AdmissionsProcedureRoute
+  AdmissionsTcRoute: typeof AdmissionsTcRoute
   AboutIndexRoute: typeof AboutIndexRoute
   AcademicsIndexRoute: typeof AcademicsIndexRoute
 }
@@ -293,6 +358,41 @@ declare module '@tanstack/react-router' {
       path: '/about'
       fullPath: '/about/'
       preLoaderRoute: typeof AboutIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admissions/tc': {
+      id: '/admissions/tc'
+      path: '/admissions/tc'
+      fullPath: '/admissions/tc'
+      preLoaderRoute: typeof AdmissionsTcRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admissions/procedure': {
+      id: '/admissions/procedure'
+      path: '/admissions/procedure'
+      fullPath: '/admissions/procedure'
+      preLoaderRoute: typeof AdmissionsProcedureRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admissions/fees': {
+      id: '/admissions/fees'
+      path: '/admissions/fees'
+      fullPath: '/admissions/fees'
+      preLoaderRoute: typeof AdmissionsFeesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admissions/faqs': {
+      id: '/admissions/faqs'
+      path: '/admissions/faqs'
+      fullPath: '/admissions/faqs'
+      preLoaderRoute: typeof AdmissionsFaqsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admissions/apply': {
+      id: '/admissions/apply'
+      path: '/admissions/apply'
+      fullPath: '/admissions/apply'
+      preLoaderRoute: typeof AdmissionsApplyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/academics/senior-secondary': {
@@ -413,6 +513,11 @@ const rootRouteChildren: RootRouteChildren = {
   AcademicsPrimaryRoute: AcademicsPrimaryRoute,
   AcademicsSecondaryRoute: AcademicsSecondaryRoute,
   AcademicsSeniorSecondaryRoute: AcademicsSeniorSecondaryRoute,
+  AdmissionsApplyRoute: AdmissionsApplyRoute,
+  AdmissionsFaqsRoute: AdmissionsFaqsRoute,
+  AdmissionsFeesRoute: AdmissionsFeesRoute,
+  AdmissionsProcedureRoute: AdmissionsProcedureRoute,
+  AdmissionsTcRoute: AdmissionsTcRoute,
   AboutIndexRoute: AboutIndexRoute,
   AcademicsIndexRoute: AcademicsIndexRoute,
 }
