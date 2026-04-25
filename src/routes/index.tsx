@@ -80,18 +80,18 @@ function Home() {
             </div>
 
             <div className="lg:col-span-6 relative">
-              <div className="relative aspect-[4/5] lg:aspect-[5/6] rounded-3xl overflow-hidden shadow-glow">
+              <div className="relative aspect-[4/3] lg:aspect-[5/4] rounded-3xl overflow-hidden shadow-glow bg-ink">
                 <img
                   src={heroImg}
-                  alt="Saint Mary's campus at golden hour"
+                  alt="Saint Mary's School campus building"
                   width={1920}
                   height={1080}
-                  className="absolute inset-0 h-full w-full object-cover"
+                  className="absolute inset-0 h-full w-full object-cover object-center"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/10 to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 text-cream">
                   <div className="text-xs uppercase tracking-[0.2em] text-gold mb-2">Our Campus</div>
-                  <div className="font-display text-2xl">22 acres of inspired learning</div>
+                  <div className="font-display text-2xl">Tosham Road, Hisar</div>
                 </div>
               </div>
               <div className="hidden lg:block absolute -bottom-8 -left-8 rounded-2xl bg-card border border-border shadow-glow p-5 max-w-[220px] animate-scale-in" style={{ animationDelay: "0.5s" }}>
