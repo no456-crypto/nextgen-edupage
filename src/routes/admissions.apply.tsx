@@ -41,12 +41,11 @@ function ApplyPage() {
       return;
     }
     setLoading(true);
-    const { error } = await supabase.from("admissions").insert(parsed.data);
+    // Offline-friendly: open user's email client with prefilled application
+    const d = parsed.data;
+    const body = `Student Name: ${d.student_name}%0D%0ADate of Birth: ${d.date_of_birth}%0D%0AClass Applying: ${d.class_applying}%0D%0APrevious School: ${d.previous_school || "-"}%0D%0AParent Name: ${d.parent_name}%0D%0AParent Email: ${d.parent_email}%0D%0AParent Phone: ${d.parent_phone}%0D%0AAddress: ${d.address || "-"}%0D%0ANotes: ${d.notes || "-"}`;
+    window.location.href = `mailto:admissions@saintmarys.edu?subject=Admission Application - ${d.student_name}&body=${body}`;
     setLoading(false);
-    if (error) {
-      setErrors({ _: "Could not submit. Please try again or call admissions." });
-      return;
-    }
     setSuccess(true);
     (e.target as HTMLFormElement).reset();
   }
