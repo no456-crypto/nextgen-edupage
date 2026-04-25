@@ -1,26 +1,322 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import {
+  ArrowRight, BookOpen, Calendar, Download, FileText,
+  GraduationCap, Trophy, Users, Sparkles, Building2,
+  Microscope, Palette, Music2, Heart, Award, ChevronRight,
+} from "lucide-react";
+import { SiteLayout } from "@/components/site/SiteLayout";
+import { FeatureCard } from "@/components/site/FeatureCard";
+import { SectionTitle } from "@/components/site/SectionTitle";
+import heroImg from "@/assets/hero-campus.jpg";
+import classroomImg from "@/assets/students-classroom.jpg";
+import scienceImg from "@/assets/science-lab.jpg";
+import sportsImg from "@/assets/sports.jpg";
+import libraryImg from "@/assets/library.jpg";
+import culturalImg from "@/assets/cultural.jpg";
 
 export const Route = createFileRoute("/")({
-  component: Index,
+  head: () => ({
+    meta: [
+      { title: "St. Aurelia International School — Hisar | CBSE Co‑Ed" },
+      {
+        name: "description",
+        content:
+          "A modern CBSE co‑educational school in Hisar nurturing curiosity, character and leadership. Admissions open for 2025–26. Apply online today.",
+      },
+      { property: "og:title", content: "St. Aurelia International School — Hisar" },
+      { property: "og:description", content: "Where curious minds grow into confident leaders." },
+      { property: "og:image", content: heroImg },
+    ],
+  }),
+  component: Home,
 });
 
-// IMPORTANT: Replace this placeholder. For sites with multiple pages (About, Services, Contact, etc.),
-// create separate route files (about.tsx, services.tsx, contact.tsx) — don't put all pages in this file.
-function PlaceholderIndex() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
+const announcements = [
+  "Admissions open for Session 2025–26 — Apply online today",
+  "Annual Sports Meet · 14–16 December 2025",
+  "Class XII Pre‑Board Date Sheet released",
+  "St. Aurelia ranked among Top 10 schools in Haryana — EducationWorld 2024",
+  "Inter‑school Robotics Championship · 22 January 2026",
+];
 
-function Index() {
-  return <PlaceholderIndex />;
+function Home() {
+  return (
+    <SiteLayout>
+      {/* HERO */}
+      <section className="relative pt-24 lg:pt-28 overflow-hidden">
+        <div className="mx-auto max-w-7xl px-4 lg:px-8 pt-12 lg:pt-16 pb-16 lg:pb-24">
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div className="lg:col-span-6 relative z-10">
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary-soft/60 px-3 py-1 text-xs uppercase tracking-[0.18em] text-primary mb-6 animate-fade-in">
+                <Sparkles className="h-3 w-3" /> Admissions 2025–26 Open
+              </div>
+              <h1 className="font-display text-5xl md:text-6xl lg:text-7xl leading-[1.05] text-balance animate-fade-up">
+                Where curious minds grow into <em className="text-primary not-italic">confident</em> leaders.
+              </h1>
+              <p className="mt-6 text-lg text-muted-foreground max-w-xl text-pretty animate-fade-up" style={{ animationDelay: "0.1s" }}>
+                A CBSE‑affiliated co‑educational institution in Hisar where rigorous academics, the arts, sport and service shape every child for life beyond school.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3 animate-fade-up" style={{ animationDelay: "0.2s" }}>
+                <Link to="/admissions/apply" className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow">
+                  Apply Online <ArrowRight className="h-4 w-4" />
+                </Link>
+                <Link to="/about" className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3 text-sm font-medium hover:border-primary hover:text-primary transition-colors">
+                  Discover the School
+                </Link>
+              </div>
+
+              <dl className="mt-12 grid grid-cols-3 gap-6 max-w-lg animate-fade-up" style={{ animationDelay: "0.3s" }}>
+                {[
+                  { v: "27+", l: "Years of excellence" },
+                  { v: "2,400", l: "Students" },
+                  { v: "180+", l: "Faculty members" },
+                ].map((s) => (
+                  <div key={s.l}>
+                    <dt className="font-display text-3xl text-primary">{s.v}</dt>
+                    <dd className="text-xs text-muted-foreground mt-1">{s.l}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+
+            <div className="lg:col-span-6 relative">
+              <div className="relative aspect-[4/5] lg:aspect-[5/6] rounded-3xl overflow-hidden shadow-glow">
+                <img
+                  src={heroImg}
+                  alt="St. Aurelia campus at golden hour"
+                  width={1920}
+                  height={1080}
+                  className="absolute inset-0 h-full w-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent" />
+                <div className="absolute bottom-6 left-6 right-6 text-cream">
+                  <div className="text-xs uppercase tracking-[0.2em] text-gold mb-2">Our Campus</div>
+                  <div className="font-display text-2xl">22 acres of inspired learning</div>
+                </div>
+              </div>
+              <div className="hidden lg:block absolute -bottom-8 -left-8 rounded-2xl bg-card border border-border shadow-glow p-5 max-w-[220px] animate-scale-in" style={{ animationDelay: "0.5s" }}>
+                <div className="flex items-center gap-2 text-gold mb-2">
+                  {[...Array(5)].map((_, i) => <span key={i} className="text-xs">★</span>)}
+                </div>
+                <div className="text-sm font-medium">Top 10 in Haryana</div>
+                <div className="text-xs text-muted-foreground mt-0.5">EducationWorld India 2024</div>
+              </div>
+              <div className="absolute -z-10 -top-10 -right-10 h-72 w-72 rounded-full bg-gold/20 blur-3xl" />
+              <div className="absolute -z-10 -bottom-10 left-1/3 h-72 w-72 rounded-full bg-primary/20 blur-3xl" />
+            </div>
+          </div>
+        </div>
+
+        {/* Announcement marquee */}
+        <div className="border-y border-border bg-primary text-primary-foreground overflow-hidden">
+          <div className="flex animate-marquee whitespace-nowrap py-3">
+            {[...announcements, ...announcements].map((a, i) => (
+              <span key={i} className="inline-flex items-center gap-3 mx-8 text-sm">
+                <span className="h-1.5 w-1.5 rounded-full bg-gold" />
+                {a}
+              </span>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* QUICK ACCESS */}
+      <section className="py-20 lg:py-28">
+        <div className="mx-auto max-w-7xl px-4 lg:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-6 mb-12">
+            <SectionTitle
+              eyebrow="Quick Access"
+              title="Everything parents and students need"
+              description="One‑click shortcuts to the resources you visit most."
+            />
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <FeatureCard icon={Users} title="Student Corner" description="Notices, study resources, achievements and student services in one place." to="/news" />
+            <FeatureCard icon={Download} title="Downloads" description="Forms, circulars, syllabus, booklists and reports — ready to download." to="/downloads" />
+            <FeatureCard icon={FileText} title="Important Information" description="Admission procedure, fee structure, transfer certificate and policies." to="/admissions/procedure" />
+            <FeatureCard icon={Calendar} title="Exam Date Sheet" description="Latest examination schedules for Pre‑Board, Term and Annual exams." to="/date-sheet" />
+            <FeatureCard icon={Trophy} title="Results" description="Board and class‑wise result publications, toppers and pass percentages." to="/results" />
+            <FeatureCard icon={GraduationCap} title="Apply for Admission" description="Begin your child's St. Aurelia journey — fill the online application." to="/admissions/apply" />
+          </div>
+        </div>
+      </section>
+
+      {/* HIGHLIGHTS / Why us */}
+      <section className="py-20 lg:py-28 bg-gradient-cream">
+        <div className="mx-auto max-w-7xl px-4 lg:px-8">
+          <div className="grid lg:grid-cols-12 gap-12 items-center">
+            <div className="lg:col-span-5">
+              <SectionTitle
+                eyebrow="Why St. Aurelia"
+                title="A school designed around how children actually learn."
+                description="We blend academic rigour with creativity, character and care — so every learner finds their path."
+              />
+              <Link to="/about" className="mt-8 inline-flex items-center gap-2 text-primary font-medium underline-grow">
+                Read our story <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+            <div className="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+              {[
+                { icon: Microscope, t: "Inquiry‑led Academics", d: "STEM, humanities and languages taught through real‑world inquiry." },
+                { icon: Palette, t: "Creativity at the Core", d: "Visual art, theatre, design and digital media in every child's day." },
+                { icon: Heart, t: "Wellbeing First", d: "Counsellors, mentors and a culture that prizes kindness." },
+                { icon: Award, t: "Proven Outcomes", d: "100% Class XII pass rate · 31 board distinctions in 2024." },
+              ].map((x) => (
+                <FeatureCard key={x.t} icon={x.icon} title={x.t} description={x.d} />
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CAMPUS LIFE GALLERY */}
+      <section className="py-20 lg:py-28">
+        <div className="mx-auto max-w-7xl px-4 lg:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-6 mb-12">
+            <SectionTitle eyebrow="Campus Life" title="Inside our day." description="Glimpses of learning, play and discovery on campus." />
+            <Link to="/gallery" className="inline-flex items-center gap-2 text-primary font-medium underline-grow">
+              View full gallery <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5">
+            {[
+              { src: classroomImg, t: "Classrooms", d: "Where ideas take shape" },
+              { src: scienceImg, t: "Science Labs", d: "Hands‑on discovery" },
+              { src: libraryImg, t: "The Library", d: "12,000+ titles" },
+              { src: sportsImg, t: "Sports", d: "14 disciplines, 6 houses" },
+            ].map((c, i) => (
+              <div key={c.t} className={`group relative overflow-hidden rounded-2xl shadow-soft ${i === 0 ? "row-span-2 col-span-2 lg:col-span-2 lg:row-span-2 aspect-square" : "aspect-[4/5]"}`}>
+                <img src={c.src} alt={c.t} loading="lazy" width={1280} height={960} className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 text-cream">
+                  <div className="text-xs uppercase tracking-widest text-gold">{c.d}</div>
+                  <div className="font-display text-xl mt-1">{c.t}</div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* EVENTS + ANNOUNCEMENTS */}
+      <section className="py-20 lg:py-28 bg-gradient-cream">
+        <div className="mx-auto max-w-7xl px-4 lg:px-8">
+          <div className="grid lg:grid-cols-3 gap-10">
+            <div className="lg:col-span-2">
+              <SectionTitle eyebrow="What's happening" title="Upcoming events" />
+              <div className="mt-10 space-y-4">
+                {[
+                  { d: "14", m: "Dec", t: "Annual Sports Meet 2025", p: "Main Ground · 8:00 AM" },
+                  { d: "22", m: "Jan", t: "Inter‑school Robotics Championship", p: "Tech Block · All Day" },
+                  { d: "08", m: "Feb", t: "Founders' Day & Cultural Evening", p: "Auditorium · 5:30 PM" },
+                  { d: "21", m: "Feb", t: "Career Counselling Summit (Class XI–XII)", p: "Senior Block · 10:00 AM" },
+                ].map((e) => (
+                  <Link to="/news" key={e.t} className="group flex gap-5 rounded-2xl bg-card border border-border p-5 hover-lift">
+                    <div className="shrink-0 w-16 text-center rounded-xl bg-primary-soft text-primary py-2">
+                      <div className="font-display text-2xl leading-none">{e.d}</div>
+                      <div className="text-[10px] uppercase tracking-widest mt-1">{e.m}</div>
+                    </div>
+                    <div className="flex-1 min-w-0">
+                      <div className="font-display text-lg group-hover:text-primary transition-colors">{e.t}</div>
+                      <div className="text-sm text-muted-foreground mt-1">{e.p}</div>
+                    </div>
+                    <ChevronRight className="h-5 w-5 text-muted-foreground self-center group-hover:translate-x-1 group-hover:text-primary transition-all" />
+                  </Link>
+                ))}
+              </div>
+            </div>
+            <div>
+              <SectionTitle eyebrow="Notice Board" title="Latest updates" />
+              <div className="mt-10 rounded-2xl bg-card border border-border overflow-hidden">
+                {[
+                  { t: "Class XII Pre‑Board Date Sheet", d: "2 days ago" },
+                  { t: "Winter Vacation Notice — 24 Dec to 4 Jan", d: "5 days ago" },
+                  { t: "Parent Teacher Meeting — Class VI–VIII", d: "1 week ago" },
+                  { t: "Updated booklist for Session 2025–26", d: "2 weeks ago" },
+                  { t: "Scholarship results announced", d: "3 weeks ago" },
+                ].map((n) => (
+                  <Link to="/news" key={n.t} className="block px-5 py-4 border-b border-border last:border-0 hover:bg-muted/50 transition-colors">
+                    <div className="text-sm font-medium leading-snug">{n.t}</div>
+                    <div className="text-xs text-muted-foreground mt-1">{n.d}</div>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* PRINCIPAL */}
+      <section className="py-20 lg:py-28">
+        <div className="mx-auto max-w-5xl px-4 lg:px-8">
+          <div className="rounded-3xl bg-gradient-emerald text-cream p-10 lg:p-14 relative overflow-hidden shadow-glow">
+            <div className="absolute -top-20 -right-20 h-64 w-64 rounded-full bg-gold/20 blur-3xl" />
+            <div className="relative">
+              <div className="text-xs uppercase tracking-[0.2em] text-gold mb-4">From the Principal</div>
+              <p className="font-display text-2xl md:text-3xl lg:text-4xl leading-snug text-balance max-w-3xl">
+                "Education is not the filling of a pail, but the lighting of a fire. At St. Aurelia, we tend that fire — patiently, joyfully — every single day."
+              </p>
+              <div className="mt-8 flex items-center gap-4">
+                <div className="h-12 w-12 rounded-full bg-cream/20 grid place-items-center font-display text-lg">
+                  Dr
+                </div>
+                <div>
+                  <div className="font-medium">Dr. Anjali Sharma</div>
+                  <div className="text-sm text-cream/70">Principal · St. Aurelia International School</div>
+                </div>
+                <Link to="/about/principal" className="ml-auto inline-flex items-center gap-1.5 text-sm font-medium text-gold hover:underline">
+                  Read full message <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="py-20 lg:py-28">
+        <div className="mx-auto max-w-7xl px-4 lg:px-8">
+          <div className="grid lg:grid-cols-2 gap-10 items-center rounded-3xl border border-border bg-card p-8 lg:p-14 shadow-soft">
+            <div>
+              <SectionTitle eyebrow="Admissions Open" title="Begin your child's St. Aurelia journey." description="Applications for Pre‑Nursery to Class XI are now open for the 2025–26 session." />
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Link to="/admissions/apply" className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow">
+                  Apply Online <ArrowRight className="h-4 w-4" />
+                </Link>
+                <Link to="/admissions/procedure" className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium hover:border-primary hover:text-primary">
+                  View Procedure
+                </Link>
+              </div>
+            </div>
+            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden">
+              <img src={culturalImg} alt="Students" loading="lazy" width={1280} height={960} className="absolute inset-0 h-full w-full object-cover" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Visit info */}
+      <section className="pb-24">
+        <div className="mx-auto max-w-7xl px-4 lg:px-8">
+          <div className="grid sm:grid-cols-3 gap-5">
+            <div className="rounded-2xl border border-border bg-card p-6">
+              <Building2 className="h-5 w-5 text-primary mb-3" />
+              <div className="font-display text-lg">Visit Campus</div>
+              <p className="text-sm text-muted-foreground mt-1">Schedule a guided tour of our 22‑acre campus, by appointment.</p>
+            </div>
+            <div className="rounded-2xl border border-border bg-card p-6">
+              <BookOpen className="h-5 w-5 text-primary mb-3" />
+              <div className="font-display text-lg">Prospectus</div>
+              <p className="text-sm text-muted-foreground mt-1">Download the school prospectus and curriculum guide for 2025–26.</p>
+            </div>
+            <div className="rounded-2xl border border-border bg-card p-6">
+              <Music2 className="h-5 w-5 text-primary mb-3" />
+              <div className="font-display text-lg">Talk to us</div>
+              <p className="text-sm text-muted-foreground mt-1">Speak to our admissions team — we'd love to answer your questions.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </SiteLayout>
+  );
 }
