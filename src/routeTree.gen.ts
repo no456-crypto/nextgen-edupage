@@ -9,38 +9,336 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as FacultyRouteImport } from './routes/faculty'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AcademicsIndexRouteImport } from './routes/academics.index'
+import { Route as AboutIndexRouteImport } from './routes/about.index'
+import { Route as AdmissionsTcRouteImport } from './routes/admissions.tc'
+import { Route as AdmissionsProcedureRouteImport } from './routes/admissions.procedure'
+import { Route as AdmissionsFeesRouteImport } from './routes/admissions.fees'
+import { Route as AdmissionsFaqsRouteImport } from './routes/admissions.faqs'
+import { Route as AdmissionsApplyRouteImport } from './routes/admissions.apply'
+import { Route as AcademicsSeniorSecondaryRouteImport } from './routes/academics.senior-secondary'
+import { Route as AcademicsSecondaryRouteImport } from './routes/academics.secondary'
+import { Route as AcademicsPrimaryRouteImport } from './routes/academics.primary'
+import { Route as AcademicsEnvironmentRouteImport } from './routes/academics.environment'
+import { Route as AcademicsCounsellingRouteImport } from './routes/academics.counselling'
+import { Route as AcademicsBookListRouteImport } from './routes/academics.book-list'
+import { Route as AboutVisionRouteImport } from './routes/about.vision'
+import { Route as AboutPrincipalRouteImport } from './routes/about.principal'
+import { Route as AboutManagementRouteImport } from './routes/about.management'
+import { Route as AboutExcellenceRouteImport } from './routes/about.excellence'
+import { Route as AboutDirectorRouteImport } from './routes/about.director'
+import { Route as AboutChairmanRouteImport } from './routes/about.chairman'
+import { Route as AboutAnnualReportRouteImport } from './routes/about.annual-report'
+import { Route as AboutAimsRouteImport } from './routes/about.aims'
 
+const FacultyRoute = FacultyRouteImport.update({
+  id: '/faculty',
+  path: '/faculty',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AcademicsIndexRoute = AcademicsIndexRouteImport.update({
+  id: '/academics/',
+  path: '/academics/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutIndexRoute = AboutIndexRouteImport.update({
+  id: '/about/',
+  path: '/about/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdmissionsTcRoute = AdmissionsTcRouteImport.update({
+  id: '/admissions/tc',
+  path: '/admissions/tc',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdmissionsProcedureRoute = AdmissionsProcedureRouteImport.update({
+  id: '/admissions/procedure',
+  path: '/admissions/procedure',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdmissionsFeesRoute = AdmissionsFeesRouteImport.update({
+  id: '/admissions/fees',
+  path: '/admissions/fees',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdmissionsFaqsRoute = AdmissionsFaqsRouteImport.update({
+  id: '/admissions/faqs',
+  path: '/admissions/faqs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdmissionsApplyRoute = AdmissionsApplyRouteImport.update({
+  id: '/admissions/apply',
+  path: '/admissions/apply',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AcademicsSeniorSecondaryRoute =
+  AcademicsSeniorSecondaryRouteImport.update({
+    id: '/academics/senior-secondary',
+    path: '/academics/senior-secondary',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AcademicsSecondaryRoute = AcademicsSecondaryRouteImport.update({
+  id: '/academics/secondary',
+  path: '/academics/secondary',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AcademicsPrimaryRoute = AcademicsPrimaryRouteImport.update({
+  id: '/academics/primary',
+  path: '/academics/primary',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AcademicsEnvironmentRoute = AcademicsEnvironmentRouteImport.update({
+  id: '/academics/environment',
+  path: '/academics/environment',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AcademicsCounsellingRoute = AcademicsCounsellingRouteImport.update({
+  id: '/academics/counselling',
+  path: '/academics/counselling',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AcademicsBookListRoute = AcademicsBookListRouteImport.update({
+  id: '/academics/book-list',
+  path: '/academics/book-list',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutVisionRoute = AboutVisionRouteImport.update({
+  id: '/about/vision',
+  path: '/about/vision',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutPrincipalRoute = AboutPrincipalRouteImport.update({
+  id: '/about/principal',
+  path: '/about/principal',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutManagementRoute = AboutManagementRouteImport.update({
+  id: '/about/management',
+  path: '/about/management',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutExcellenceRoute = AboutExcellenceRouteImport.update({
+  id: '/about/excellence',
+  path: '/about/excellence',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutDirectorRoute = AboutDirectorRouteImport.update({
+  id: '/about/director',
+  path: '/about/director',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutChairmanRoute = AboutChairmanRouteImport.update({
+  id: '/about/chairman',
+  path: '/about/chairman',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutAnnualReportRoute = AboutAnnualReportRouteImport.update({
+  id: '/about/annual-report',
+  path: '/about/annual-report',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutAimsRoute = AboutAimsRouteImport.update({
+  id: '/about/aims',
+  path: '/about/aims',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/faculty': typeof FacultyRoute
+  '/about/aims': typeof AboutAimsRoute
+  '/about/annual-report': typeof AboutAnnualReportRoute
+  '/about/chairman': typeof AboutChairmanRoute
+  '/about/director': typeof AboutDirectorRoute
+  '/about/excellence': typeof AboutExcellenceRoute
+  '/about/management': typeof AboutManagementRoute
+  '/about/principal': typeof AboutPrincipalRoute
+  '/about/vision': typeof AboutVisionRoute
+  '/academics/book-list': typeof AcademicsBookListRoute
+  '/academics/counselling': typeof AcademicsCounsellingRoute
+  '/academics/environment': typeof AcademicsEnvironmentRoute
+  '/academics/primary': typeof AcademicsPrimaryRoute
+  '/academics/secondary': typeof AcademicsSecondaryRoute
+  '/academics/senior-secondary': typeof AcademicsSeniorSecondaryRoute
+  '/admissions/apply': typeof AdmissionsApplyRoute
+  '/admissions/faqs': typeof AdmissionsFaqsRoute
+  '/admissions/fees': typeof AdmissionsFeesRoute
+  '/admissions/procedure': typeof AdmissionsProcedureRoute
+  '/admissions/tc': typeof AdmissionsTcRoute
+  '/about/': typeof AboutIndexRoute
+  '/academics/': typeof AcademicsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/faculty': typeof FacultyRoute
+  '/about/aims': typeof AboutAimsRoute
+  '/about/annual-report': typeof AboutAnnualReportRoute
+  '/about/chairman': typeof AboutChairmanRoute
+  '/about/director': typeof AboutDirectorRoute
+  '/about/excellence': typeof AboutExcellenceRoute
+  '/about/management': typeof AboutManagementRoute
+  '/about/principal': typeof AboutPrincipalRoute
+  '/about/vision': typeof AboutVisionRoute
+  '/academics/book-list': typeof AcademicsBookListRoute
+  '/academics/counselling': typeof AcademicsCounsellingRoute
+  '/academics/environment': typeof AcademicsEnvironmentRoute
+  '/academics/primary': typeof AcademicsPrimaryRoute
+  '/academics/secondary': typeof AcademicsSecondaryRoute
+  '/academics/senior-secondary': typeof AcademicsSeniorSecondaryRoute
+  '/admissions/apply': typeof AdmissionsApplyRoute
+  '/admissions/faqs': typeof AdmissionsFaqsRoute
+  '/admissions/fees': typeof AdmissionsFeesRoute
+  '/admissions/procedure': typeof AdmissionsProcedureRoute
+  '/admissions/tc': typeof AdmissionsTcRoute
+  '/about': typeof AboutIndexRoute
+  '/academics': typeof AcademicsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/faculty': typeof FacultyRoute
+  '/about/aims': typeof AboutAimsRoute
+  '/about/annual-report': typeof AboutAnnualReportRoute
+  '/about/chairman': typeof AboutChairmanRoute
+  '/about/director': typeof AboutDirectorRoute
+  '/about/excellence': typeof AboutExcellenceRoute
+  '/about/management': typeof AboutManagementRoute
+  '/about/principal': typeof AboutPrincipalRoute
+  '/about/vision': typeof AboutVisionRoute
+  '/academics/book-list': typeof AcademicsBookListRoute
+  '/academics/counselling': typeof AcademicsCounsellingRoute
+  '/academics/environment': typeof AcademicsEnvironmentRoute
+  '/academics/primary': typeof AcademicsPrimaryRoute
+  '/academics/secondary': typeof AcademicsSecondaryRoute
+  '/academics/senior-secondary': typeof AcademicsSeniorSecondaryRoute
+  '/admissions/apply': typeof AdmissionsApplyRoute
+  '/admissions/faqs': typeof AdmissionsFaqsRoute
+  '/admissions/fees': typeof AdmissionsFeesRoute
+  '/admissions/procedure': typeof AdmissionsProcedureRoute
+  '/admissions/tc': typeof AdmissionsTcRoute
+  '/about/': typeof AboutIndexRoute
+  '/academics/': typeof AcademicsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/faculty'
+    | '/about/aims'
+    | '/about/annual-report'
+    | '/about/chairman'
+    | '/about/director'
+    | '/about/excellence'
+    | '/about/management'
+    | '/about/principal'
+    | '/about/vision'
+    | '/academics/book-list'
+    | '/academics/counselling'
+    | '/academics/environment'
+    | '/academics/primary'
+    | '/academics/secondary'
+    | '/academics/senior-secondary'
+    | '/admissions/apply'
+    | '/admissions/faqs'
+    | '/admissions/fees'
+    | '/admissions/procedure'
+    | '/admissions/tc'
+    | '/about/'
+    | '/academics/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/faculty'
+    | '/about/aims'
+    | '/about/annual-report'
+    | '/about/chairman'
+    | '/about/director'
+    | '/about/excellence'
+    | '/about/management'
+    | '/about/principal'
+    | '/about/vision'
+    | '/academics/book-list'
+    | '/academics/counselling'
+    | '/academics/environment'
+    | '/academics/primary'
+    | '/academics/secondary'
+    | '/academics/senior-secondary'
+    | '/admissions/apply'
+    | '/admissions/faqs'
+    | '/admissions/fees'
+    | '/admissions/procedure'
+    | '/admissions/tc'
+    | '/about'
+    | '/academics'
+  id:
+    | '__root__'
+    | '/'
+    | '/faculty'
+    | '/about/aims'
+    | '/about/annual-report'
+    | '/about/chairman'
+    | '/about/director'
+    | '/about/excellence'
+    | '/about/management'
+    | '/about/principal'
+    | '/about/vision'
+    | '/academics/book-list'
+    | '/academics/counselling'
+    | '/academics/environment'
+    | '/academics/primary'
+    | '/academics/secondary'
+    | '/academics/senior-secondary'
+    | '/admissions/apply'
+    | '/admissions/faqs'
+    | '/admissions/fees'
+    | '/admissions/procedure'
+    | '/admissions/tc'
+    | '/about/'
+    | '/academics/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  FacultyRoute: typeof FacultyRoute
+  AboutAimsRoute: typeof AboutAimsRoute
+  AboutAnnualReportRoute: typeof AboutAnnualReportRoute
+  AboutChairmanRoute: typeof AboutChairmanRoute
+  AboutDirectorRoute: typeof AboutDirectorRoute
+  AboutExcellenceRoute: typeof AboutExcellenceRoute
+  AboutManagementRoute: typeof AboutManagementRoute
+  AboutPrincipalRoute: typeof AboutPrincipalRoute
+  AboutVisionRoute: typeof AboutVisionRoute
+  AcademicsBookListRoute: typeof AcademicsBookListRoute
+  AcademicsCounsellingRoute: typeof AcademicsCounsellingRoute
+  AcademicsEnvironmentRoute: typeof AcademicsEnvironmentRoute
+  AcademicsPrimaryRoute: typeof AcademicsPrimaryRoute
+  AcademicsSecondaryRoute: typeof AcademicsSecondaryRoute
+  AcademicsSeniorSecondaryRoute: typeof AcademicsSeniorSecondaryRoute
+  AdmissionsApplyRoute: typeof AdmissionsApplyRoute
+  AdmissionsFaqsRoute: typeof AdmissionsFaqsRoute
+  AdmissionsFeesRoute: typeof AdmissionsFeesRoute
+  AdmissionsProcedureRoute: typeof AdmissionsProcedureRoute
+  AdmissionsTcRoute: typeof AdmissionsTcRoute
+  AboutIndexRoute: typeof AboutIndexRoute
+  AcademicsIndexRoute: typeof AcademicsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/faculty': {
+      id: '/faculty'
+      path: '/faculty'
+      fullPath: '/faculty'
+      preLoaderRoute: typeof FacultyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -48,21 +346,181 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/academics/': {
+      id: '/academics/'
+      path: '/academics'
+      fullPath: '/academics/'
+      preLoaderRoute: typeof AcademicsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/': {
+      id: '/about/'
+      path: '/about'
+      fullPath: '/about/'
+      preLoaderRoute: typeof AboutIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admissions/tc': {
+      id: '/admissions/tc'
+      path: '/admissions/tc'
+      fullPath: '/admissions/tc'
+      preLoaderRoute: typeof AdmissionsTcRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admissions/procedure': {
+      id: '/admissions/procedure'
+      path: '/admissions/procedure'
+      fullPath: '/admissions/procedure'
+      preLoaderRoute: typeof AdmissionsProcedureRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admissions/fees': {
+      id: '/admissions/fees'
+      path: '/admissions/fees'
+      fullPath: '/admissions/fees'
+      preLoaderRoute: typeof AdmissionsFeesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admissions/faqs': {
+      id: '/admissions/faqs'
+      path: '/admissions/faqs'
+      fullPath: '/admissions/faqs'
+      preLoaderRoute: typeof AdmissionsFaqsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admissions/apply': {
+      id: '/admissions/apply'
+      path: '/admissions/apply'
+      fullPath: '/admissions/apply'
+      preLoaderRoute: typeof AdmissionsApplyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/senior-secondary': {
+      id: '/academics/senior-secondary'
+      path: '/academics/senior-secondary'
+      fullPath: '/academics/senior-secondary'
+      preLoaderRoute: typeof AcademicsSeniorSecondaryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/secondary': {
+      id: '/academics/secondary'
+      path: '/academics/secondary'
+      fullPath: '/academics/secondary'
+      preLoaderRoute: typeof AcademicsSecondaryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/primary': {
+      id: '/academics/primary'
+      path: '/academics/primary'
+      fullPath: '/academics/primary'
+      preLoaderRoute: typeof AcademicsPrimaryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/environment': {
+      id: '/academics/environment'
+      path: '/academics/environment'
+      fullPath: '/academics/environment'
+      preLoaderRoute: typeof AcademicsEnvironmentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/counselling': {
+      id: '/academics/counselling'
+      path: '/academics/counselling'
+      fullPath: '/academics/counselling'
+      preLoaderRoute: typeof AcademicsCounsellingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/book-list': {
+      id: '/academics/book-list'
+      path: '/academics/book-list'
+      fullPath: '/academics/book-list'
+      preLoaderRoute: typeof AcademicsBookListRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/vision': {
+      id: '/about/vision'
+      path: '/about/vision'
+      fullPath: '/about/vision'
+      preLoaderRoute: typeof AboutVisionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/principal': {
+      id: '/about/principal'
+      path: '/about/principal'
+      fullPath: '/about/principal'
+      preLoaderRoute: typeof AboutPrincipalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/management': {
+      id: '/about/management'
+      path: '/about/management'
+      fullPath: '/about/management'
+      preLoaderRoute: typeof AboutManagementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/excellence': {
+      id: '/about/excellence'
+      path: '/about/excellence'
+      fullPath: '/about/excellence'
+      preLoaderRoute: typeof AboutExcellenceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/director': {
+      id: '/about/director'
+      path: '/about/director'
+      fullPath: '/about/director'
+      preLoaderRoute: typeof AboutDirectorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/chairman': {
+      id: '/about/chairman'
+      path: '/about/chairman'
+      fullPath: '/about/chairman'
+      preLoaderRoute: typeof AboutChairmanRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/annual-report': {
+      id: '/about/annual-report'
+      path: '/about/annual-report'
+      fullPath: '/about/annual-report'
+      preLoaderRoute: typeof AboutAnnualReportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/aims': {
+      id: '/about/aims'
+      path: '/about/aims'
+      fullPath: '/about/aims'
+      preLoaderRoute: typeof AboutAimsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  FacultyRoute: FacultyRoute,
+  AboutAimsRoute: AboutAimsRoute,
+  AboutAnnualReportRoute: AboutAnnualReportRoute,
+  AboutChairmanRoute: AboutChairmanRoute,
+  AboutDirectorRoute: AboutDirectorRoute,
+  AboutExcellenceRoute: AboutExcellenceRoute,
+  AboutManagementRoute: AboutManagementRoute,
+  AboutPrincipalRoute: AboutPrincipalRoute,
+  AboutVisionRoute: AboutVisionRoute,
+  AcademicsBookListRoute: AcademicsBookListRoute,
+  AcademicsCounsellingRoute: AcademicsCounsellingRoute,
+  AcademicsEnvironmentRoute: AcademicsEnvironmentRoute,
+  AcademicsPrimaryRoute: AcademicsPrimaryRoute,
+  AcademicsSecondaryRoute: AcademicsSecondaryRoute,
+  AcademicsSeniorSecondaryRoute: AcademicsSeniorSecondaryRoute,
+  AdmissionsApplyRoute: AdmissionsApplyRoute,
+  AdmissionsFaqsRoute: AdmissionsFaqsRoute,
+  AdmissionsFeesRoute: AdmissionsFeesRoute,
+  AdmissionsProcedureRoute: AdmissionsProcedureRoute,
+  AdmissionsTcRoute: AdmissionsTcRoute,
+  AboutIndexRoute: AboutIndexRoute,
+  AcademicsIndexRoute: AcademicsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
-
-import type { getRouter } from './router.tsx'
-import type { createStart } from '@tanstack/react-start'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-  }
-}
