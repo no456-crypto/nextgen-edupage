@@ -218,6 +218,7 @@ export function Header() {
           </div>
         )}
       </div>
+      {searchOpen && <SmartSearch onClose={() => setSearchOpen(false)} />}
     </header>
   );
 }
