@@ -1,7 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { Menu, X, ChevronDown, GraduationCap } from "lucide-react";
+import { Menu, X, ChevronDown, GraduationCap, Search } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { SmartSearch } from "./SmartSearch";
 
 type NavItem = {
   label: string;
@@ -80,6 +81,7 @@ export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
+  const [searchOpen, setSearchOpen] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -154,6 +156,14 @@ export function Header() {
           </nav>
 
           <div className="flex items-center gap-2">
+            <button
+              onClick={() => setSearchOpen(true)}
+              className="inline-flex items-center gap-2 rounded-full border border-border bg-background/60 px-3 py-2 text-xs text-muted-foreground hover:text-foreground hover:bg-background transition"
+              aria-label="Search"
+            >
+              <Search className="h-3.5 w-3.5" />
+              <span className="hidden md:inline">Search…</span>
+            </button>
             <Link
               to="/admissions/apply"
               className="hidden sm:inline-flex items-center rounded-full bg-primary text-primary-foreground px-5 py-2.5 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow"
@@ -208,6 +218,7 @@ export function Header() {
           </div>
         )}
       </div>
+      {searchOpen && <SmartSearch onClose={() => setSearchOpen(false)} />}
     </header>
   );
 }

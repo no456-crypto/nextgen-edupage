@@ -21,6 +21,8 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AcademicsIndexRouteImport } from './routes/academics.index'
 import { Route as AboutIndexRouteImport } from './routes/about.index'
 import { Route as CoCurricularClubsRouteImport } from './routes/co-curricular.clubs'
+import { Route as ApiSmartSearchRouteImport } from './routes/api/smart-search'
+import { Route as ApiChatRouteImport } from './routes/api/chat'
 import { Route as AdmissionsTcRouteImport } from './routes/admissions.tc'
 import { Route as AdmissionsProcedureRouteImport } from './routes/admissions.procedure'
 import { Route as AdmissionsFeesRouteImport } from './routes/admissions.fees'
@@ -99,6 +101,16 @@ const AboutIndexRoute = AboutIndexRouteImport.update({
 const CoCurricularClubsRoute = CoCurricularClubsRouteImport.update({
   id: '/co-curricular/clubs',
   path: '/co-curricular/clubs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiSmartSearchRoute = ApiSmartSearchRouteImport.update({
+  id: '/api/smart-search',
+  path: '/api/smart-search',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiChatRoute = ApiChatRouteImport.update({
+  id: '/api/chat',
+  path: '/api/chat',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdmissionsTcRoute = AdmissionsTcRouteImport.update({
@@ -227,6 +239,8 @@ export interface FileRoutesByFullPath {
   '/admissions/fees': typeof AdmissionsFeesRoute
   '/admissions/procedure': typeof AdmissionsProcedureRoute
   '/admissions/tc': typeof AdmissionsTcRoute
+  '/api/chat': typeof ApiChatRoute
+  '/api/smart-search': typeof ApiSmartSearchRoute
   '/co-curricular/clubs': typeof CoCurricularClubsRoute
   '/about/': typeof AboutIndexRoute
   '/academics/': typeof AcademicsIndexRoute
@@ -260,6 +274,8 @@ export interface FileRoutesByTo {
   '/admissions/fees': typeof AdmissionsFeesRoute
   '/admissions/procedure': typeof AdmissionsProcedureRoute
   '/admissions/tc': typeof AdmissionsTcRoute
+  '/api/chat': typeof ApiChatRoute
+  '/api/smart-search': typeof ApiSmartSearchRoute
   '/co-curricular/clubs': typeof CoCurricularClubsRoute
   '/about': typeof AboutIndexRoute
   '/academics': typeof AcademicsIndexRoute
@@ -294,6 +310,8 @@ export interface FileRoutesById {
   '/admissions/fees': typeof AdmissionsFeesRoute
   '/admissions/procedure': typeof AdmissionsProcedureRoute
   '/admissions/tc': typeof AdmissionsTcRoute
+  '/api/chat': typeof ApiChatRoute
+  '/api/smart-search': typeof ApiSmartSearchRoute
   '/co-curricular/clubs': typeof CoCurricularClubsRoute
   '/about/': typeof AboutIndexRoute
   '/academics/': typeof AcademicsIndexRoute
@@ -329,6 +347,8 @@ export interface FileRouteTypes {
     | '/admissions/fees'
     | '/admissions/procedure'
     | '/admissions/tc'
+    | '/api/chat'
+    | '/api/smart-search'
     | '/co-curricular/clubs'
     | '/about/'
     | '/academics/'
@@ -362,6 +382,8 @@ export interface FileRouteTypes {
     | '/admissions/fees'
     | '/admissions/procedure'
     | '/admissions/tc'
+    | '/api/chat'
+    | '/api/smart-search'
     | '/co-curricular/clubs'
     | '/about'
     | '/academics'
@@ -395,6 +417,8 @@ export interface FileRouteTypes {
     | '/admissions/fees'
     | '/admissions/procedure'
     | '/admissions/tc'
+    | '/api/chat'
+    | '/api/smart-search'
     | '/co-curricular/clubs'
     | '/about/'
     | '/academics/'
@@ -429,6 +453,8 @@ export interface RootRouteChildren {
   AdmissionsFeesRoute: typeof AdmissionsFeesRoute
   AdmissionsProcedureRoute: typeof AdmissionsProcedureRoute
   AdmissionsTcRoute: typeof AdmissionsTcRoute
+  ApiChatRoute: typeof ApiChatRoute
+  ApiSmartSearchRoute: typeof ApiSmartSearchRoute
   CoCurricularClubsRoute: typeof CoCurricularClubsRoute
   AboutIndexRoute: typeof AboutIndexRoute
   AcademicsIndexRoute: typeof AcademicsIndexRoute
@@ -518,6 +544,20 @@ declare module '@tanstack/react-router' {
       path: '/co-curricular/clubs'
       fullPath: '/co-curricular/clubs'
       preLoaderRoute: typeof CoCurricularClubsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/smart-search': {
+      id: '/api/smart-search'
+      path: '/api/smart-search'
+      fullPath: '/api/smart-search'
+      preLoaderRoute: typeof ApiSmartSearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/chat': {
+      id: '/api/chat'
+      path: '/api/chat'
+      fullPath: '/api/chat'
+      preLoaderRoute: typeof ApiChatRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admissions/tc': {
@@ -685,6 +725,8 @@ const rootRouteChildren: RootRouteChildren = {
   AdmissionsFeesRoute: AdmissionsFeesRoute,
   AdmissionsProcedureRoute: AdmissionsProcedureRoute,
   AdmissionsTcRoute: AdmissionsTcRoute,
+  ApiChatRoute: ApiChatRoute,
+  ApiSmartSearchRoute: ApiSmartSearchRoute,
   CoCurricularClubsRoute: CoCurricularClubsRoute,
   AboutIndexRoute: AboutIndexRoute,
   AcademicsIndexRoute: AcademicsIndexRoute,
@@ -692,12 +734,3 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
-
-import type { getRouter } from './router.tsx'
-import type { createStart } from '@tanstack/react-start'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-  }
-}
