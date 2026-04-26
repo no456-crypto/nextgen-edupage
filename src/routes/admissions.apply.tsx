@@ -42,7 +42,7 @@ function ApplyPage() {
       return;
     }
     setLoading(true);
-    const { error } = await supabase.from("admissions_applications").insert(parsed.data);
+    const { error } = await supabase.from("admissions_applications").insert([parsed.data]);
     setLoading(false);
     if (error) {
       setErrors({ _: error.message });
