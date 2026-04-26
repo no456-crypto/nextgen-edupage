@@ -171,11 +171,11 @@ export function Header() {
               Apply Online
             </Link>
             <button
-              className="xl:hidden inline-flex h-10 w-10 items-center justify-center rounded-lg hover:bg-muted"
+              className="xl:hidden inline-flex h-8 w-8 items-center justify-center rounded-md hover:bg-muted"
               onClick={() => setMobileOpen((v) => !v)}
               aria-label="Menu"
             >
-              {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+              {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
             </button>
           </div>
         </div>
