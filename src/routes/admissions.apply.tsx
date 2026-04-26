@@ -3,6 +3,7 @@ import { SimplePage } from "@/components/site/SimplePage";
 import { useState } from "react";
 import { z } from "zod";
 import { Loader2, CheckCircle2 } from "lucide-react";
+import { supabase } from "@/integrations/supabase/client";
 
 const schema = z.object({
   student_name: z.string().trim().min(2, "Name is required").max(100),
