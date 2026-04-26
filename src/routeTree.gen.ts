@@ -9,10 +9,18 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as ResultsRouteImport } from './routes/results'
+import { Route as NewsRouteImport } from './routes/news'
+import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as FacultyRouteImport } from './routes/faculty'
+import { Route as DownloadsRouteImport } from './routes/downloads'
+import { Route as DisclosureRouteImport } from './routes/disclosure'
+import { Route as DateSheetRouteImport } from './routes/date-sheet'
+import { Route as CareersRouteImport } from './routes/careers'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AcademicsIndexRouteImport } from './routes/academics.index'
 import { Route as AboutIndexRouteImport } from './routes/about.index'
+import { Route as CoCurricularClubsRouteImport } from './routes/co-curricular.clubs'
 import { Route as AdmissionsTcRouteImport } from './routes/admissions.tc'
 import { Route as AdmissionsProcedureRouteImport } from './routes/admissions.procedure'
 import { Route as AdmissionsFeesRouteImport } from './routes/admissions.fees'
@@ -33,9 +41,44 @@ import { Route as AboutChairmanRouteImport } from './routes/about.chairman'
 import { Route as AboutAnnualReportRouteImport } from './routes/about.annual-report'
 import { Route as AboutAimsRouteImport } from './routes/about.aims'
 
+const ResultsRoute = ResultsRouteImport.update({
+  id: '/results',
+  path: '/results',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NewsRoute = NewsRouteImport.update({
+  id: '/news',
+  path: '/news',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GalleryRoute = GalleryRouteImport.update({
+  id: '/gallery',
+  path: '/gallery',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FacultyRoute = FacultyRouteImport.update({
   id: '/faculty',
   path: '/faculty',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DownloadsRoute = DownloadsRouteImport.update({
+  id: '/downloads',
+  path: '/downloads',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DisclosureRoute = DisclosureRouteImport.update({
+  id: '/disclosure',
+  path: '/disclosure',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DateSheetRoute = DateSheetRouteImport.update({
+  id: '/date-sheet',
+  path: '/date-sheet',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CareersRoute = CareersRouteImport.update({
+  id: '/careers',
+  path: '/careers',
   getParentRoute: () => rootRouteImport,
 } as any)
 const IndexRoute = IndexRouteImport.update({
@@ -51,6 +94,11 @@ const AcademicsIndexRoute = AcademicsIndexRouteImport.update({
 const AboutIndexRoute = AboutIndexRouteImport.update({
   id: '/about/',
   path: '/about/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoCurricularClubsRoute = CoCurricularClubsRouteImport.update({
+  id: '/co-curricular/clubs',
+  path: '/co-curricular/clubs',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdmissionsTcRoute = AdmissionsTcRouteImport.update({
@@ -152,7 +200,14 @@ const AboutAimsRoute = AboutAimsRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/careers': typeof CareersRoute
+  '/date-sheet': typeof DateSheetRoute
+  '/disclosure': typeof DisclosureRoute
+  '/downloads': typeof DownloadsRoute
   '/faculty': typeof FacultyRoute
+  '/gallery': typeof GalleryRoute
+  '/news': typeof NewsRoute
+  '/results': typeof ResultsRoute
   '/about/aims': typeof AboutAimsRoute
   '/about/annual-report': typeof AboutAnnualReportRoute
   '/about/chairman': typeof AboutChairmanRoute
@@ -172,12 +227,20 @@ export interface FileRoutesByFullPath {
   '/admissions/fees': typeof AdmissionsFeesRoute
   '/admissions/procedure': typeof AdmissionsProcedureRoute
   '/admissions/tc': typeof AdmissionsTcRoute
+  '/co-curricular/clubs': typeof CoCurricularClubsRoute
   '/about/': typeof AboutIndexRoute
   '/academics/': typeof AcademicsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/careers': typeof CareersRoute
+  '/date-sheet': typeof DateSheetRoute
+  '/disclosure': typeof DisclosureRoute
+  '/downloads': typeof DownloadsRoute
   '/faculty': typeof FacultyRoute
+  '/gallery': typeof GalleryRoute
+  '/news': typeof NewsRoute
+  '/results': typeof ResultsRoute
   '/about/aims': typeof AboutAimsRoute
   '/about/annual-report': typeof AboutAnnualReportRoute
   '/about/chairman': typeof AboutChairmanRoute
@@ -197,13 +260,21 @@ export interface FileRoutesByTo {
   '/admissions/fees': typeof AdmissionsFeesRoute
   '/admissions/procedure': typeof AdmissionsProcedureRoute
   '/admissions/tc': typeof AdmissionsTcRoute
+  '/co-curricular/clubs': typeof CoCurricularClubsRoute
   '/about': typeof AboutIndexRoute
   '/academics': typeof AcademicsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/careers': typeof CareersRoute
+  '/date-sheet': typeof DateSheetRoute
+  '/disclosure': typeof DisclosureRoute
+  '/downloads': typeof DownloadsRoute
   '/faculty': typeof FacultyRoute
+  '/gallery': typeof GalleryRoute
+  '/news': typeof NewsRoute
+  '/results': typeof ResultsRoute
   '/about/aims': typeof AboutAimsRoute
   '/about/annual-report': typeof AboutAnnualReportRoute
   '/about/chairman': typeof AboutChairmanRoute
@@ -223,6 +294,7 @@ export interface FileRoutesById {
   '/admissions/fees': typeof AdmissionsFeesRoute
   '/admissions/procedure': typeof AdmissionsProcedureRoute
   '/admissions/tc': typeof AdmissionsTcRoute
+  '/co-curricular/clubs': typeof CoCurricularClubsRoute
   '/about/': typeof AboutIndexRoute
   '/academics/': typeof AcademicsIndexRoute
 }
@@ -230,7 +302,14 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/careers'
+    | '/date-sheet'
+    | '/disclosure'
+    | '/downloads'
     | '/faculty'
+    | '/gallery'
+    | '/news'
+    | '/results'
     | '/about/aims'
     | '/about/annual-report'
     | '/about/chairman'
@@ -250,12 +329,20 @@ export interface FileRouteTypes {
     | '/admissions/fees'
     | '/admissions/procedure'
     | '/admissions/tc'
+    | '/co-curricular/clubs'
     | '/about/'
     | '/academics/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/careers'
+    | '/date-sheet'
+    | '/disclosure'
+    | '/downloads'
     | '/faculty'
+    | '/gallery'
+    | '/news'
+    | '/results'
     | '/about/aims'
     | '/about/annual-report'
     | '/about/chairman'
@@ -275,12 +362,20 @@ export interface FileRouteTypes {
     | '/admissions/fees'
     | '/admissions/procedure'
     | '/admissions/tc'
+    | '/co-curricular/clubs'
     | '/about'
     | '/academics'
   id:
     | '__root__'
     | '/'
+    | '/careers'
+    | '/date-sheet'
+    | '/disclosure'
+    | '/downloads'
     | '/faculty'
+    | '/gallery'
+    | '/news'
+    | '/results'
     | '/about/aims'
     | '/about/annual-report'
     | '/about/chairman'
@@ -300,13 +395,21 @@ export interface FileRouteTypes {
     | '/admissions/fees'
     | '/admissions/procedure'
     | '/admissions/tc'
+    | '/co-curricular/clubs'
     | '/about/'
     | '/academics/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CareersRoute: typeof CareersRoute
+  DateSheetRoute: typeof DateSheetRoute
+  DisclosureRoute: typeof DisclosureRoute
+  DownloadsRoute: typeof DownloadsRoute
   FacultyRoute: typeof FacultyRoute
+  GalleryRoute: typeof GalleryRoute
+  NewsRoute: typeof NewsRoute
+  ResultsRoute: typeof ResultsRoute
   AboutAimsRoute: typeof AboutAimsRoute
   AboutAnnualReportRoute: typeof AboutAnnualReportRoute
   AboutChairmanRoute: typeof AboutChairmanRoute
@@ -326,17 +429,67 @@ export interface RootRouteChildren {
   AdmissionsFeesRoute: typeof AdmissionsFeesRoute
   AdmissionsProcedureRoute: typeof AdmissionsProcedureRoute
   AdmissionsTcRoute: typeof AdmissionsTcRoute
+  CoCurricularClubsRoute: typeof CoCurricularClubsRoute
   AboutIndexRoute: typeof AboutIndexRoute
   AcademicsIndexRoute: typeof AcademicsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/results': {
+      id: '/results'
+      path: '/results'
+      fullPath: '/results'
+      preLoaderRoute: typeof ResultsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/news': {
+      id: '/news'
+      path: '/news'
+      fullPath: '/news'
+      preLoaderRoute: typeof NewsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gallery': {
+      id: '/gallery'
+      path: '/gallery'
+      fullPath: '/gallery'
+      preLoaderRoute: typeof GalleryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/faculty': {
       id: '/faculty'
       path: '/faculty'
       fullPath: '/faculty'
       preLoaderRoute: typeof FacultyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/downloads': {
+      id: '/downloads'
+      path: '/downloads'
+      fullPath: '/downloads'
+      preLoaderRoute: typeof DownloadsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/disclosure': {
+      id: '/disclosure'
+      path: '/disclosure'
+      fullPath: '/disclosure'
+      preLoaderRoute: typeof DisclosureRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/date-sheet': {
+      id: '/date-sheet'
+      path: '/date-sheet'
+      fullPath: '/date-sheet'
+      preLoaderRoute: typeof DateSheetRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/careers': {
+      id: '/careers'
+      path: '/careers'
+      fullPath: '/careers'
+      preLoaderRoute: typeof CareersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/': {
@@ -358,6 +511,13 @@ declare module '@tanstack/react-router' {
       path: '/about'
       fullPath: '/about/'
       preLoaderRoute: typeof AboutIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/co-curricular/clubs': {
+      id: '/co-curricular/clubs'
+      path: '/co-curricular/clubs'
+      fullPath: '/co-curricular/clubs'
+      preLoaderRoute: typeof CoCurricularClubsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admissions/tc': {
@@ -498,7 +658,14 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CareersRoute: CareersRoute,
+  DateSheetRoute: DateSheetRoute,
+  DisclosureRoute: DisclosureRoute,
+  DownloadsRoute: DownloadsRoute,
   FacultyRoute: FacultyRoute,
+  GalleryRoute: GalleryRoute,
+  NewsRoute: NewsRoute,
+  ResultsRoute: ResultsRoute,
   AboutAimsRoute: AboutAimsRoute,
   AboutAnnualReportRoute: AboutAnnualReportRoute,
   AboutChairmanRoute: AboutChairmanRoute,
@@ -518,6 +685,7 @@ const rootRouteChildren: RootRouteChildren = {
   AdmissionsFeesRoute: AdmissionsFeesRoute,
   AdmissionsProcedureRoute: AdmissionsProcedureRoute,
   AdmissionsTcRoute: AdmissionsTcRoute,
+  CoCurricularClubsRoute: CoCurricularClubsRoute,
   AboutIndexRoute: AboutIndexRoute,
   AcademicsIndexRoute: AcademicsIndexRoute,
 }
