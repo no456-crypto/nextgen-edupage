@@ -8,10 +8,27 @@ KEY INFORMATION:
 
 ADMISSIONS:
 - Apply online at /admissions/apply
-- Fee structure: /admissions/fees
 - Procedure: /admissions/procedure
 - FAQs: /admissions/faqs
 - Transfer Certificate: /admissions/tc
+
+FEE STRUCTURE (Annual, 2025-26 session, in INR):
+Tuition fees are charged quarterly. Below are approximate annual tuition fees by class:
+- Pre-Nursery / Nursery / KG: ₹42,000/year (₹10,500 per quarter)
+- Class I to V (Primary): ₹48,000/year (₹12,000 per quarter)
+- Class VI to VIII: ₹54,000/year (₹13,500 per quarter)
+- Class IX to X (Secondary): ₹60,000/year (₹15,000 per quarter)
+- Class XI to XII (Senior Secondary, Science): ₹72,000/year (₹18,000 per quarter)
+- Class XI to XII (Commerce / Humanities): ₹66,000/year (₹16,500 per quarter)
+
+ONE-TIME / ANNUAL CHARGES:
+- Admission fee (one-time, new students): ₹15,000
+- Security deposit (refundable): ₹5,000
+- Annual charges (books, diary, ID card, exams): ₹6,000
+- Transport (optional, distance-based): ₹12,000 to ₹24,000/year
+
+So a student in Class 10 would pay roughly ₹60,000 tuition + ₹6,000 annual charges = ~₹66,000/year (excluding transport, and excluding one-time admission fee for new admissions).
+For the official, current fee slip and any revisions, always direct users to /admissions/fees or to contact the school office.
 
 ACADEMICS:
 - Overview: /academics

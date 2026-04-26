@@ -56,8 +56,8 @@ function Home() {
               A CBSE‑affiliated co‑educational institution in Hisar where rigorous academics, the arts, sport and service shape every child for life beyond school.
             </p>
             <div className="mt-8 flex flex-wrap gap-3 animate-fade-up" style={{ animationDelay: "0.2s" }}>
-              <Link to="/admissions/apply" className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow">
-                Apply Online <ArrowRight className="h-4 w-4" />
+              <Link to="/admissions/apply" className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow whitespace-nowrap">
+                Apply Online <ArrowRight className="h-4 w-4 shrink-0" />
               </Link>
               <Link to="/about" className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3 text-sm font-medium hover:border-primary hover:text-primary transition-colors">
                 Discover the School
@@ -267,8 +267,8 @@ function Home() {
             <div>
               <SectionTitle eyebrow="Admissions Open" title="Begin your child's Saint Mary's journey." description="Applications for Pre‑Nursery to Class XI are now open for the 2025–26 session." />
               <div className="mt-8 flex flex-wrap gap-3">
-                <Link to="/admissions/apply" className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow">
-                  Apply Online <ArrowRight className="h-4 w-4" />
+                <Link to="/admissions/apply" className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow whitespace-nowrap">
+                  Apply Online <ArrowRight className="h-4 w-4 shrink-0" />
                 </Link>
                 <Link to="/admissions/procedure" className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium hover:border-primary hover:text-primary">
                   View Procedure
