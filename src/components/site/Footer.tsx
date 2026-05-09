@@ -13,15 +13,15 @@ export function Footer() {
                 <GraduationCap className="h-5 w-5 text-primary-foreground" />
               </div>
               <div>
-                <div className="font-display text-xl text-cream">Saint Mary's</div>
+                <div className="font-display text-xl text-cream">St. Mary's School</div>
                 <div className="text-[10px] uppercase tracking-[0.2em] text-cream/60">
-                  International School
+                  Hisar · CBSE
                 </div>
               </div>
             </Link>
             <p className="mt-6 text-sm leading-relaxed text-cream/70 max-w-sm">
-              Nurturing curious minds, compassionate hearts, and confident leaders since 1998.
-              A CBSE‑affiliated co‑educational institution in Hisar, Haryana.
+              A CBSE co‑educational school on Tosham Road, Hisar — developing intellectual curiosity
+              and personal growth through Humanities, Science and Commerce streams under NEP guidelines.
             </p>
             <div className="mt-6 flex gap-3">
               {[Facebook, Instagram, Youtube, Linkedin].map((Icon, i) => (
@@ -65,15 +65,15 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-cream/70">
               <li className="flex gap-3">
                 <MapPin className="h-4 w-4 mt-0.5 text-gold shrink-0" />
-                <span>Sector 14, Civil Lines, Hisar, Haryana 125001, India</span>
+                <span>Tosham Road, Hisar — 125 005, Haryana, India</span>
               </li>
               <li className="flex gap-3">
                 <Phone className="h-4 w-4 mt-0.5 text-gold shrink-0" />
-                <span>+91 1662 234 567 · +91 98123 45678</span>
+                <a href="tel:+918607777930" className="hover:text-gold">8607777930 · 8607777931 · 8295052282</a>
               </li>
               <li className="flex gap-3">
                 <Mail className="h-4 w-4 mt-0.5 text-gold shrink-0" />
-                <span>info@saintmarys.edu.in</span>
+                <a href="mailto:stmary9hsr.hr@gmail.com" className="hover:text-gold break-all">stmary9hsr.hr@gmail.com</a>
               </li>
             </ul>
             <div className="mt-6 rounded-xl bg-cream/5 border border-cream/10 p-4">
@@ -84,7 +84,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 pt-6 border-t border-cream/10 flex flex-col sm:flex-row justify-between gap-3 text-xs text-cream/50">
-          <div>© {new Date().getFullYear()} Saint Mary's School. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} St. Mary's School, Hisar. All rights reserved.</div>
           <div className="flex gap-5">
             <Link to="/disclosure" className="hover:text-gold">Mandatory Disclosure</Link>
             <a href="#" className="hover:text-gold">Privacy</a>
