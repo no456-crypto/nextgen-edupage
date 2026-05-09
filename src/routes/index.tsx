@@ -3,6 +3,7 @@ import {
   ArrowRight, BookOpen, Calendar, Download, FileText,
   GraduationCap, Trophy, Users, Sparkles, Building2,
   Microscope, Palette, Music2, Heart, Award, ChevronRight,
+  Bot, Cpu, Rocket, ShieldCheck,
 } from "lucide-react";
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { FeatureCard } from "@/components/site/FeatureCard";
@@ -44,6 +45,10 @@ function Home() {
     <SiteLayout>
       {/* HERO */}
       <section className="relative pt-24 lg:pt-28 overflow-hidden">
+        {/* Futuristic background accents */}
+        <div aria-hidden className="absolute inset-0 bg-grid pointer-events-none" />
+        <div aria-hidden className="glow-orb animate-pulse-glow h-96 w-96 -top-20 -left-20 bg-primary/40" />
+        <div aria-hidden className="glow-orb animate-pulse-glow h-80 w-80 top-40 right-0 bg-gold/30" style={{ animationDelay: "2s" }} />
         <div className="mx-auto max-w-7xl px-4 lg:px-8 pt-12 lg:pt-16 pb-10 lg:pb-12">
           <div className="max-w-3xl relative z-10">
             <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary-soft/60 px-3 py-1 text-xs uppercase tracking-[0.18em] text-primary mb-6 animate-fade-in">
@@ -124,6 +129,51 @@ function Home() {
             <FeatureCard icon={Calendar} title="Exam Date Sheet" description="Latest examination schedules for Pre‑Board, Term and Annual exams." to="/date-sheet" />
             <FeatureCard icon={Trophy} title="Results" description="Board and class‑wise result publications, toppers and pass percentages." to="/results" />
             <FeatureCard icon={GraduationCap} title="Apply for Admission" description="Begin your child's Saint Mary's journey — fill the online application." to="/admissions/apply" />
+          </div>
+        </div>
+      </section>
+
+      {/* FUTURE-READY / AI SECTION */}
+      <section className="relative py-20 lg:py-28 overflow-hidden bg-ink text-cream">
+        <div aria-hidden className="absolute inset-0 bg-grid opacity-40 pointer-events-none" />
+        <div aria-hidden className="glow-orb animate-pulse-glow h-96 w-96 top-10 left-1/2 -translate-x-1/2 bg-primary/50" />
+        <div className="relative mx-auto max-w-7xl px-4 lg:px-8">
+          <div className="max-w-3xl">
+            <div className="inline-flex items-center gap-2 rounded-full border border-gold/30 bg-gold/10 px-3 py-1 text-xs uppercase tracking-[0.2em] text-gold mb-6">
+              <Cpu className="h-3 w-3" /> Future-Ready Learning
+            </div>
+            <h2 className="font-display text-4xl md:text-5xl lg:text-6xl leading-tight">
+              An <em className="not-italic text-gold">AI-powered</em> campus, built for tomorrow's leaders.
+            </h2>
+            <p className="mt-5 text-lg text-cream/75 max-w-2xl">
+              From a 24/7 AI admissions counsellor to robotics labs and immersive learning — Saint Mary's prepares students for the careers of 2030 and beyond.
+            </p>
+          </div>
+
+          <div className="mt-12 grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+            {[
+              { i: Bot, t: "AI Admissions Counsellor", d: "Get instant answers about fees, classes & process — anytime." },
+              { i: Rocket, t: "Robotics & STEM Labs", d: "Hands-on AI, IoT, drones and 3D printing from Class VI." },
+              { i: Cpu, t: "Smart Classrooms", d: "Interactive panels, adaptive learning and AR-powered lessons." },
+              { i: ShieldCheck, t: "Safe Digital Campus", d: "Biometric attendance, RFID gates and parent-app updates." },
+            ].map((f) => (
+              <div key={f.t} className="group rounded-2xl border border-cream/10 bg-cream/[0.03] backdrop-blur p-6 hover:border-gold/40 hover:bg-cream/[0.06] transition">
+                <div className="h-11 w-11 rounded-xl bg-gradient-emerald grid place-items-center shadow-glow group-hover:scale-110 transition">
+                  <f.i className="h-5 w-5 text-primary-foreground" />
+                </div>
+                <div className="mt-5 font-display text-xl">{f.t}</div>
+                <p className="mt-2 text-sm text-cream/70">{f.d}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-12 flex flex-wrap gap-3">
+            <Link to="/admissions/apply" className="inline-flex items-center gap-2 rounded-full bg-gold text-gold-foreground px-6 py-3 text-sm font-medium hover:opacity-90 transition shadow-glow whitespace-nowrap">
+              Reserve a Seat for 2025–26 <ArrowRight className="h-4 w-4 shrink-0" />
+            </Link>
+            <Link to="/academics" className="inline-flex items-center gap-2 rounded-full border border-cream/20 px-6 py-3 text-sm font-medium hover:border-gold hover:text-gold transition">
+              Explore Curriculum
+            </Link>
           </div>
         </div>
       </section>
