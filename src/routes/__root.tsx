@@ -42,6 +42,36 @@ export const Route = createRootRoute({
       { name: "twitter:description", content: "NextGen School Portal is a modern, engaging school website platform." },
       { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/3c0057c1-04bf-4306-acf4-e9814d3131c8/id-preview-23bd6295--a226d5ed-4d9b-42bd-9fe2-1318637bc152.lovable.app-1777111331112.png" },
       { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/3c0057c1-04bf-4306-acf4-e9814d3131c8/id-preview-23bd6295--a226d5ed-4d9b-42bd-9fe2-1318637bc152.lovable.app-1777111331112.png" },
+      { name: "keywords", content: "Saint Mary's School Hisar, CBSE school Hisar, best school Hisar Haryana, admissions 2025-26, co-educational school, Tosham Road school" },
+      { name: "robots", content: "index, follow, max-image-preview:large" },
+      { name: "author", content: "Saint Mary's School" },
+      { name: "theme-color", content: "#0e6b4f" },
+      { property: "og:locale", content: "en_IN" },
+      { property: "og:site_name", content: "Saint Mary's School" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "School",
+          name: "Saint Mary's School",
+          description:
+            "CBSE co-educational school in Hisar, Haryana — nurturing curiosity, character and leadership since 1998.",
+          url: "https://nextgen-edupage.lovable.app",
+          telephone: "+91-1662-000000",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Tosham Road",
+            addressLocality: "Hisar",
+            addressRegion: "Haryana",
+            postalCode: "125001",
+            addressCountry: "IN",
+          },
+          sameAs: [],
+          foundingDate: "1998",
+        }),
+      },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

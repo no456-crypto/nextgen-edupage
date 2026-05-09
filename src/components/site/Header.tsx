@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { Menu, X, ChevronDown, GraduationCap, Search } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { SmartSearch } from "./SmartSearch";
+import { ThemeToggle } from "./ThemeToggle";
 
 type NavItem = {
   label: string;
@@ -164,6 +165,7 @@ export function Header() {
               <Search className="h-3.5 w-3.5" />
               <span className="hidden md:inline">Search…</span>
             </button>
+            <ThemeToggle />
             <Link
               to="/admissions/apply"
               className="hidden sm:inline-flex items-center rounded-full bg-primary text-primary-foreground px-4 py-2 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow whitespace-nowrap"
