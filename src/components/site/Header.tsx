@@ -107,9 +107,9 @@ export function Header() {
               <GraduationCap className="h-4.5 w-4.5 text-primary-foreground" />
             </div>
             <div className="leading-tight">
-              <div className="font-display text-base tracking-tight">Saint Mary's</div>
+              <div className="font-display text-base tracking-tight">St. Mary's School</div>
               <div className="text-[9px] uppercase tracking-[0.18em] text-muted-foreground">
-                International School
+                Hisar · CBSE
               </div>
             </div>
           </Link>

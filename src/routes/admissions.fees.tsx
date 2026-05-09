@@ -130,7 +130,7 @@ function FeesPage() {
           <li>Transport, uniform and meal charges are billed separately.</li>
           <li>Security deposit is refundable on completion of schooling, less any dues.</li>
           <li>Miscellaneous fee covers I‑Card, Almanac, group photograph, medical & health aid, insurance and school magazine.</li>
-          <li>Sibling and merit‑based concessions are available — please write to <a className="text-primary underline" href="mailto:admissions@saintmarys.edu.in">admissions@saintmarys.edu.in</a>.</li>
+          <li>Sibling and merit‑based concessions may be available — please contact the school office at <a className="text-primary underline" href="mailto:stmary9hsr.hr@gmail.com">stmary9hsr.hr@gmail.com</a> or call 8607777930.</li>
         </ul>
       </div>
     </SimplePage>
