@@ -111,7 +111,7 @@
 .dark {
   --background: oklch(0.16 0.02 165);
   --cream: oklch(0.20 0.025 165);
-  --foreground: oklch(0.96 0.012 95);
+  --foreground: oklch(0.985 0.012 95);
   --ink: oklch(0.10 0.015 165);
 
   --card: oklch(0.20 0.022 165);
@@ -127,7 +127,7 @@
   --secondary-foreground: oklch(0.96 0.012 95);
 
   --muted: oklch(0.24 0.02 165);
-  --muted-foreground: oklch(0.70 0.02 160);
+  --muted-foreground: oklch(0.82 0.025 160);
 
   --accent: oklch(0.30 0.08 162);
   --accent-foreground: oklch(0.92 0.05 162);
