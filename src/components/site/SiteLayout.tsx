@@ -8,7 +8,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
-      <main className="flex-1">{children}</main>
+      <main className="flex-1 pb-20 sm:pb-0">{children}</main>
       <Footer />
       <ChatWidget />
       {/* Sticky mobile Apply CTA — drives registrations */}

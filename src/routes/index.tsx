@@ -54,7 +54,7 @@ function Home() {
             <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary-soft/60 px-3 py-1 text-xs uppercase tracking-[0.18em] text-primary mb-6 animate-fade-in">
               <Sparkles className="h-3 w-3" /> Admissions 2025–26 Open
             </div>
-            <h1 className="font-display text-5xl md:text-6xl lg:text-7xl leading-[1.05] text-balance animate-fade-up">
+            <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.08] text-balance animate-fade-up">
               Where curious minds grow into <em className="text-primary not-italic">confident</em> leaders.
             </h1>
             <p className="mt-6 text-lg text-muted-foreground max-w-2xl text-pretty animate-fade-up" style={{ animationDelay: "0.1s" }}>
