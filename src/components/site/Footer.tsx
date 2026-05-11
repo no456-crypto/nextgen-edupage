@@ -7,7 +7,7 @@ export function Footer() {
       <div className="absolute inset-x-0 -top-px h-px bg-gradient-to-r from-transparent via-gold/40 to-transparent" />
       <div className="mx-auto max-w-7xl px-4 lg:px-8 py-16">
         <div className="grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-4">
+          <div className="lg:col-span-4 text-yellow-400 [&_*]:!text-yellow-400">
             <Link to="/" className="inline-flex items-center gap-3">
               <div className="h-11 w-11 rounded-xl bg-gradient-emerald grid place-items-center">
                 <GraduationCap className="h-5 w-5 text-primary-foreground" />
