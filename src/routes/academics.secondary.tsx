@@ -2,16 +2,30 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose, ProseLayout, CalloutCard } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/academics/secondary")({
-  head: () => ({ meta: [{ title: "Secondary (VI–X) — Saint Mary's" }] }),
+  head: () => ({ meta: [{ title: "Secondary (VI–X) — St. Mary's School, Hisar" }] }),
   component: () => (
     <SimplePage eyebrow="Academics" title="Secondary Section · Classes VI to X" breadcrumbs={[{ label: "Academics", to: "/academics" }, { label: "Secondary" }]}>
-      <ProseLayout sidebar={<CalloutCard title="Languages offered" items={["English (compulsory)", "Hindi", "Sanskrit", "French", "German (Class IX onward)"]} />}>
+      <ProseLayout sidebar={<CalloutCard title="At a glance" items={["Classes VI to X", "Specialist subject teachers", "Science, Computing, Arts, Languages", "Inter-school sports & projects", "CBSE All India Secondary Exam (Class X)"]} />}>
         <Prose>
-          <p>Secondary school is when learners begin to think like specialists — physicists, historians, writers — without losing the breadth of their education. Our timetable protects depth in every discipline.</p>
-          <h2>Curriculum</h2>
-          <p>CBSE syllabus (NCERT textbooks), enriched with departmental project work in every subject. Class X students sit the CBSE All India Secondary School Examination.</p>
-          <h2>Lab time</h2>
-          <p>Every Science subject has a minimum of one lab period per week from Class VI. Mathematics moves into the Maths Lab fortnightly. Computer Science is hands‑on from day one.</p>
+          <p>
+            Secondary education at St. Mary's begins for most students at the age of 11. From the age of 11 to 16
+            students study a broad range of subjects such as music, sciences, mathematics and more.
+          </p>
+          <h2>What we set out to do</h2>
+          <p>
+            The school tries to create love, unity and patriotism among all students. This leads to the promotion of
+            peace generally and respect for the country. From primary school to secondary school students are
+            introduced to more subjects like Computer Studies, Arts, Craft, Music, Business Studies, Physics,
+            Chemistry — so they can choose the subjects they are most interested in for their future career.
+          </p>
+          <h2>Science, sport, environment</h2>
+          <p>
+            Students take part in science symposiums and projects where they create innovative projects and
+            research. They are prepared for a rapidly changing economy and learn to socialise, make presentations and
+            speak in public. Through different sports they express their talents fully through inter-school
+            competitions. Through Biology and Geography they learn about the environment and the importance of caring
+            for it.
+          </p>
         </Prose>
       </ProseLayout>
     </SimplePage>

@@ -1,28 +1,73 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { SimplePage, IconTile } from "@/components/site/SimplePage";
-import { BookOpen, Brain, Microscope, Globe2, Compass, Library, ArrowRight } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
+import { SimplePage, Prose, ProseLayout, CalloutCard } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/academics/")({
-  head: () => ({ meta: [{ title: "Academics — Saint Mary's" }, { name: "description", content: "Pre‑Nursery to Class XII CBSE curriculum, taught through inquiry, projects and lots of conversation." }] }),
+  head: () => ({
+    meta: [
+      { title: "Academics Overview — St. Mary's School, Hisar" },
+      { name: "description", content: "Progressive, learner-centric pedagogy spanning Primary, Middle and Senior School at St. Mary's, Hisar." },
+    ],
+  }),
   component: () => (
-    <SimplePage eyebrow="Academics" title="A curriculum that makes thinking visible." description="We follow the CBSE framework — and we treat it as a starting point, not a ceiling." breadcrumbs={[{ label: "Home", to: "/" }, { label: "Academics" }]}>
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
-        <IconTile icon={BookOpen} title="Primary (I–V)" description="Foundational literacy and numeracy through play, story and project work." />
-        <IconTile icon={Brain} title="Secondary (VI–X)" description="Deepening subject expertise with inquiry, lab work and discussion." />
-        <IconTile icon={Globe2} title="Senior Secondary (XI–XII)" description="Three streams — Science, Commerce, Humanities — with university‑style seminars." />
-        <IconTile icon={Microscope} title="Eleven Laboratories" description="Physics, Chemistry, Biology, Robotics, Maths Lab, Junior Science, three computer labs and more." />
-        <IconTile icon={Library} title="Library & Research" description="12,000+ titles, JSTOR access, dedicated research mentors for senior students." />
-        <IconTile icon={Compass} title="Guidance & Counselling" description="Full‑time counsellors and a structured careers programme from Class IX." />
-      </div>
-      <div className="rounded-2xl bg-gradient-emerald text-cream p-8 lg:p-10 flex flex-col lg:flex-row gap-6 lg:items-center justify-between">
-        <div>
-          <div className="text-xs uppercase tracking-[0.2em] text-gold mb-2">Explore further</div>
-          <h2 className="font-display text-2xl lg:text-3xl">Dive into our learning environment</h2>
-        </div>
-        <Link to="/academics/environment" className="inline-flex items-center gap-2 rounded-full bg-cream text-ink px-6 py-3 text-sm font-medium hover:bg-gold transition-colors">
-          See how we teach <ArrowRight className="h-4 w-4" />
-        </Link>
-      </div>
+    <SimplePage
+      eyebrow="Academics"
+      title="Academics at St. Mary's"
+      description="A community of evolving learners — multi-skill, learner-centric, value-based."
+      breadcrumbs={[{ label: "Home", to: "/" }, { label: "Academics" }]}
+    >
+      <ProseLayout
+        sidebar={
+          <CalloutCard
+            title="Explore Academics"
+            items={["Learning Environment", "Primary Section (I–V)", "Secondary (VI–X)", "Senior Secondary (XI–XII)", "Counselling", "Book List"]}
+            to="/academics/environment"
+            ctaLabel="See the environment"
+          />
+        }
+      >
+        <Prose>
+          <p>
+            St. Mary's School nurtures a community of evolving learners by providing engaging educational experiences
+            through progressive pedagogical practices. The curriculum focuses on multi-skill, learner-centric
+            activities to develop thinking skills, action-oriented abilities and value-based societal sensibilities.
+          </p>
+          <p>
+            Inspired by great thinkers and educationists like Mahatma Gandhi, Nelson Mandela, Rabindranath Tagore and
+            J. Krishnamurthy, we groom children to be nation builders and catalysts of change. Our team of qualified
+            teachers is committed to providing a comprehensive learning programme — individualised for different types
+            of learners — that ensures every child emerges a 'Winner'.
+          </p>
+          <h2>Primary School</h2>
+          <p>
+            The junior school has a well-designed curriculum to meet the needs of modern times. Children indulge in
+            multifarious activities throughout the year — Art Competitions, Annual Days, Grandparents Day, Magic Shows,
+            Class Presentations — that mould them into multifaceted personalities. Special Assemblies on Diwali,
+            Dussehra, Christmas, Children's Day, Republic Day and Independence Day teach the value of cultural
+            festivals. Computers are an integral part of the curriculum from the earliest years.
+          </p>
+          <h2>Middle School</h2>
+          <p>
+            The middle school curriculum marks a shift from teaching to learning. The focus is on equipping students
+            with essential skills and giving them confidence to use them effectively in real-life situations.
+            Interaction between learner and teacher is emphasised; collaborative learning, projects and practical
+            exercises encourage interaction among students. The curriculum lays stress on knowledge beyond books and
+            discourages rote learning.
+          </p>
+          <h2>Senior School</h2>
+          <p>
+            In the senior wing the pedagogy is 'Child Centred' — interactive, experimental and facilitative. Project
+            Based Learning, Field Visits, Debates, Declamations, Symposiums, Power Point Presentations, Panel
+            Discussions, Community Service Projects and Guest Lectures by eminent personalities from diversified
+            portfolios are regular features. Stretching the boundaries of learning leaves an indelible imprint on the
+            students' minds.
+          </p>
+          <h2>Professional Development</h2>
+          <p>
+            Continuous Professional Development Programs ensure the teaching fraternity is always updated with the
+            latest in technology and pedagogy, so we can meet the needs of a vibrant and robust society.
+          </p>
+        </Prose>
+      </ProseLayout>
     </SimplePage>
   ),
 });

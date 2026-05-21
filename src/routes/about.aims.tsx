@@ -2,19 +2,31 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/about/aims")({
-  head: () => ({ meta: [{ title: "Aims of Education — Saint Mary's" }, { name: "description", content: "The seven aims that shape our curriculum and culture." }] }),
+  head: () => ({ meta: [{ title: "Aims & Objectives — St. Mary's School, Hisar" }, { name: "description", content: "Our aims — holistic, harmonious development of every child." }] }),
   component: () => (
-    <SimplePage eyebrow="About" title="Aims of Education" breadcrumbs={[{ label: "Home", to: "/" }, { label: "About", to: "/about" }, { label: "Aims" }]}>
+    <SimplePage eyebrow="About" title="Aims & Objectives" breadcrumbs={[{ label: "Home", to: "/" }, { label: "About", to: "/about" }, { label: "Aims" }]}>
       <Prose>
-        <p>Seven aims, agreed by our faculty and re‑examined every five years, shape what we teach and how we teach it.</p>
+        <p>
+          The primary aim of St. Mary's School is to develop a child <strong>harmoniously and holistically</strong> by
+          emphasizing on his/her physical, cognitive, emotional, aesthetic, social and spiritual needs.
+        </p>
+        <p>
+          The school focuses on the attainment of full potential of every child in all areas of activity. It also lays
+          emphasis on total personality development, conceptual ability and skill development through its own
+          exclusively developed and structured curriculum.
+        </p>
+        <p>
+          Every child will get the freedom and space for individual expression and growth to become a{" "}
+          <strong>self-reliant, self-motivated and confident</strong> human being.
+        </p>
+        <h2>Our six developmental focus areas</h2>
         <ol>
-          <li><strong>Intellectual depth.</strong> To cultivate disciplined thinking across the sciences, humanities and the arts.</li>
-          <li><strong>Creative expression.</strong> To give every learner fluency in at least one creative or performing art.</li>
-          <li><strong>Physical wellbeing.</strong> To build lifelong habits of fitness, sport and outdoor adventure.</li>
-          <li><strong>Emotional intelligence.</strong> To help children name, understand and care for their inner lives.</li>
-          <li><strong>Ethical grounding.</strong> To form a personal moral compass through reflection, dialogue and example.</li>
-          <li><strong>Civic responsibility.</strong> To engage with the community beyond school gates through service learning.</li>
-          <li><strong>Joyful curiosity.</strong> To preserve, in every learner, the wonder they arrived with.</li>
+          <li><strong>Physical</strong> — fitness, sports and active habits for life.</li>
+          <li><strong>Cognitive</strong> — disciplined thinking across sciences, humanities and arts.</li>
+          <li><strong>Emotional</strong> — naming, understanding and caring for the inner life.</li>
+          <li><strong>Aesthetic</strong> — fluency in at least one creative or performing art.</li>
+          <li><strong>Social</strong> — collaboration, empathy and civic responsibility.</li>
+          <li><strong>Spiritual</strong> — a personal moral compass formed through reflection and example.</li>
         </ol>
       </Prose>
     </SimplePage>
