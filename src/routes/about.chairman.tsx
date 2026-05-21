@@ -2,21 +2,23 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, PersonCard } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/about/chairman")({
-  head: () => ({ meta: [{ title: "Chairman's Message — Saint Mary's" }] }),
+  head: () => ({ meta: [{ title: "Chairman's Message — St. Mary's School, Hisar" }] }),
   component: () => (
     <SimplePage eyebrow="Leadership" title="Chairman's Message" breadcrumbs={[{ label: "About", to: "/about" }, { label: "Chairman" }]}>
       <PersonCard
-        name="Mr. Rajeev Mehta"
-        role="Chairman, Board of Governors"
-        initials="RM"
+        name="Mr. Shyam Sunder Goyal"
+        role="Chairman"
+        initials="SG"
         color="gold"
-        message={`Dear parents and friends,
+        message={`Welcome to St. Mary's School website. Today, the role of a school is not only to pursue academic excellence but also to motivate and empower its students to be lifelong learners, critical thinkers and productive members of an ever-changing global society.
 
-When my parents founded this school in 1998, they had a single hope — that it would feel less like an institution and more like a community. Three decades later, walking the corridors of Saint Mary's still feels exactly that way to me.
+We strive to provide our students with an atmosphere for multifaceted development where every child is encouraged to channelize his/her potential in the pursuit of excellence. The primary focus is on the student and every child is involved actively in the learning process. We provide our students with the rich language environment that supports the development of critical and divergent thinkers who are able to work collaboratively with others.
 
-We measure ourselves not by the number of board toppers we produce — though we are proud of them — but by the kind of human beings who walk out of our gates at age eighteen. Are they kind? Are they curious? Are they capable of standing alone when it matters?
+We groom them to face challenges of tomorrow and encourage them to be socially conscious. We believe in the education by which character is formed, strength of mind is increased, the intellect is expanded and by which one can stand on his/her own feet.
 
-We invite you to come and see for yourself.`}
+Our team of dedicated and highly educated faculty strive to widen the students' horizon of learning as well as to ensure that the NEP goals are accomplished. We are constantly improving our teaching methodology so that it turns learning into a combination of classroom learning, research and a spirit for scientific discovery.
+
+"Education is not preparation for life; Education is life itself." If this sounds like the kind of environment that would suit you, I urge you to read more. Please feel free to visit us, confer with any of our learning community and I am confident you will join us in our journey.`}
       />
     </SimplePage>
   ),

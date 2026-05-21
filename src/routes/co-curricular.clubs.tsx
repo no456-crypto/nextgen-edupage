@@ -1,16 +1,231 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SimplePage, Prose } from "@/components/site/SimplePage";
+import { SimplePage, Prose, GridList } from "@/components/site/SimplePage";
+import { Sparkles, Calculator, Cpu, BookOpen, HeartHandshake, Trophy, Music2, Palette, Megaphone, MapPin, Shield, Home } from "lucide-react";
+
+const clubs = [
+  { icon: Sparkles, name: "Incredible India", desc: "Depicting cultural heritage, festivals and unity in diversity. Visits to historical places are regularly organised." },
+  { icon: Calculator, name: "Brain Tree", desc: "Enhancing mathematical skills through quizzes, questionnaires and math models." },
+  { icon: Cpu, name: "Computer Whiz", desc: "For students passionate about IT, computers and modern gadgets — learning more about how technology works." },
+  { icon: BookOpen, name: "Jagriti Club", desc: "A Hindi lovers' club — 'Kavita Vachan', 'Hasya Kavita', 'Kahaani Likho', 'Hindi-Saptah' and more." },
+  { icon: HeartHandshake, name: "Education for Life", desc: "Talk shows, counselling and role plays around social issues — balancing gender ratio, drug abuse and more." },
+];
+
+const houses = ["Venus", "Jupiter", "Mars", "Neptune"];
+
+const sports = [
+  "Aerobics", "Athletics", "Badminton", "Basketball", "Camping", "Cricket",
+  "Football", "Judo", "Skating", "Trekking", "Table Tennis", "Volleyball",
+];
+
+const sections = [
+  {
+    id: "clubs",
+    icon: Sparkles,
+    title: "Clubs",
+    body: (
+      <>
+        <Prose>
+          <p>
+            In an attempt to groom students in all aspects of life, the school has introduced various clubs to
+            participate in and voice thoughts. Time-to-time meetings and activities are held under these clubs, and
+            each student enrolls in at least two.
+          </p>
+        </Prose>
+        <div className="mt-6">
+          <GridList
+            items={clubs}
+            cols={3}
+            render={(c) => (
+              <div key={c.name} className="rounded-2xl border border-border bg-card p-6 hover-lift">
+                <div className="h-11 w-11 rounded-lg bg-primary-soft text-primary grid place-items-center mb-4">
+                  <c.icon className="h-5 w-5" />
+                </div>
+                <div className="font-display text-lg">{c.name}</div>
+                <p className="text-sm text-muted-foreground mt-1.5">{c.desc}</p>
+              </div>
+            )}
+          />
+        </div>
+      </>
+    ),
+  },
+  {
+    id: "houses",
+    icon: Home,
+    title: "House System",
+    body: (
+      <>
+        <Prose>
+          <p>
+            The school is divided into four houses. Each house is under the supervision of a House Mistress and has its
+            own Prefect and House Captains (Boys &amp; Girls), who are responsible for maintaining discipline. Various
+            inter-house competitions run through the year, and each child participates in one individual and two group
+            activities per session.
+          </p>
+        </Prose>
+        <div className="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {houses.map((h) => (
+            <div key={h} className="rounded-2xl border border-border bg-card p-6 text-center">
+              <div className="font-display text-2xl text-primary">{h}</div>
+            </div>
+          ))}
+        </div>
+      </>
+    ),
+  },
+  {
+    id: "trips",
+    icon: MapPin,
+    title: "Trips & Excursions",
+    body: (
+      <Prose>
+        <p>
+          "I hear and I forget; I see and I remember; I do and I comprehend." Excursions are an important part of
+          school education — travelling expands horizons and school life is incomplete without educational tours.
+        </p>
+        <p>
+          St. Mary's organises educational trips to strategically and historically important places so students can
+          reach for information beyond their textbooks. Every year, excursions are meticulously planned to add fun and
+          enthusiasm and to give students a break from their hectic daily schedule.
+        </p>
+      </Prose>
+    ),
+  },
+  {
+    id: "art-music",
+    icon: Palette,
+    title: "Art & Music",
+    body: (
+      <Prose>
+        <p>
+          Art and music are integral to find a child prodigy. The essence of art education involves active
+          collaborative learning, music, singing, acting, creative art, dance and other art forms which allow students
+          to grow actively, explore innovative thoughts and capabilities with their classmates.
+        </p>
+        <p>
+          Such activities encourage students to explore how to build a similar image, what resources they may acquire
+          and how to use their skills. Art and music are believed to stimulate the creative part of the brain and help
+          shape a person's growth.
+        </p>
+      </Prose>
+    ),
+  },
+  {
+    id: "sports",
+    icon: Trophy,
+    title: "Sports",
+    body: (
+      <>
+        <Prose>
+          <p>
+            St. Mary's offers opportunities for a vast range of sports through world-class facilities — a
+            beautifully maintained field for football, cricket and hockey; tennis, badminton and basketball courts; an
+            indoor fitness and sports stadium; two multipurpose Sports Halls, two dance studios and a Handball alley.
+          </p>
+          <p>
+            All sports are supported by excellent coaches, many of whom have represented their state or country. The
+            Physical Education &amp; Sports Department believes that the unique learning opportunities of physical
+            education should allow students to build knowledge, skills, positive attitude and personality.
+          </p>
+        </Prose>
+        <div className="mt-6 flex flex-wrap gap-2">
+          {sports.map((s) => (
+            <span key={s} className="rounded-full border border-border bg-card px-4 py-1.5 text-xs">{s}</span>
+          ))}
+        </div>
+      </>
+    ),
+  },
+  {
+    id: "assembly",
+    icon: Megaphone,
+    title: "Special Assembly",
+    body: (
+      <Prose>
+        <p>
+          Well planned and well executed Morning Assemblies help children identify their talents, set future goals and
+          develop intra-personal intelligence. They serve as a platform for transmitting cultural values and sharing
+          information about school activities and current events.
+        </p>
+        <p>
+          <strong>Special Assemblies</strong> are an important part of school education. Through them, each child can
+          develop leadership skills. They provide opportunities to reinforce and instill values such as respect,
+          empathy and kindness — exposing students to positive role models and examples that encourage them to embrace
+          these values in their daily lives.
+        </p>
+      </Prose>
+    ),
+  },
+  {
+    id: "ncc-nss",
+    icon: Shield,
+    title: "NCC / NSS",
+    body: (
+      <Prose>
+        <p>
+          The future of any nation is largely related to the quality of its human beings. It is essential for the
+          development of youth into confident leaders with requisite character qualities and personal attributes, so
+          that they can take their place as responsible citizens of the country.
+        </p>
+        <p>
+          <strong>NCC</strong> is one such activity students can pursue to add to their learnings and aptitude.{" "}
+          <strong>National Service Scheme (NSS)</strong> is an extension of activities orienting students to community
+          service while they are studying — under the Ministry of Youth Affairs &amp; Sports, Government of India. It
+          gives Classes XI &amp; XII students opportunities to participate in government-led community service
+          activities.
+        </p>
+        <p>
+          The motto of NSS — <em>"Not Me But You"</em> — reflects the essence of democratic living and upholds the need
+          for selfless service. Students can receive weightage during admissions to higher studies as decided by the
+          institution / university.
+        </p>
+      </Prose>
+    ),
+  },
+];
 
 export const Route = createFileRoute("/co-curricular/clubs")({
   head: () => ({
     meta: [
-      { title: "Clubs & Societies — Saint Mary's School" },
-      { name: "description", content: "Student clubs and societies at Saint Mary's: arts, robotics, debate, music and more." },
+      { title: "Co-Curricular — Clubs, Houses, Sports, NCC/NSS · St. Mary's, Hisar" },
+      { name: "description", content: "Clubs, House System, Trips, Art & Music, Sports, Special Assemblies and NCC/NSS at St. Mary's School, Hisar." },
     ],
   }),
   component: () => (
-    <SimplePage eyebrow="Co‑Curricular" title="Clubs & Societies" description="Pursue your passion beyond the classroom." breadcrumbs={[{ label: "Home", to: "/" }, { label: "Co‑Curricular" }, { label: "Clubs" }]}>
-      <Prose><p>Information about our clubs and societies will appear here.</p></Prose>
+    <SimplePage
+      eyebrow="Co-Curricular"
+      title="Life beyond the classroom."
+      description="Co-Curricular activities help students develop social skills, intellectual skills, moral values and personality. The school is well aware that education starts the moment a child steps into the school premises."
+      breadcrumbs={[{ label: "Home", to: "/" }, { label: "Co-Curricular" }]}
+    >
+      <Prose>
+        <p>
+          To make learning fun and lasting, SMS provides students opportunities of participating in and organising
+          various events, competitions, special assemblies and cultural activities. Besides intellectual development
+          inside the classroom, aesthetic development, character building, spiritual and moral values, physical growth
+          and creativity — every trait is better inculcated through different activities.
+        </p>
+      </Prose>
+
+      <div className="mt-12 flex flex-wrap gap-2 mb-10">
+        {sections.map((s) => (
+          <a key={s.id} href={`#${s.id}`} className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-sm hover:border-primary hover:text-primary transition-colors">
+            <s.icon className="h-4 w-4" /> {s.title}
+          </a>
+        ))}
+      </div>
+
+      <div className="space-y-16">
+        {sections.map((s) => (
+          <section key={s.id} id={s.id} className="scroll-mt-24">
+            <h2 className="font-display text-2xl lg:text-3xl mb-6 flex items-center gap-3">
+              <span className="h-px w-8 bg-primary" />
+              <s.icon className="h-6 w-6 text-primary" /> {s.title}
+            </h2>
+            {s.body}
+          </section>
+        ))}
+      </div>
     </SimplePage>
   ),
 });

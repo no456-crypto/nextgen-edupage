@@ -2,16 +2,33 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose, ProseLayout, CalloutCard } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/academics/primary")({
-  head: () => ({ meta: [{ title: "Primary Section (I–V) — Saint Mary's" }] }),
+  head: () => ({ meta: [{ title: "Primary Section (I–V) — St. Mary's School, Hisar" }] }),
   component: () => (
     <SimplePage eyebrow="Academics" title="Primary Section · Classes I to V" breadcrumbs={[{ label: "Academics", to: "/academics" }, { label: "Primary" }]}>
-      <ProseLayout sidebar={<CalloutCard title="Subjects" items={["English", "Hindi", "Mathematics", "Environmental Studies", "Computer Awareness", "Art & Craft", "Music", "Physical Education", "Value Education"]} />}>
+      <ProseLayout sidebar={<CalloutCard title="At a glance" items={["Classes I to V", "Minimum age for Class I: 6+ years", "Foundational literacy & numeracy", "Active co-curricular calendar", "Special Assemblies & festivals"]} />}>
         <Prose>
-          <p>The Primary years at Saint Mary's are organised around three priorities: confident literacy, joyful numeracy, and a love of school. We use a blend of CBSE syllabi with elements of Reggio‑inspired project work.</p>
-          <h2>A typical day</h2>
-          <p>Every morning begins with a 20‑minute "circle" — a chance to share, listen and set intentions. Lessons run in 40‑minute blocks; each day includes movement, music or art; lunch is eaten together with the class teacher.</p>
-          <h2>Assessment</h2>
-          <p>We use descriptive narrative reports, supplemented by termly portfolios. Numerical grades begin only in Class IV, gently.</p>
+          <p>
+            Primary school is an important chapter in a child's education. It comprises Classes I to V at St. Mary's
+            School. A student should be 6+ in age to seek admission in Class I.
+          </p>
+          <p>
+            At the primary level, St. Mary's main aim is to give students a strong grasp of the English language, the
+            mother tongue and Mathematics. Students are encouraged to participate in co-curricular activities and
+            community involvement programmes.
+          </p>
+          <h2>Foundations for life</h2>
+          <p>
+            At this level the school provides students with a basic understanding of various subjects as well as the
+            skills they will use throughout their lives. The school also provides fundamental skills that will be the
+            foundation for the rest of their academic career.
+          </p>
+          <h2>Learning that feels like joy</h2>
+          <p>
+            Children indulge in multifarious activities throughout the year — Art Competitions, Annual Days,
+            Grandparents Day, Magic Shows, Class Presentations. Learning is made fun by including various games related
+            to the curriculum in classroom teaching; such activities develop the mind and thinking ability of
+            children. Computers are introduced gently through games and child-friendly software.
+          </p>
         </Prose>
       </ProseLayout>
     </SimplePage>

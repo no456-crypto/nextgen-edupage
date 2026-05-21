@@ -1,99 +1,184 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SimplePage, GridList } from "@/components/site/SimplePage";
-import { Download } from "lucide-react";
+import { SimplePage } from "@/components/site/SimplePage";
 
-const groups = [
-  {
-    name: "Administration",
-    members: [
-      { n: "Dr. Anjali Sharma", r: "Principal", q: "Ph.D. (Education), DU" },
-      { n: "Mr. Sanjay Verma", r: "Vice Principal — Senior", q: "M.Sc. Physics, B.Ed." },
-      { n: "Mrs. Ritu Khanna", r: "Vice Principal — Junior", q: "M.A. English, B.Ed." },
-      { n: "Ms. Sunita Rao", r: "Headmistress, Pre‑Primary", q: "M.A., NTT" },
-      { n: "Mr. Arvind Mehta", r: "Director, Operations", q: "MBA, IIM‑A" },
-      { n: "Mrs. Kavita Mehta", r: "Director, Academics", q: "M.Phil. Education" },
-    ],
-  },
-  {
-    name: "PGT (Post Graduate Teachers)",
-    members: [
-      { n: "Mr. Rakesh Tyagi", r: "PGT — Physics", q: "M.Sc., M.Ed." },
-      { n: "Dr. Priya Bansal", r: "PGT — Chemistry", q: "Ph.D. Chemistry" },
-      { n: "Mrs. Meera Joshi", r: "PGT — Biology", q: "M.Sc. Botany, B.Ed." },
-      { n: "Mr. Naveen Aggarwal", r: "PGT — Mathematics", q: "M.Sc., NET" },
-      { n: "Mrs. Anita Kapoor", r: "PGT — English", q: "M.A. English, M.Ed." },
-      { n: "Mr. Deepak Khurana", r: "PGT — Economics", q: "M.A. Economics" },
-      { n: "Ms. Pooja Malhotra", r: "PGT — Computer Sc.", q: "MCA" },
-      { n: "Mr. Sandeep Yadav", r: "PGT — History", q: "M.A., NET" },
-    ],
-  },
-  {
-    name: "TGT (Trained Graduate Teachers)",
-    members: [
-      { n: "Mrs. Suman Rathi", r: "TGT — Mathematics", q: "B.Sc., B.Ed." },
-      { n: "Mr. Amit Kataria", r: "TGT — Science", q: "B.Sc., B.Ed." },
-      { n: "Mrs. Reema Goyal", r: "TGT — English", q: "B.A., B.Ed." },
-      { n: "Mr. Mohit Saini", r: "TGT — Social Science", q: "B.A., B.Ed." },
-      { n: "Ms. Neha Walia", r: "TGT — Hindi", q: "B.A. Hindi, B.Ed." },
-      { n: "Mr. Tarun Sharma", r: "TGT — Sanskrit", q: "Shastri, B.Ed." },
-    ],
-  },
-  {
-    name: "PRT (Primary Teachers)",
-    members: [
-      { n: "Mrs. Geeta Lather", r: "PRT — Class V", q: "B.El.Ed." },
-      { n: "Ms. Shilpa Arora", r: "PRT — Class IV", q: "B.Ed." },
-      { n: "Mrs. Renu Sehgal", r: "PRT — Class III", q: "B.El.Ed." },
-      { n: "Ms. Kiran Bhalla", r: "PRT — Class II", q: "NTT, B.Ed." },
-      { n: "Mrs. Asha Goel", r: "PRT — Class I", q: "B.El.Ed." },
-    ],
-  },
-  {
-    name: "PET / Sports & Co‑Curricular",
-    members: [
-      { n: "Mr. Joginder Phogat", r: "Director — Sports", q: "M.P.Ed., NIS Cricket" },
-      { n: "Ms. Anu Beniwal", r: "PET — Athletics", q: "M.P.Ed." },
-      { n: "Mr. Vikas Singh", r: "Coach — Football", q: "AIFF B Licence" },
-      { n: "Mr. Ravi Kumar", r: "Music — Vocal & Instrumental", q: "M.Mus." },
-      { n: "Ms. Tanya D'Souza", r: "Theatre & Drama", q: "M.A. Drama, NSD Alumna" },
-    ],
-  },
+type Person = { n: string; q: string; r: string; e: string };
+
+const administration: Person[] = [
+  { n: "Mrs. Shailly Mehta", q: "M.Sc., B.Ed.", r: "Principal", e: "28" },
+  { n: "Mrs. Anu Oberoi", q: "M.A., B.Ed.", r: "Vice Principal", e: "27" },
+  { n: "Mrs. Anjali Jain", q: "B.Sc., B.Ed., MCA", r: "Academic Coordinator", e: "22" },
+  { n: "Mrs. Richa Gaurav", q: "M.A., B.Ed., H.TET", r: "Primary Head", e: "13" },
+  { n: "Ms. Shaifi Bhutani", q: "M.Sc., B.Ed., HTET", r: "Counsellor", e: "10" },
+  { n: "Mrs. Manita Yadav", q: "M.A., B.Ed.", r: "Wellness Teacher", e: "15" },
+];
+
+const pgt: Person[] = [
+  { n: "Mrs. Shalini Rajpal", q: "M.A., M.Phil.", r: "PGT", e: "24" },
+  { n: "Mr. Gaurav", q: "M.Sc., B.Ed., HTET, CTET", r: "PGT", e: "12" },
+  { n: "Mrs. Pooja Wadhera", q: "M.Sc., B.Ed.", r: "PGT", e: "13" },
+  { n: "Mr. Deepak", q: "B.A. (Vocal), M.A.", r: "PGT", e: "14" },
+  { n: "Mr. Ajay Saini", q: "M.Tech., MBA", r: "PGT", e: "14" },
+  { n: "Mrs. Neelu", q: "M.A., B.Ed., D/P Art", r: "PGT", e: "17" },
+  { n: "Mr. Nirmal Sharma", q: "M.Sc., B.Ed., MBA, CTET", r: "PGT", e: "11" },
+  { n: "Mrs. Priti Ahlawadi", q: "M.Sc., B.Ed.", r: "PGT", e: "7" },
+  { n: "Mrs. Seenam Sehgal", q: "M.Com., MBA, B.Ed.", r: "PGT", e: "11" },
+  { n: "Mrs. Kritika", q: "M.Com., B.Ed.", r: "PGT", e: "11" },
+  { n: "Mrs. Abna", q: "B.P.Ed., M.P.Ed.", r: "PGT", e: "10" },
+  { n: "Mr. Gopal Krishan", q: "M.A., B.Ed.", r: "PGT", e: "12" },
+  { n: "Mr. Sanjay Kumar", q: "M.Sc., B.Ed.", r: "PGT", e: "3" },
+  { n: "Mr. Yashpal Singh", q: "B.Tech., M.A., B.Ed., HTET, NET", r: "PGT", e: "2" },
+];
+
+const tgt: Person[] = [
+  { n: "Mrs. Jyoti", q: "B.A., B.Ed.", r: "TGT", e: "27" },
+  { n: "Mrs. Seema Dutt", q: "M.A., B.Ed.", r: "TGT", e: "28" },
+  { n: "Mrs. Sunila Bishnoi", q: "M.Sc., B.Ed.", r: "TGT", e: "18" },
+  { n: "Mrs. Bindu Yadav", q: "M.Sc., B.Ed.", r: "TGT", e: "18" },
+  { n: "Mrs. Sangeeta Jangra", q: "M.A., B.Ed. (Eng.), HTET", r: "TGT", e: "23" },
+  { n: "Mrs. Kamlesh Duhan", q: "M.A., B.Ed.", r: "TGT", e: "20" },
+  { n: "Mrs. Meenakshi Kalra", q: "M.A., B.Ed.", r: "TGT", e: "18" },
+  { n: "Mrs. Kamlesh Mehta", q: "M.A., B.Ed.", r: "TGT", e: "16" },
+  { n: "Mrs. Bindu Arora", q: "M.A., B.Ed., CTET, HTET", r: "TGT", e: "21" },
+  { n: "Mrs. Anita Rani", q: "M.A., B.Ed., CTET, HTET", r: "TGT", e: "15" },
+  { n: "Mrs. Kavita Bhakar", q: "M.A., B.Ed., HTET", r: "TGT", e: "23" },
+  { n: "Mr. Yogesh Ahlawat", q: "M.Sc., B.Ed.", r: "TGT", e: "12" },
+  { n: "Mrs. Shalu Rani", q: "M.A., B.Ed., HTET, CTET", r: "TGT", e: "20" },
+  { n: "Mrs. Vandana Hasija", q: "M.Sc., M.A., B.Ed., HTET", r: "TGT", e: "13" },
+  { n: "Mrs. Kavita Yadav", q: "B.Sc., B.Ed.", r: "TGT", e: "10" },
+  { n: "Mrs. Ruman", q: "M.Phil., B.Ed.", r: "TGT", e: "16" },
+  { n: "Mrs. Hardeep Kaur", q: "M.A., B.Ed. (Hindi & Eng.)", r: "TGT", e: "21" },
+  { n: "Mrs. Reeta Chawla", q: "B.A., Prabhakar, O.T.", r: "TGT", e: "24" },
+  { n: "Mrs. Santosh Kumari", q: "M.A., B.Ed., CTET, HTET", r: "TGT", e: "16" },
+  { n: "Mrs. Geeta Rani", q: "B.A., B.Ed.", r: "TGT", e: "14" },
+  { n: "Mrs. Meenakshi Grover", q: "M.Sc., B.Ed.", r: "TGT", e: "15" },
+  { n: "Mrs. Sudesh Devi", q: "M.A., B.Ed., HTET", r: "TGT", e: "15" },
+  { n: "Mrs. Mahak", q: "M.A., B.Ed.", r: "TGT", e: "12" },
+  { n: "Mrs. Deepika Seth", q: "M.A., B.Ed.", r: "TGT", e: "10" },
+  { n: "Mrs. Geeta", q: "MCA, B.Ed., M.Tech.", r: "TGT", e: "15" },
+  { n: "Mrs. Neha Sharma", q: "M.A., B.Ed., HTET, CTET", r: "TGT", e: "7" },
+  { n: "Mr. Yogesh Sharma", q: "B.A., B.Ed., Shastri", r: "TGT", e: "9" },
+  { n: "Mrs. Geeta Anil", q: "B.Sc., B.Ed.", r: "TGT", e: "13" },
+  { n: "Mr. Sandeep Singh", q: "M.Tech., B.Ed.", r: "TGT", e: "4" },
+  { n: "Mrs. Pinki", q: "M.A., B.Ed.", r: "TGT", e: "22" },
+  { n: "Mrs. Sheetal", q: "M.Sc., B.Ed.", r: "TGT", e: "5" },
+  { n: "Mrs. Suman", q: "M.Sc., B.Ed.", r: "TGT", e: "7" },
+  { n: "Mrs. Rupa Rani", q: "M.A., B.Ed.", r: "TGT", e: "13" },
+  { n: "Mrs. Ritu", q: "M.Sc., B.Ed.", r: "TGT", e: "9" },
+  { n: "Mrs. Seema Sharma", q: "M.Sc., B.Ed.", r: "TGT", e: "8" },
+  { n: "Mrs. Tamana Dhawan", q: "M.A., B.Ed.", r: "TGT", e: "6" },
+  { n: "Mr. Kuldeep", q: "M.Sc., B.Ed.", r: "TGT", e: "10" },
+  { n: "Mrs. Kirti", q: "B.B.A., B.Ed.", r: "TGT", e: "5" },
+  { n: "Mrs. Parul", q: "M.Sc., B.Ed., HTET", r: "TGT", e: "9" },
+  { n: "Mrs. Bhawana Taneja", q: "M.A., B.Ed.", r: "TGT", e: "8" },
+  { n: "Mr. Kapil Grover", q: "Bhaskar in Music (Vocal)", r: "TGT", e: "12" },
+  { n: "Mrs. Shilpa Kumari", q: "M.A., B.Ed.", r: "TGT", e: "—" },
+  { n: "Mrs. Rohina Sharma", q: "M.A., B.Ed.", r: "TGT", e: "8" },
+  { n: "Mrs. Nitu Kumari", q: "M.A., B.Ed.", r: "TGT", e: "10" },
+];
+
+const prt: Person[] = [
+  { n: "Mrs. Kamini Massey", q: "M.A., B.Ed.", r: "PRT", e: "21" },
+  { n: "Mrs. Neena Gupta", q: "M.A., B.Ed.", r: "PRT", e: "15" },
+  { n: "Mr. Basant Kumar", q: "M.A., N.D.D.Y.", r: "PRT", e: "15" },
+  { n: "Mrs. Reena Pawar", q: "B.A., NTT", r: "PRT", e: "18" },
+  { n: "Mrs. Vandana", q: "M.A., B.Ed.", r: "PRT", e: "10" },
+  { n: "Mrs. Asha Grover", q: "M.Phil., B.Ed.", r: "PRT", e: "15" },
+  { n: "Mrs. Poonam", q: "M.A., B.Ed.", r: "PRT", e: "19" },
+  { n: "Mrs. Rachna", q: "M.A., B.Ed., HTET, CTET", r: "PRT", e: "15" },
+  { n: "Mrs. Anju Walecha", q: "B.A., B.Ed.", r: "PRT", e: "20" },
+  { n: "Mrs. Shilpi", q: "MCA, B.Ed.", r: "PRT", e: "13" },
+  { n: "Mrs. Manorama", q: "M.A., B.Ed., H.TET", r: "PRT", e: "15" },
+  { n: "Mrs. Neeru Rani", q: "M.A., B.Ed.", r: "PRT", e: "8" },
+  { n: "Mrs. Jasleen Kaur", q: "MBA, B.Ed., CTET", r: "PRT", e: "8" },
+  { n: "Mrs. Sonika", q: "M.Com., B.Ed.", r: "PRT", e: "7" },
+  { n: "Mrs. Taruna", q: "M.A., B.Ed.", r: "PRT", e: "14" },
+  { n: "Mrs. Renu Godara", q: "M.Tech., B.Ed.", r: "PRT", e: "3" },
+  { n: "Mrs. Alka Kamra", q: "B.Tech., M.Tech., B.Ed.", r: "PRT", e: "5" },
+  { n: "Mrs. Pooja Chopra", q: "M.A., B.Ed.", r: "PRT", e: "15" },
+  { n: "Mrs. Divya Kalra", q: "J.B.T., B.A.(Maths), B.Ed., M.A., H.TET, C.TET", r: "PRT", e: "12" },
+  { n: "Mrs. Shabnam", q: "M.A., B.Ed.", r: "PRT", e: "27" },
+  { n: "Mrs. Bhawana Poonia", q: "J.B.T., B.A., M.A.", r: "PRT", e: "2" },
+  { n: "Mrs. Ritika Kundu", q: "B.A., B.F.A.", r: "PRT", e: "8" },
+  { n: "Mrs. Anjana Bansal", q: "B.Sc., M.C.A., D.El.Ed.", r: "PRT", e: "8" },
+  { n: "Mrs. Meghna Sharma", q: "N.T.T., B.A.", r: "PRT", e: "5" },
+  { n: "Mrs. Pooja Sharma", q: "M.A., B.Ed.", r: "PRT", e: "13" },
+  { n: "Mrs. Lovely", q: "M.A., B.Ed.", r: "PRT", e: "15" },
+  { n: "Mrs. Meenu Devi", q: "B.A., B.Ed.", r: "PRT", e: "6" },
+  { n: "Mrs. Meenu", q: "B.Com., J.B.T., Computer Diploma", r: "PRT", e: "6" },
+  { n: "Mrs. Manju Nagpal", q: "B.A., B.Ed.", r: "PRT", e: "18" },
+];
+
+const pet: Person[] = [
+  { n: "Mr. Rajbeer Singh", q: "M.P.Ed., M.Phil.", r: "PET", e: "18" },
+  { n: "Mr. Manoj", q: "M.P.Ed., M.Phil.", r: "PET", e: "15" },
+  { n: "Mr. Lalit Kumar", q: "B.A., B.P.Ed.", r: "PET", e: "8" },
+];
+
+const otherStaff: Person[] = [
+  { n: "Mrs. Poonam Sharma", q: "M.A., B.Ed., M.Lib.", r: "Librarian", e: "8" },
+  { n: "Mrs. Deepti", q: "B.A., N.T.T.", r: "N.T.T.", e: "5" },
+  { n: "Mrs. Seema Rani", q: "M.A., N.T.T.", r: "N.T.T.", e: "8" },
+  { n: "Mrs. Shipra Kalra", q: "M.A., B.Ed., N.T.T.", r: "N.T.T.", e: "6" },
+];
+
+const groups: { title: string; members: Person[] }[] = [
+  { title: "Administration", members: administration },
+  { title: "PGT — Post Graduate Teachers", members: pgt },
+  { title: "TGT — Trained Graduate Teachers", members: tgt },
+  { title: "PRT — Primary Teachers", members: prt },
+  { title: "PET — Physical Education", members: pet },
+  { title: "Other Staff", members: otherStaff },
 ];
 
 export const Route = createFileRoute("/faculty")({
   head: () => ({
     meta: [
-      { title: "Our Faculty — Saint Mary's School" },
-      { name: "description", content: "180+ qualified teachers and educators across Administration, PGT, TGT, PRT, PET and counselling." },
+      { title: "Our Faculty — St. Mary's School, Hisar" },
+      { name: "description", content: "104+ qualified, learned and empathetic teachers across Administration, PGT, TGT, PRT, PET and support staff at St. Mary's, Hisar." },
     ],
   }),
   component: () => (
-    <SimplePage eyebrow="Our People" title="The teachers who make this school." description="A faculty of 180+ educators — many with Master's and doctoral degrees, all chosen first for what they bring to the classroom as human beings." breadcrumbs={[{ label: "Home", to: "/" }, { label: "Faculty" }]}>
-      <div className="mb-10 flex flex-wrap gap-3">
-        <a href="#" className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-5 py-2.5 text-sm font-medium hover:bg-primary/90">
-          <Download className="h-4 w-4" /> Full faculty list (PDF)
-        </a>
-      </div>
-      <div className="space-y-14">
+    <SimplePage
+      eyebrow="Our People"
+      title="The teachers who make this school."
+      description="The faculty at SMS comprises 104+ well-qualified, learned and empathetic teachers with a desire to share the love of their subject with the students."
+      breadcrumbs={[{ label: "Home", to: "/" }, { label: "Faculty" }]}
+    >
+      <p className="text-foreground/80 max-w-3xl mb-12">
+        We are fortunate to have teachers who are eager to improvise and adapt to new challenges and demands of today's
+        competitive world. Creativity and innovation are the benchmarks in the field of pedagogy and we continuously
+        strive to incorporate them. The teachers, in and out of the classroom, are actively involved in the
+        co-curricular education offered to each and every student.
+      </p>
+      <div className="space-y-16">
         {groups.map((g) => (
-          <div key={g.name}>
+          <div key={g.title}>
             <h2 className="font-display text-2xl mb-6 flex items-center gap-3">
-              <span className="h-px w-8 bg-primary" /> {g.name}
+              <span className="h-px w-8 bg-primary" /> {g.title}
+              <span className="text-sm text-muted-foreground font-sans">· {g.members.length}</span>
             </h2>
-            <GridList
-              items={g.members}
-              cols={3}
-              render={(m) => (
-                <div key={m.n} className="rounded-2xl border border-border bg-card p-6 hover-lift">
-                  <div className="h-12 w-12 rounded-full bg-primary-soft text-primary grid place-items-center font-display">
-                    {m.n.split(" ").slice(-2).map(s => s[0]).join("")}
-                  </div>
-                  <div className="mt-4 font-display text-lg">{m.n}</div>
-                  <div className="text-sm text-primary">{m.r}</div>
-                  <div className="text-xs text-muted-foreground mt-1">{m.q}</div>
-                </div>
-              )}
-            />
+            <div className="overflow-x-auto rounded-2xl border border-border bg-card">
+              <table className="w-full text-sm">
+                <thead className="bg-primary-soft text-primary text-left">
+                  <tr>
+                    <th className="px-5 py-4 font-display">Name</th>
+                    <th className="px-5 py-4 font-display">Designation</th>
+                    <th className="px-5 py-4 font-display">Qualifications</th>
+                    <th className="px-5 py-4 font-display whitespace-nowrap">Exp. (yrs)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {g.members.map((m, i) => (
+                    <tr key={m.n + i} className="border-t border-border">
+                      <td className="px-5 py-3 font-medium">{m.n}</td>
+                      <td className="px-5 py-3 text-primary">{m.r}</td>
+                      <td className="px-5 py-3 text-muted-foreground">{m.q}</td>
+                      <td className="px-5 py-3 whitespace-nowrap">{m.e}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
         ))}
       </div>

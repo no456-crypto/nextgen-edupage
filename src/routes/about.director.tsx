@@ -2,28 +2,21 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, PersonCard } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/about/director")({
-  head: () => ({ meta: [{ title: "Director's Message — Saint Mary's" }] }),
+  head: () => ({ meta: [{ title: "Directors' Message — St. Mary's School, Hisar" }] }),
   component: () => (
-    <SimplePage eyebrow="Leadership" title="Director's Message" breadcrumbs={[{ label: "About", to: "/about" }, { label: "Directors" }]}>
-      <div className="grid lg:grid-cols-2 gap-6">
-        <PersonCard
-          name="Mrs. Kavita Mehta"
-          role="Director, Academics"
-          initials="KM"
-          message={`A school is a living organism. Curriculum, calendar, classrooms — these are only its bones. Its soul is the relationship between the child and the teacher who chooses, every morning, to meet that child where they are.
+    <SimplePage eyebrow="Leadership" title="Message from the Directors" breadcrumbs={[{ label: "About", to: "/about" }, { label: "Directors" }]}>
+      <PersonCard
+        name="Mr. Anil Taneja · Mr. Vivek Goyal · Mr. Ajay Goel"
+        role="Directors"
+        initials="D"
+        message={`Few things have greater importance to parents than the education of their children. Every parent looks for academic excellence, good values, and discipline for their children. Choosing the right school for them is therefore a crucial decision.
 
-Our work as directors is to protect that sacred relationship from everything that can crowd it out.`}
-        />
-        <PersonCard
-          name="Mr. Arvind Mehta"
-          role="Director, Operations"
-          initials="AM"
-          color="gold"
-          message={`Operational excellence is not glamorous, but it is what makes great teaching possible. Buses that arrive on time. Labs that are stocked. Classrooms that are warm in winter and cool in summer.
+SMS provides high standards for educational excellence to their students. We stimulate creativity and develop problem-solving capability in each student. As a family-oriented school, we believe that partnership between the family and school is the foundation of a student's fulfillment and success in later life.
 
-We promise to keep doing the unglamorous work, so our teachers can do the work that changes lives.`}
-        />
-      </div>
+All the dynamic institutions in the world today look forward to introducing and affecting a creative approach in educational curriculum. Teachers play a major role in implementing and supporting the students to gain competence in their efforts. Our objective at SMS is to provide a happy, balanced and challenging environment where our students have an opportunity to fulfill their individual talents and goals.
+
+In parallel, we provide a wide range of cultural, sporting and co-curricular activities and a chance to exercise leadership in a sensible and respectful environment. We deeply appreciate the trust you have placed in us as your child's educational institution, and we strive to meet your expectations with utmost dedication.`}
+      />
     </SimplePage>
   ),
 });

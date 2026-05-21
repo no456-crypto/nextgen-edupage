@@ -2,25 +2,24 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, PersonCard } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/about/principal")({
-  head: () => ({ meta: [{ title: "Principal's Message — Saint Mary's" }] }),
+  head: () => ({ meta: [{ title: "Principal's Message — St. Mary's School, Hisar" }] }),
   component: () => (
     <SimplePage eyebrow="Leadership" title="Principal's Message" breadcrumbs={[{ label: "About", to: "/about" }, { label: "Principal" }]}>
       <PersonCard
-        name="Dr. Anjali Sharma"
-        role="Principal · Ph.D. (Education), University of Delhi"
-        initials="AS"
-        message={`Dear parents,
+        name="Mrs. Shailly Mehta"
+        role="Principal · M.Sc., B.Ed."
+        initials="SM"
+        color="gold"
+        message={`The learning of a child involves and revolves around an effective partnership between home and school. The information on this website will give you the answer to many of your questions. We also know that learning is social and in this context, we encourage you to come and speak to us in person for a more detailed perspective.
 
-You are about to entrust us with the most precious thing you have. We do not take that lightly.
+We value regular contact with parents/guardians and regard the home-school partnership as an essential part of the education process. We are always looking for new ways to involve parents in the smooth running of the school and are always open to refreshing views and suggestions which can add more value to the students of our school.
 
-A school can do many things — teach equations, coach a tennis serve, stage a play. But the one thing it must do, above all else, is help your child believe that their life is worth taking seriously. That their mind matters. That their voice matters. That their joy matters.
+We believe in upholding high standards with an absolute commitment to strive, to understand and improve the educational process, using team strategies while wholly centering on student achievement.
 
-This is what we promise to do, in every class, every assembly, every conversation in the corridor.
+I look forward to building this school an ideal one where the parents are welcome, students are engaged in meaningful activities and the staff members are valued and appreciated for their efforts. I hope this website will assist in enhancing the school culture furthering the school's growth and evolution enabling it to interface with the networked world for efficiency and effectiveness.
 
-Education is not the filling of a pail, but the lighting of a fire. At Saint Mary's, we tend that fire — patiently, joyfully — every single day.
-
-With warmth,
-Dr. Anjali Sharma`}
+Sincerely,
+Mrs. Shailly Mehta`}
       />
     </SimplePage>
   ),
