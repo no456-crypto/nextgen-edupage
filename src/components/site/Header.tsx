@@ -95,8 +95,8 @@ export function Header() {
     <header
       className={cn(
         "fixed top-0 inset-x-0 z-50 transition-all duration-300",
-        "bg-cream border-b border-border",
-        scrolled && "shadow-soft"
+        "bg-cream/75 backdrop-blur-md backdrop-saturate-150 border-b border-border/60",
+        scrolled && "bg-cream/85 shadow-soft"
       )}
     >
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
