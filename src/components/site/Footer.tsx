@@ -24,11 +24,18 @@ export function Footer() {
               and personal growth through Humanities, Science and Commerce streams under NEP guidelines.
             </p>
             <div className="mt-6 flex gap-3">
-              {[Facebook, Instagram, Youtube, Linkedin].map((Icon, i) => (
+              {[
+                { Icon: Facebook, href: "https://www.facebook.com/775351295910252?ref=embed_page", label: "Facebook" },
+                { Icon: Instagram, href: "#", label: "Instagram" },
+                { Icon: Youtube, href: "https://www.youtube.com/@st.marysschoolhisar6670", label: "YouTube" },
+                { Icon: Linkedin, href: "#", label: "LinkedIn" },
+              ].map(({ Icon, href, label }) => (
                 <a
-                  key={i}
-                  href="#"
-                  aria-label="social"
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={label}
                   className="h-9 w-9 rounded-full border border-cream/20 grid place-items-center hover:bg-gold hover:text-gold-foreground hover:border-gold transition-all"
                 >
                   <Icon className="h-4 w-4" />
