@@ -49,6 +49,7 @@
   --animate-fade-up: fade-up 0.7s cubic-bezier(0.22,1,0.36,1) both;
   --animate-scale-in: scale-in 0.5s ease-out both;
   --animate-marquee: marquee 40s linear infinite;
+  --animate-macos-open: macos-open 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 @keyframes fade-in {
@@ -66,6 +67,11 @@
 @keyframes marquee {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
+}
+@keyframes macos-open {
+  0% { opacity: 0; transform: scale(0.92) translateY(8px); filter: blur(6px); }
+  60% { opacity: 1; filter: blur(0); }
+  100% { opacity: 1; transform: scale(1) translateY(0); filter: blur(0); }
 }
 
 :root {
