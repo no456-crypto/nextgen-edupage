@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { useEffect, useRef, useState } from "react";
 import {
   ArrowRight, BookOpen, Calendar, Download, FileText,
   GraduationCap, Trophy, Users, Sparkles, Building2,
@@ -43,106 +44,101 @@ const announcements = [
 ];
 
 function Home() {
+  const [scrollY, setScrollY] = useState(0);
+  const heroRef = useRef<HTMLElement | null>(null);
+
+  useEffect(() => {
+    const onScroll = () => setScrollY(window.scrollY);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
     <SiteLayout>
-      {/* CINEMATIC HERO */}
-      <section className="relative min-h-screen flex flex-col overflow-hidden bg-ink">
-        {/* Background image + luxury overlays */}
-        <img
-          src={heroImg}
-          alt="Saint Mary's School campus, Hisar"
-          className="absolute inset-0 h-full w-full object-cover opacity-60 scale-105 animate-blur-in"
-        />
-        <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/60 to-ink" />
-        <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-ink via-ink/40 to-transparent" />
-        <div aria-hidden className="absolute -top-32 -left-32 h-[28rem] w-[28rem] rounded-full bg-primary/20 blur-[120px] animate-float" />
-        <div aria-hidden className="absolute bottom-0 right-0 h-[24rem] w-[24rem] rounded-full bg-gold/10 blur-[120px] animate-float" style={{ animationDelay: "3s" }} />
+      {/* CINEMATIC HERO — luxury university */}
+      <section ref={heroRef} className="relative min-h-screen flex flex-col overflow-hidden bg-ink">
+        {/* Video background with image poster (subtle parallax + slow zoom) */}
+        <div
+          className="absolute inset-0 will-change-transform"
+          style={{ transform: `translate3d(0, ${scrollY * 0.35}px, 0)` }}
+        >
+          <video
+            autoPlay
+            muted
+            loop
+            playsInline
+            poster={heroImg}
+            className="absolute inset-0 h-[115%] w-full object-cover scale-105 animate-blur-in"
+          >
+            <source
+              src="https://cdn.coverr.co/videos/coverr-students-walking-on-campus-9947/1080p.mp4"
+              type="video/mp4"
+            />
+          </video>
+          {/* Darken overlays */}
+          <div aria-hidden className="absolute inset-0 bg-ink/70" />
+          <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-ink/40 via-ink/55 to-ink" />
+          <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(10,15,28,0.6)_70%,rgba(10,15,28,0.95)_100%)]" />
+        </div>
 
-        <div className="relative flex-1 mx-auto w-full max-w-7xl px-4 lg:px-8 pt-32 lg:pt-40 pb-16 grid lg:grid-cols-12 gap-10 items-center">
-          {/* Left: editorial copy */}
-          <div className="lg:col-span-7 text-cream">
-            <div className="inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.35em] text-primary/90 animate-fade-in">
-              <span className="h-px w-10 bg-primary/60" />
-              Excellence Since 1998
+        {/* Center headline */}
+        <div className="relative flex-1 mx-auto w-full max-w-7xl px-4 lg:px-8 flex items-center justify-center text-center">
+          <div className="text-cream">
+            <div className="inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.4em] text-cream/70 animate-fade-in">
+              <span className="h-px w-10 bg-primary/70" />
+              Est. 1998 · Hisar
+              <span className="h-px w-10 bg-primary/70" />
             </div>
-            <h1 className="mt-8 font-display font-medium text-[clamp(3rem,9vw,7.5rem)] leading-[0.92] tracking-[-0.04em] animate-fade-up">
+            <h1 className="mt-10 font-display font-medium text-white text-[clamp(3.5rem,12vw,10rem)] leading-[0.88] tracking-[-0.045em] animate-fade-up">
               SHAPING<br />
-              <span className="italic text-primary">FUTURE</span><br />
-              LEADERS
+              FUTURE<br />
+              <span className="text-primary italic">LEADERS</span>
             </h1>
-            <p className="mt-8 max-w-xl text-base lg:text-lg text-cream/70 leading-relaxed animate-fade-up" style={{ animationDelay: "0.15s" }}>
-              A premium educational experience focused on academic excellence, innovation,
-              leadership and holistic growth — preparing every child for life beyond school.
-            </p>
-            <div className="mt-10 flex flex-wrap gap-4 animate-fade-up" style={{ animationDelay: "0.3s" }}>
+            <div className="mt-12 flex flex-wrap justify-center gap-4 animate-fade-up" style={{ animationDelay: "0.3s" }}>
               <Link
-                to="/about"
-                className="group inline-flex items-center gap-3 rounded-full bg-cream text-ink px-7 py-3.5 text-sm font-medium tracking-wide hover:bg-primary hover:text-primary-foreground transition-all duration-300"
+                to="/admissions/apply"
+                className="group inline-flex items-center gap-3 rounded-full bg-white text-ink px-8 py-4 text-sm font-medium tracking-wide hover:bg-primary hover:text-primary-foreground transition-all duration-300"
               >
-                Explore Campus
+                Begin Admission
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>
               <Link
-                to="/admissions/apply"
-                className="group inline-flex items-center gap-3 rounded-full border border-cream/25 backdrop-blur-md px-7 py-3.5 text-sm font-medium tracking-wide text-cream hover:border-primary hover:text-primary transition-all duration-300"
+                to="/about"
+                className="group inline-flex items-center gap-3 rounded-full border border-white/30 backdrop-blur-md px-8 py-4 text-sm font-medium tracking-wide text-white hover:border-primary hover:text-primary transition-all duration-300"
               >
-                Admissions Open
-                <Sparkles className="h-4 w-4" />
+                Discover Saint Mary's
               </Link>
-            </div>
-          </div>
-
-          {/* Right: floating glass card */}
-          <div className="lg:col-span-5 lg:pl-8 animate-fade-up" style={{ animationDelay: "0.45s" }}>
-            <div className="relative rounded-3xl border border-white/10 bg-white/[0.04] backdrop-blur-2xl p-7 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)]">
-              <div aria-hidden className="absolute -inset-px rounded-3xl bg-gradient-to-br from-primary/20 via-transparent to-gold/10 pointer-events-none" />
-              <div className="relative">
-                <div className="text-[10px] uppercase tracking-[0.3em] text-primary/90 mb-6">At a glance</div>
-                <ul className="divide-y divide-white/10">
-                  {[
-                    { l: "School Ranking", v: "Top 10 Haryana" },
-                    { l: "Board Results", v: "100% Class XII" },
-                    { l: "Years of Excellence", v: "27+ Years" },
-                    { l: "Student Success Rate", v: "98%" },
-                  ].map((r) => (
-                    <li key={r.l} className="flex items-center justify-between py-4">
-                      <span className="text-sm text-cream/65">{r.l}</span>
-                      <span className="font-display text-lg text-cream">{r.v}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
             </div>
           </div>
         </div>
 
-        {/* Bottom statistics bar */}
-        <div className="relative border-t border-white/10 backdrop-blur-md bg-ink/40">
+        {/* Bottom statistics */}
+        <div className="relative border-t border-white/10 backdrop-blur-md bg-ink/30">
           <div className="mx-auto max-w-7xl px-4 lg:px-8 grid grid-cols-2 md:grid-cols-4">
             {[
               { v: "2500+", l: "Students" },
-              { v: "100%", l: "Board Results" },
-              { v: "25+", l: "Years" },
+              { v: "98%", l: "Success" },
+              { v: "27+", l: "Years" },
               { v: "150+", l: "Faculty" },
             ].map((s, i) => (
               <div
                 key={s.l}
                 className={cn(
-                  "py-6 lg:py-8 px-4 text-cream",
+                  "py-8 lg:py-10 px-4 text-white",
                   i !== 0 && "md:border-l border-white/10",
                   i === 1 && "border-l md:border-l",
                   i === 2 && "border-t md:border-t-0 md:border-l",
                   i === 3 && "border-t md:border-t-0 md:border-l border-white/10"
                 )}
               >
-                <div className="font-display text-3xl lg:text-4xl tracking-tight">{s.v}</div>
-                <div className="mt-1 text-[10px] uppercase tracking-[0.25em] text-cream/55">{s.l}</div>
+                <div className="font-display text-4xl lg:text-5xl tracking-tight">{s.v}</div>
+                <div className="mt-2 text-[10px] uppercase tracking-[0.3em] text-white/55">{s.l}</div>
               </div>
             ))}
           </div>
         </div>
 
-        {/* Announcement marquee (kept) */}
+        {/* Announcement marquee */}
         <div className="relative border-t border-white/10 bg-primary/95 text-primary-foreground overflow-hidden">
           <div className="flex animate-marquee whitespace-nowrap py-3">
             {[...announcements, ...announcements].map((a, i) => (
@@ -154,6 +150,7 @@ function Home() {
           </div>
         </div>
       </section>
+
 
 
       {/* QUICK ACCESS */}
