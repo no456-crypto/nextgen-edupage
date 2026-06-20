@@ -46,11 +46,15 @@
   --gradient-cream: linear-gradient(180deg, oklch(0.945 0.030 85), oklch(0.910 0.040 82));
 
   --animate-fade-in: fade-in 0.6s ease-out both;
-  --animate-fade-up: fade-up 0.7s cubic-bezier(0.22,1,0.36,1) both;
-  --animate-scale-in: scale-in 0.5s ease-out both;
+  --animate-fade-up: fade-up 0.9s cubic-bezier(0.22,1,0.36,1) both;
+  --animate-scale-in: scale-in 0.6s cubic-bezier(0.22,1,0.36,1) both;
   --animate-marquee: marquee 40s linear infinite;
-  --animate-macos-open: macos-open 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-macos-open: macos-open 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-blur-in: blur-in 1s cubic-bezier(0.22,1,0.36,1) both;
+  --animate-shimmer: shimmer 8s linear infinite;
+  --animate-float: float 9s ease-in-out infinite;
 }
+
 
 @keyframes fade-in {
   from { opacity: 0; }
@@ -69,50 +73,69 @@
   to { transform: translateX(-50%); }
 }
 @keyframes macos-open {
-  0% { opacity: 0; transform: scale(0.92) translateY(8px); filter: blur(6px); }
+  0% { opacity: 0; transform: scale(0.96) translateY(10px); filter: blur(8px); }
   60% { opacity: 1; filter: blur(0); }
   100% { opacity: 1; transform: scale(1) translateY(0); filter: blur(0); }
 }
+@keyframes blur-in {
+  from { opacity: 0; filter: blur(14px); transform: translateY(24px); }
+  to { opacity: 1; filter: blur(0); transform: translateY(0); }
+}
+@keyframes shimmer {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
 
 :root {
   --radius: 0.875rem;
 
-  /* Warm beige background */
-  --background: oklch(0.945 0.030 85);
-  --cream: oklch(0.915 0.040 82);
-  --foreground: oklch(0.24 0.030 110);
-  --ink: oklch(0.18 0.025 110);
+  /* Cinematic luxury palette — #0A0F1C / #111827 / #38BDF8 / #FFFFFF */
+  --background: oklch(0.16 0.025 260);
+  --cream: oklch(0.21 0.028 260);
+  --foreground: oklch(0.97 0.005 240);
+  --ink: oklch(0.11 0.022 260);
 
-  --card: oklch(0.985 0.018 85);
-  --card-foreground: oklch(0.24 0.030 110);
-  --popover: oklch(0.985 0.018 85);
-  --popover-foreground: oklch(0.24 0.030 110);
+  --card: oklch(0.21 0.028 260);
+  --card-foreground: oklch(0.97 0.005 240);
+  --popover: oklch(0.19 0.028 260);
+  --popover-foreground: oklch(0.97 0.005 240);
 
-  /* Olive green primary #637333 */
-  --primary: oklch(0.51 0.095 118);
-  --primary-foreground: oklch(0.985 0.018 85);
-  --primary-soft: oklch(0.90 0.045 110);
+  /* Sky electric primary #38BDF8 */
+  --primary: oklch(0.78 0.13 232);
+  --primary-foreground: oklch(0.14 0.025 260);
+  --primary-soft: oklch(0.28 0.06 232);
 
-  --secondary: oklch(0.915 0.030 88);
-  --secondary-foreground: oklch(0.30 0.060 118);
+  --secondary: oklch(0.23 0.028 260);
+  --secondary-foreground: oklch(0.95 0.008 240);
 
-  --muted: oklch(0.910 0.028 88);
-  --muted-foreground: oklch(0.45 0.030 110);
+  --muted: oklch(0.22 0.025 260);
+  --muted-foreground: oklch(0.72 0.018 240);
 
-  --accent: oklch(0.88 0.045 110);
-  --accent-foreground: oklch(0.30 0.080 118);
+  --accent: oklch(0.30 0.05 232);
+  --accent-foreground: oklch(0.95 0.04 232);
 
-  /* Warm gold accent */
-  --gold: oklch(0.78 0.13 75);
-  --gold-foreground: oklch(0.25 0.05 75);
+  /* Refined champagne gold accent */
+  --gold: oklch(0.83 0.11 78);
+  --gold-foreground: oklch(0.18 0.03 75);
 
-  --destructive: oklch(0.55 0.20 27);
-  --destructive-foreground: oklch(0.985 0.012 95);
+  --destructive: oklch(0.62 0.22 27);
+  --destructive-foreground: oklch(0.98 0.012 95);
 
-  --border: oklch(0.86 0.030 90);
-  --input: oklch(0.90 0.028 88);
-  --ring: oklch(0.51 0.095 118);
+  --border: oklch(0.30 0.025 250);
+  --input: oklch(0.26 0.025 255);
+  --ring: oklch(0.78 0.13 232);
+
+  --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.4), 0 18px 40px -18px rgb(0 0 0 / 0.55);
+  --shadow-glow: 0 30px 80px -30px oklch(0.78 0.13 232 / 0.45);
+  --gradient-emerald: linear-gradient(135deg, oklch(0.78 0.13 232), oklch(0.55 0.14 245));
+  --gradient-cream: linear-gradient(180deg, oklch(0.18 0.025 260), oklch(0.16 0.025 260));
 }
+
 
 .dark {
   --background: oklch(0.16 0.02 165);
