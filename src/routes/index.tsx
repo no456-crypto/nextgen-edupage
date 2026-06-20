@@ -43,74 +43,116 @@ const announcements = [
 function Home() {
   return (
     <SiteLayout>
-      {/* HERO */}
-      <section className="relative pt-24 lg:pt-28 overflow-hidden">
-        {/* Futuristic background accents */}
-        <div aria-hidden className="absolute inset-0 bg-grid pointer-events-none" />
-        <div aria-hidden className="glow-orb animate-pulse-glow h-96 w-96 -top-20 -left-20 bg-primary/40" />
-        <div aria-hidden className="glow-orb animate-pulse-glow h-80 w-80 top-40 right-0 bg-gold/30" style={{ animationDelay: "2s" }} />
-        <div className="mx-auto max-w-7xl px-4 lg:px-8 pt-12 lg:pt-16 pb-10 lg:pb-12">
-          <div className="max-w-3xl relative z-10">
-            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary-soft/60 px-3 py-1 text-xs uppercase tracking-[0.18em] text-primary mb-6 animate-fade-in">
-              <Sparkles className="h-3 w-3" /> Admissions 2025–26 Open
+      {/* CINEMATIC HERO */}
+      <section className="relative min-h-screen flex flex-col overflow-hidden bg-ink">
+        {/* Background image + luxury overlays */}
+        <img
+          src={heroImg}
+          alt="Saint Mary's School campus, Hisar"
+          className="absolute inset-0 h-full w-full object-cover opacity-60 scale-105 animate-blur-in"
+        />
+        <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/60 to-ink" />
+        <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-ink via-ink/40 to-transparent" />
+        <div aria-hidden className="absolute -top-32 -left-32 h-[28rem] w-[28rem] rounded-full bg-primary/20 blur-[120px] animate-float" />
+        <div aria-hidden className="absolute bottom-0 right-0 h-[24rem] w-[24rem] rounded-full bg-gold/10 blur-[120px] animate-float" style={{ animationDelay: "3s" }} />
+
+        <div className="relative flex-1 mx-auto w-full max-w-7xl px-4 lg:px-8 pt-32 lg:pt-40 pb-16 grid lg:grid-cols-12 gap-10 items-center">
+          {/* Left: editorial copy */}
+          <div className="lg:col-span-7 text-cream">
+            <div className="inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.35em] text-primary/90 animate-fade-in">
+              <span className="h-px w-10 bg-primary/60" />
+              Excellence Since 1998
             </div>
-            <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.08] text-balance animate-fade-up">
-              Where curious minds grow into <em className="text-primary not-italic">confident</em> leaders.
+            <h1 className="mt-8 font-display font-medium text-[clamp(3rem,9vw,7.5rem)] leading-[0.92] tracking-[-0.04em] animate-fade-up">
+              SHAPING<br />
+              <span className="italic text-primary">FUTURE</span><br />
+              LEADERS
             </h1>
-            <p className="mt-6 text-lg text-muted-foreground max-w-2xl text-pretty animate-fade-up" style={{ animationDelay: "0.1s" }}>
-              A CBSE‑affiliated co‑educational institution in Hisar where rigorous academics, the arts, sport and service shape every child for life beyond school.
+            <p className="mt-8 max-w-xl text-base lg:text-lg text-cream/70 leading-relaxed animate-fade-up" style={{ animationDelay: "0.15s" }}>
+              A premium educational experience focused on academic excellence, innovation,
+              leadership and holistic growth — preparing every child for life beyond school.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3 animate-fade-up" style={{ animationDelay: "0.2s" }}>
-              <Link to="/admissions/apply" className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow whitespace-nowrap">
-                Apply Online <ArrowRight className="h-4 w-4 shrink-0" />
+            <div className="mt-10 flex flex-wrap gap-4 animate-fade-up" style={{ animationDelay: "0.3s" }}>
+              <Link
+                to="/about"
+                className="group inline-flex items-center gap-3 rounded-full bg-cream text-ink px-7 py-3.5 text-sm font-medium tracking-wide hover:bg-primary hover:text-primary-foreground transition-all duration-300"
+              >
+                Explore Campus
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>
-              <Link to="/about" className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3 text-sm font-medium hover:border-primary hover:text-primary transition-colors">
-                Discover the School
+              <Link
+                to="/admissions/apply"
+                className="group inline-flex items-center gap-3 rounded-full border border-cream/25 backdrop-blur-md px-7 py-3.5 text-sm font-medium tracking-wide text-cream hover:border-primary hover:text-primary transition-all duration-300"
+              >
+                Admissions Open
+                <Sparkles className="h-4 w-4" />
               </Link>
             </div>
+          </div>
 
-            <dl className="mt-12 grid grid-cols-3 gap-6 max-w-xl animate-fade-up" style={{ animationDelay: "0.3s" }}>
-              {[
-                { v: "27+", l: "Years of excellence" },
-                { v: "2,400", l: "Students" },
-                { v: "180+", l: "Faculty members" },
-              ].map((s) => (
-                <div key={s.l}>
-                  <dt className="font-display text-3xl text-primary">{s.v}</dt>
-                  <dd className="text-xs text-muted-foreground mt-1">{s.l}</dd>
-                </div>
-              ))}
-            </dl>
+          {/* Right: floating glass card */}
+          <div className="lg:col-span-5 lg:pl-8 animate-fade-up" style={{ animationDelay: "0.45s" }}>
+            <div className="relative rounded-3xl border border-white/10 bg-white/[0.04] backdrop-blur-2xl p-7 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)]">
+              <div aria-hidden className="absolute -inset-px rounded-3xl bg-gradient-to-br from-primary/20 via-transparent to-gold/10 pointer-events-none" />
+              <div className="relative">
+                <div className="text-[10px] uppercase tracking-[0.3em] text-primary/90 mb-6">At a glance</div>
+                <ul className="divide-y divide-white/10">
+                  {[
+                    { l: "School Ranking", v: "Top 10 Haryana" },
+                    { l: "Board Results", v: "100% Class XII" },
+                    { l: "Years of Excellence", v: "27+ Years" },
+                    { l: "Student Success Rate", v: "98%" },
+                  ].map((r) => (
+                    <li key={r.l} className="flex items-center justify-between py-4">
+                      <span className="text-sm text-cream/65">{r.l}</span>
+                      <span className="font-display text-lg text-cream">{r.v}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
 
-        {/* Full-width panoramic campus image */}
-        <div className="mx-auto max-w-[1600px] px-4 lg:px-8 pb-16 lg:pb-20">
-          <div className="relative rounded-3xl overflow-hidden shadow-glow bg-ink">
-            <img
-              src={heroImg}
-              alt="Saint Mary's School campus building, Tosham Road, Hisar"
-              className="block w-full h-auto"
-            />
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/80 via-ink/30 to-transparent p-6 lg:p-10">
-              <div className="text-xs uppercase tracking-[0.2em] text-gold mb-2">Our Campus</div>
-              <div className="font-display text-2xl lg:text-3xl text-cream">Tosham Road, Hisar</div>
-            </div>
+        {/* Bottom statistics bar */}
+        <div className="relative border-t border-white/10 backdrop-blur-md bg-ink/40">
+          <div className="mx-auto max-w-7xl px-4 lg:px-8 grid grid-cols-2 md:grid-cols-4">
+            {[
+              { v: "2500+", l: "Students" },
+              { v: "100%", l: "Board Results" },
+              { v: "25+", l: "Years" },
+              { v: "150+", l: "Faculty" },
+            ].map((s, i) => (
+              <div
+                key={s.l}
+                className={cn(
+                  "py-6 lg:py-8 px-4 text-cream",
+                  i !== 0 && "md:border-l border-white/10",
+                  i === 1 && "border-l md:border-l",
+                  i === 2 && "border-t md:border-t-0 md:border-l",
+                  i === 3 && "border-t md:border-t-0 md:border-l border-white/10"
+                )}
+              >
+                <div className="font-display text-3xl lg:text-4xl tracking-tight">{s.v}</div>
+                <div className="mt-1 text-[10px] uppercase tracking-[0.25em] text-cream/55">{s.l}</div>
+              </div>
+            ))}
           </div>
         </div>
 
-        {/* Announcement marquee */}
-        <div className="border-y border-border bg-primary text-primary-foreground overflow-hidden">
+        {/* Announcement marquee (kept) */}
+        <div className="relative border-t border-white/10 bg-primary/95 text-primary-foreground overflow-hidden">
           <div className="flex animate-marquee whitespace-nowrap py-3">
             {[...announcements, ...announcements].map((a, i) => (
               <span key={i} className="inline-flex items-center gap-3 mx-8 text-sm">
-                <span className="h-1.5 w-1.5 rounded-full bg-gold" />
+                <span className="h-1.5 w-1.5 rounded-full bg-ink" />
                 {a}
               </span>
             ))}
           </div>
         </div>
       </section>
+
 
       {/* QUICK ACCESS */}
       <section className="py-20 lg:py-28">
