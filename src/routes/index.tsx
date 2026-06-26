@@ -57,29 +57,21 @@ function Home() {
     <SiteLayout>
       {/* CINEMATIC HERO — luxury university */}
       <section ref={heroRef} className="relative min-h-screen flex flex-col overflow-hidden bg-ink">
-        {/* Video background with image poster (subtle parallax + slow zoom) */}
+        {/* Full-bleed campus photo with parallax + slow zoom */}
         <div
           className="absolute inset-0 will-change-transform"
           style={{ transform: `translate3d(0, ${scrollY * 0.35}px, 0)` }}
         >
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            poster={heroImg}
+          <img
+            src={heroImg}
+            alt="Saint Mary's School campus"
             className="absolute inset-0 h-[115%] w-full object-cover scale-105 animate-blur-in"
-          >
-            <source
-              src="https://cdn.coverr.co/videos/coverr-students-walking-on-campus-9947/1080p.mp4"
-              type="video/mp4"
-            />
-          </video>
-          {/* Darken overlays */}
-          <div aria-hidden className="absolute inset-0 bg-ink/70" />
-          <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-ink/40 via-ink/55 to-ink" />
-          <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(10,15,28,0.6)_70%,rgba(10,15,28,0.95)_100%)]" />
+          />
+          {/* Cinematic overlays for legibility */}
+          <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/45 to-black/85" />
+          <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(0,0,0,0.55)_70%,rgba(0,0,0,0.92)_100%)]" />
         </div>
+
 
         {/* Center headline */}
         <div className="relative flex-1 mx-auto w-full max-w-7xl px-4 lg:px-8 flex items-center justify-center text-center">
