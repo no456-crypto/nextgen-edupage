@@ -86,17 +86,17 @@ function Home() {
               FUTURE<br />
               <span className="text-primary italic">LEADERS</span>
             </h1>
-            <div className="mt-12 flex flex-wrap justify-center gap-4 animate-fade-up" style={{ animationDelay: "0.3s" }}>
+            <div className="mt-10 flex flex-wrap justify-center gap-3 animate-fade-up" style={{ animationDelay: "0.3s" }}>
               <Link
                 to="/admissions/apply"
-                className="group inline-flex items-center gap-3 rounded-full bg-white text-ink px-8 py-4 text-sm font-medium tracking-wide hover:bg-primary hover:text-primary-foreground transition-all duration-300"
+                className="group inline-flex items-center gap-2 rounded-full bg-white text-ink px-5 py-2.5 text-xs font-medium tracking-wide hover:bg-primary hover:text-primary-foreground transition-all duration-300"
               >
                 Begin Admission
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
               </Link>
               <Link
                 to="/about"
-                className="group inline-flex items-center gap-3 rounded-full border border-white/30 backdrop-blur-md px-8 py-4 text-sm font-medium tracking-wide text-white hover:border-primary hover:text-primary transition-all duration-300"
+                className="group inline-flex items-center gap-2 rounded-full border border-white/30 backdrop-blur-md px-5 py-2.5 text-xs font-medium tracking-wide text-white hover:border-primary hover:text-primary transition-all duration-300"
               >
                 Discover Saint Mary's
               </Link>
