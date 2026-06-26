@@ -86,62 +86,47 @@ function Home() {
               FUTURE<br />
               <span className="text-primary italic">LEADERS</span>
             </h1>
-            <div className="mt-12 flex flex-wrap justify-center gap-4 animate-fade-up" style={{ animationDelay: "0.3s" }}>
+            <div className="mt-10 flex flex-wrap justify-center gap-3 animate-fade-up" style={{ animationDelay: "0.3s" }}>
               <Link
                 to="/admissions/apply"
-                className="group relative inline-flex items-center gap-3 bg-white text-ink px-9 py-4 text-[13px] font-medium tracking-[0.18em] uppercase hover:bg-primary hover:text-primary-foreground transition-all duration-500 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.5)] hover:shadow-[0_25px_70px_-10px_rgba(99,115,51,0.6)] hover:-translate-y-0.5"
+                className="group inline-flex items-center gap-2 rounded-full bg-white text-ink px-5 py-2.5 text-xs font-medium tracking-wide hover:bg-primary hover:text-primary-foreground transition-all duration-300"
               >
-                <span>Begin Admission</span>
-                <ArrowRight className="h-4 w-4 transition-transform duration-500 group-hover:translate-x-1.5" />
+                Begin Admission
+                <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
               </Link>
               <Link
                 to="/about"
-                className="group inline-flex items-center gap-3 border border-white/40 backdrop-blur-md bg-white/[0.04] px-9 py-4 text-[13px] font-medium tracking-[0.18em] uppercase text-white hover:bg-white hover:text-ink hover:border-white transition-all duration-500 hover:-translate-y-0.5"
+                className="group inline-flex items-center gap-2 rounded-full border border-white/30 backdrop-blur-md px-5 py-2.5 text-xs font-medium tracking-wide text-white hover:border-primary hover:text-primary transition-all duration-300"
               >
-                <span>Discover Saint Mary's</span>
-                <ChevronRight className="h-4 w-4 transition-transform duration-500 group-hover:translate-x-1" />
+                Discover Saint Mary's
               </Link>
             </div>
           </div>
         </div>
 
-        {/* Bottom statistics — editorial luxury */}
-        <div className="relative border-t border-white/[0.08] backdrop-blur-2xl bg-gradient-to-b from-black/40 via-black/55 to-black/75">
-          <div aria-hidden className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/30 to-transparent" />
-          <div className="mx-auto max-w-7xl px-6 lg:px-10">
-            <div className="grid grid-cols-2 md:grid-cols-4">
-              {[
-                { v: "2500", suffix: "+", l: "Students", n: "01" },
-                { v: "98", suffix: "%", l: "Success", n: "02" },
-                { v: "27", suffix: "+", l: "Years", n: "03" },
-                { v: "150", suffix: "+", l: "Faculty", n: "04" },
-              ].map((s, i) => (
-                <div
-                  key={s.l}
-                  className={cn(
-                    "group relative py-10 lg:py-14 px-5 lg:px-8 text-white overflow-hidden transition-all duration-700",
-                    i !== 0 && "md:border-l border-white/[0.08]",
-                    (i === 1 || i === 3) && "border-l",
-                    (i === 2 || i === 3) && "border-t md:border-t-0",
-                  )}
-                >
-                  <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-primary/0 via-primary/[0.08] to-primary/0 opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-                  <div className="relative">
-                    <div className="text-[10px] font-mono tracking-[0.3em] text-white/30 mb-4">— {s.n}</div>
-                    <div className="flex items-baseline gap-1">
-                      <span className="font-display text-5xl lg:text-6xl xl:text-7xl tracking-[-0.04em] leading-none font-light bg-gradient-to-b from-white via-white to-white/60 bg-clip-text text-transparent">
-                        {s.v}
-                      </span>
-                      <span className="font-display text-2xl lg:text-3xl text-primary/90 font-light">{s.suffix}</span>
-                    </div>
-                    <div className="mt-5 flex items-center gap-3">
-                      <span className="h-px w-6 bg-primary/60 transition-all duration-500 group-hover:w-10 group-hover:bg-primary" />
-                      <span className="text-[10px] uppercase tracking-[0.35em] text-white/70 font-medium">{s.l}</span>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
+        {/* Bottom statistics */}
+        <div className="relative border-t border-white/10 backdrop-blur-md bg-ink/30">
+          <div className="mx-auto max-w-7xl px-4 lg:px-8 grid grid-cols-2 md:grid-cols-4">
+            {[
+              { v: "2500+", l: "Students" },
+              { v: "98%", l: "Success" },
+              { v: "27+", l: "Years" },
+              { v: "150+", l: "Faculty" },
+            ].map((s, i) => (
+              <div
+                key={s.l}
+                className={cn(
+                  "py-8 lg:py-10 px-4 text-white",
+                  i !== 0 && "md:border-l border-white/10",
+                  i === 1 && "border-l md:border-l",
+                  i === 2 && "border-t md:border-t-0 md:border-l",
+                  i === 3 && "border-t md:border-t-0 md:border-l border-white/10"
+                )}
+              >
+                <div className="font-display text-4xl lg:text-5xl tracking-tight">{s.v}</div>
+                <div className="mt-2 text-[10px] uppercase tracking-[0.3em] text-white/55">{s.l}</div>
+              </div>
+            ))}
           </div>
         </div>
 
