@@ -46,7 +46,7 @@ export function Footer() {
 
           <div className="lg:col-span-2">
             <h4 className="text-cream text-sm font-semibold mb-4">Explore</h4>
-            <ul className="space-y-2.5 text-sm text-cream/70">
+            <ul className="space-y-2.5 text-sm text-cream/85">
               <li><Link to="/about" className="hover:text-gold">About Us</Link></li>
               <li><Link to="/academics" className="hover:text-gold">Academics</Link></li>
               <li><Link to="/faculty" className="hover:text-gold">Faculty</Link></li>
@@ -57,7 +57,7 @@ export function Footer() {
 
           <div className="lg:col-span-2">
             <h4 className="text-cream text-sm font-semibold mb-4">Quick Links</h4>
-            <ul className="space-y-2.5 text-sm text-cream/70">
+            <ul className="space-y-2.5 text-sm text-cream/85">
               <li><Link to="/admissions/apply" className="hover:text-gold">Apply Online</Link></li>
               <li><Link to="/admissions/fees" className="hover:text-gold">Fee Structure</Link></li>
               <li><Link to="/results" className="hover:text-gold">Results</Link></li>
@@ -69,7 +69,7 @@ export function Footer() {
 
           <div className="lg:col-span-4">
             <h4 className="text-cream text-sm font-semibold mb-4">Reach Us</h4>
-            <ul className="space-y-3 text-sm text-cream/70">
+            <ul className="space-y-3 text-sm text-cream/85">
               <li className="flex gap-3">
                 <MapPin className="h-4 w-4 mt-0.5 text-gold shrink-0" />
                 <span>Tosham Road, Hisar — 125 005, Haryana, India</span>
