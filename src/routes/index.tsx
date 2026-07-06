@@ -332,7 +332,7 @@ function Home() {
                 </div>
                 <div>
                   <div className="font-medium">Dr. Anjali Sharma</div>
-                  <div className="text-sm text-cream/70">Principal · Saint Mary's School</div>
+                  <div className="text-sm text-cream/85">Principal · Saint Mary's School</div>
                 </div>
                 <Link to="/about/principal" className="ml-auto inline-flex items-center gap-1.5 text-sm font-medium text-gold hover:underline">
                   Read full message <ArrowRight className="h-4 w-4" />
