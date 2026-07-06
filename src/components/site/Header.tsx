@@ -91,13 +91,17 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  const linkBase = scrolled
+    ? "text-foreground/85 hover:text-primary"
+    : "text-white/90 hover:text-white";
+
   return (
     <header
       className={cn(
         "fixed top-0 inset-x-0 z-50 transition-all duration-500",
         scrolled
-          ? "bg-ink/60 backdrop-blur-2xl backdrop-saturate-150 border-b border-white/10 shadow-[0_10px_40px_-20px_rgba(0,0,0,0.6)]"
-          : "bg-transparent border-b border-transparent"
+          ? "bg-cream/95 dark:bg-ink/95 backdrop-blur-2xl backdrop-saturate-150 border-b border-border/70 shadow-soft text-foreground"
+          : "bg-gradient-to-b from-black/70 via-black/30 to-transparent border-b border-transparent text-white"
       )}
     >
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
@@ -107,8 +111,8 @@ export function Header() {
               <GraduationCap className="h-4.5 w-4.5 text-primary-foreground" />
             </div>
             <div className="leading-tight">
-              <div className="font-display text-base tracking-tight text-foreground">St. Mary's School</div>
-              <div className="text-[9px] uppercase tracking-[0.22em] text-muted-foreground">
+              <div className="font-display text-base tracking-tight">St. Mary's School</div>
+              <div className={cn("text-[9px] uppercase tracking-[0.22em]", scrolled ? "text-muted-foreground" : "text-white/65")}>
                 Hisar · CBSE
               </div>
             </div>
@@ -126,14 +130,14 @@ export function Header() {
                 {item.to ? (
                   <Link
                     to={item.to}
-                    className="px-3 py-2 text-sm font-medium text-foreground/80 hover:text-primary transition-colors rounded-md"
-                    activeProps={{ className: "text-primary" }}
+                    className={cn("px-3 py-2 text-sm font-medium transition-colors rounded-md", linkBase)}
+                    activeProps={{ className: scrolled ? "text-primary" : "text-white" }}
                     activeOptions={{ exact: item.to === "/" }}
                   >
                     {item.label}
                   </Link>
                 ) : (
-                  <button className="px-3 py-2 text-sm font-medium text-foreground/80 hover:text-primary transition-colors rounded-md inline-flex items-center gap-1">
+                  <button className={cn("px-3 py-2 text-sm font-medium transition-colors rounded-md inline-flex items-center gap-1", linkBase)}>
                     {item.label}
                     <ChevronDown className="h-3.5 w-3.5 opacity-70" />
                   </button>
@@ -160,7 +164,12 @@ export function Header() {
           <div className="flex items-center gap-2">
             <button
               onClick={() => setSearchOpen(true)}
-              className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/60 px-3 py-2 text-xs text-muted-foreground hover:text-foreground hover:bg-background transition"
+              className={cn(
+                "inline-flex items-center gap-2 rounded-full border px-3 py-2 text-xs transition",
+                scrolled
+                  ? "border-border/70 bg-background/60 text-muted-foreground hover:text-foreground hover:bg-background"
+                  : "border-white/30 bg-white/10 text-white/80 hover:text-white hover:bg-white/15"
+              )}
               aria-label="Search"
             >
               <Search className="h-3.5 w-3.5" />
@@ -199,7 +208,10 @@ export function Header() {
                           key={c.to}
                           to={c.to}
                           onClick={() => setMobileOpen(false)}
-                          className="block rounded-md px-3 py-2 text-sm text-muted-foreground hover:text-primary"
+                          className={cn(
+                            "block rounded-md px-3 py-2 text-sm transition-colors",
+                            scrolled ? "text-muted-foreground hover:text-primary" : "text-white/80 hover:text-white"
+                          )}
                         >
                           {c.label}
                         </Link>

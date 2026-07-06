@@ -68,23 +68,23 @@ function Home() {
             className="absolute inset-0 h-[115%] w-full object-cover scale-105 animate-blur-in"
           />
           {/* Cinematic overlays for legibility */}
-          <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/45 to-black/85" />
-          <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(0,0,0,0.55)_70%,rgba(0,0,0,0.92)_100%)]" />
+          <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/90" />
+          <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(0,0,0,0.6)_70%,rgba(0,0,0,0.92)_100%)]" />
         </div>
 
 
         {/* Center headline */}
         <div className="relative flex-1 mx-auto w-full max-w-7xl px-4 lg:px-8 flex items-center justify-center text-center">
           <div className="text-cream">
-            <div className="inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.4em] text-cream/70 animate-fade-in">
-              <span className="h-px w-10 bg-primary/70" />
+            <div className="inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.4em] text-cream/85 animate-fade-in text-shadow">
+              <span className="h-px w-10 bg-white/90" />
               Est. 1998 · Hisar
-              <span className="h-px w-10 bg-primary/70" />
+              <span className="h-px w-10 bg-white/90" />
             </div>
-            <h1 className="mt-10 font-display font-medium text-white text-[clamp(3.5rem,12vw,10rem)] leading-[0.88] tracking-[-0.045em] animate-fade-up">
+            <h1 className="mt-10 font-display font-medium text-white text-[clamp(3.5rem,12vw,10rem)] leading-[0.88] tracking-[-0.045em] animate-fade-up text-shadow-xl">
               SHAPING<br />
               FUTURE<br />
-              <span className="text-primary italic">LEADERS</span>
+              <span className="text-primary italic text-shadow-xl">LEADERS</span>
             </h1>
             <div className="mt-10 flex flex-wrap justify-center gap-3 animate-fade-up" style={{ animationDelay: "0.3s" }}>
               <Link
@@ -123,8 +123,8 @@ function Home() {
                   i === 3 && "border-t md:border-t-0 md:border-l border-white/10"
                 )}
               >
-                <div className="font-display text-4xl lg:text-5xl tracking-tight">{s.v}</div>
-                <div className="mt-2 text-[10px] uppercase tracking-[0.3em] text-white/55">{s.l}</div>
+                <div className="font-display text-4xl lg:text-5xl tracking-tight text-shadow-lg">{s.v}</div>
+                <div className="mt-2 text-[10px] uppercase tracking-[0.3em] text-white/70">{s.l}</div>
               </div>
             ))}
           </div>
@@ -178,7 +178,7 @@ function Home() {
             <h2 className="font-display text-4xl md:text-5xl lg:text-6xl leading-tight">
               An <em className="not-italic text-gold">AI-powered</em> campus, built for tomorrow's leaders.
             </h2>
-            <p className="mt-5 text-lg text-cream/75 max-w-2xl">
+            <p className="mt-5 text-lg text-cream/90 max-w-2xl text-shadow">
               From a 24/7 AI admissions counsellor to robotics labs and immersive learning — Saint Mary's prepares students for the careers of 2030 and beyond.
             </p>
           </div>
@@ -194,8 +194,8 @@ function Home() {
                 <div className="h-11 w-11 rounded-xl bg-gradient-emerald grid place-items-center shadow-glow group-hover:scale-110 transition">
                   <f.i className="h-5 w-5 text-primary-foreground" />
                 </div>
-                <div className="mt-5 font-display text-xl">{f.t}</div>
-                <p className="mt-2 text-sm text-cream/70">{f.d}</p>
+                <div className="mt-5 font-display text-xl text-shadow">{f.t}</div>
+                <p className="mt-2 text-sm text-cream/85">{f.d}</p>
               </div>
             ))}
           </div>
@@ -332,7 +332,7 @@ function Home() {
                 </div>
                 <div>
                   <div className="font-medium">Dr. Anjali Sharma</div>
-                  <div className="text-sm text-cream/70">Principal · Saint Mary's School</div>
+                  <div className="text-sm text-cream/85">Principal · Saint Mary's School</div>
                 </div>
                 <Link to="/about/principal" className="ml-auto inline-flex items-center gap-1.5 text-sm font-medium text-gold hover:underline">
                   Read full message <ArrowRight className="h-4 w-4" />
