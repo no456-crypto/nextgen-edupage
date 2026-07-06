@@ -208,7 +208,10 @@ export function Header() {
                           key={c.to}
                           to={c.to}
                           onClick={() => setMobileOpen(false)}
-                          className="block rounded-md px-3 py-2 text-sm text-muted-foreground hover:text-primary"
+                          className={cn(
+                            "block rounded-md px-3 py-2 text-sm transition-colors",
+                            scrolled ? "text-muted-foreground hover:text-primary" : "text-white/80 hover:text-white"
+                          )}
                         >
                           {c.label}
                         </Link>
