@@ -123,8 +123,8 @@ function Home() {
                   i === 3 && "border-t md:border-t-0 md:border-l border-white/10"
                 )}
               >
-                <div className="font-display text-4xl lg:text-5xl tracking-tight">{s.v}</div>
-                <div className="mt-2 text-[10px] uppercase tracking-[0.3em] text-white/55">{s.l}</div>
+                <div className="font-display text-4xl lg:text-5xl tracking-tight text-shadow-lg">{s.v}</div>
+                <div className="mt-2 text-[10px] uppercase tracking-[0.3em] text-white/70">{s.l}</div>
               </div>
             ))}
           </div>
