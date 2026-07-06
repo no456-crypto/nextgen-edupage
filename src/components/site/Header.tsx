@@ -175,9 +175,7 @@ export function Header() {
               <Search className="h-3.5 w-3.5" />
               <span className="hidden md:inline">Search…</span>
             </button>
-            <div className={cn("", scrolled ? "" : "[&>button]:border-white/30 [&>button]:bg-white/10 [&>button]:text-white/80 [&>button]:hover:bg-white/15 [&>button]:hover:text-white")}>
-              <ThemeToggle />
-            </div>
+            <ThemeToggle />
             <Link
               to="/admissions/apply"
               className="hidden sm:inline-flex items-center rounded-full bg-primary text-primary-foreground px-4 py-2 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow whitespace-nowrap"
