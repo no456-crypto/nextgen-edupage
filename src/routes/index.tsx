@@ -68,23 +68,23 @@ function Home() {
             className="absolute inset-0 h-[115%] w-full object-cover scale-105 animate-blur-in"
           />
           {/* Cinematic overlays for legibility */}
-          <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/45 to-black/85" />
-          <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(0,0,0,0.55)_70%,rgba(0,0,0,0.92)_100%)]" />
+          <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/90" />
+          <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(0,0,0,0.6)_70%,rgba(0,0,0,0.92)_100%)]" />
         </div>
 
 
         {/* Center headline */}
         <div className="relative flex-1 mx-auto w-full max-w-7xl px-4 lg:px-8 flex items-center justify-center text-center">
           <div className="text-cream">
-            <div className="inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.4em] text-cream/70 animate-fade-in">
-              <span className="h-px w-10 bg-primary/70" />
+            <div className="inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.4em] text-cream/85 animate-fade-in text-shadow">
+              <span className="h-px w-10 bg-white/90" />
               Est. 1998 · Hisar
-              <span className="h-px w-10 bg-primary/70" />
+              <span className="h-px w-10 bg-white/90" />
             </div>
-            <h1 className="mt-10 font-display font-medium text-white text-[clamp(3.5rem,12vw,10rem)] leading-[0.88] tracking-[-0.045em] animate-fade-up">
+            <h1 className="mt-10 font-display font-medium text-white text-[clamp(3.5rem,12vw,10rem)] leading-[0.88] tracking-[-0.045em] animate-fade-up text-shadow-xl">
               SHAPING<br />
               FUTURE<br />
-              <span className="text-primary italic">LEADERS</span>
+              <span className="text-primary italic text-shadow-xl">LEADERS</span>
             </h1>
             <div className="mt-10 flex flex-wrap justify-center gap-3 animate-fade-up" style={{ animationDelay: "0.3s" }}>
               <Link
