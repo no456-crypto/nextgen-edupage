@@ -164,13 +164,20 @@ export function Header() {
           <div className="flex items-center gap-2">
             <button
               onClick={() => setSearchOpen(true)}
-              className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/60 px-3 py-2 text-xs text-muted-foreground hover:text-foreground hover:bg-background transition"
+              className={cn(
+                "inline-flex items-center gap-2 rounded-full border px-3 py-2 text-xs transition",
+                scrolled
+                  ? "border-border/70 bg-background/60 text-muted-foreground hover:text-foreground hover:bg-background"
+                  : "border-white/30 bg-white/10 text-white/80 hover:text-white hover:bg-white/15"
+              )}
               aria-label="Search"
             >
               <Search className="h-3.5 w-3.5" />
               <span className="hidden md:inline">Search…</span>
             </button>
-            <ThemeToggle />
+            <div className={cn("", scrolled ? "" : "[&>button]:border-white/30 [&>button]:bg-white/10 [&>button]:text-white/80 [&>button]:hover:bg-white/15 [&>button]:hover:text-white")}>
+              <ThemeToggle />
+            </div>
             <Link
               to="/admissions/apply"
               className="hidden sm:inline-flex items-center rounded-full bg-primary text-primary-foreground px-4 py-2 text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-glow whitespace-nowrap"
