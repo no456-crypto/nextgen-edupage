@@ -90,7 +90,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-6 border-t border-cream/10 flex flex-col sm:flex-row justify-between gap-3 text-xs text-cream/50">
+        <div className="mt-12 pt-6 border-t border-cream/10 flex flex-col sm:flex-row justify-between gap-3 text-xs text-cream/70">
           <div>© {new Date().getFullYear()} St. Mary's School, Hisar. All rights reserved.</div>
           <div className="flex gap-5">
             <Link to="/disclosure" className="hover:text-gold">Mandatory Disclosure</Link>
