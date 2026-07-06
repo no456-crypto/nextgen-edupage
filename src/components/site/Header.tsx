@@ -130,14 +130,14 @@ export function Header() {
                 {item.to ? (
                   <Link
                     to={item.to}
-                    className="px-3 py-2 text-sm font-medium text-foreground/80 hover:text-primary transition-colors rounded-md"
-                    activeProps={{ className: "text-primary" }}
+                    className={cn("px-3 py-2 text-sm font-medium transition-colors rounded-md", linkBase)}
+                    activeProps={{ className: scrolled ? "text-primary" : "text-white" }}
                     activeOptions={{ exact: item.to === "/" }}
                   >
                     {item.label}
                   </Link>
                 ) : (
-                  <button className="px-3 py-2 text-sm font-medium text-foreground/80 hover:text-primary transition-colors rounded-md inline-flex items-center gap-1">
+                  <button className={cn("px-3 py-2 text-sm font-medium transition-colors rounded-md inline-flex items-center gap-1", linkBase)}>
                     {item.label}
                     <ChevronDown className="h-3.5 w-3.5 opacity-70" />
                   </button>
