@@ -194,8 +194,8 @@ function Home() {
                 <div className="h-11 w-11 rounded-xl bg-gradient-emerald grid place-items-center shadow-glow group-hover:scale-110 transition">
                   <f.i className="h-5 w-5 text-primary-foreground" />
                 </div>
-                <div className="mt-5 font-display text-xl">{f.t}</div>
-                <p className="mt-2 text-sm text-cream/70">{f.d}</p>
+                <div className="mt-5 font-display text-xl text-shadow">{f.t}</div>
+                <p className="mt-2 text-sm text-cream/85">{f.d}</p>
               </div>
             ))}
           </div>
