@@ -19,7 +19,7 @@ export function Footer() {
                 </div>
               </div>
             </Link>
-            <p className="mt-6 text-sm leading-relaxed text-cream/70 max-w-sm">
+            <p className="mt-6 text-sm leading-relaxed text-cream/85 max-w-sm">
               A CBSE co‑educational school on Tosham Road, Hisar — developing intellectual curiosity
               and personal growth through Humanities, Science and Commerce streams under NEP guidelines.
             </p>
