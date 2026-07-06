@@ -178,7 +178,7 @@ function Home() {
             <h2 className="font-display text-4xl md:text-5xl lg:text-6xl leading-tight">
               An <em className="not-italic text-gold">AI-powered</em> campus, built for tomorrow's leaders.
             </h2>
-            <p className="mt-5 text-lg text-cream/75 max-w-2xl">
+            <p className="mt-5 text-lg text-cream/90 max-w-2xl text-shadow-sm">
               From a 24/7 AI admissions counsellor to robotics labs and immersive learning — Saint Mary's prepares students for the careers of 2030 and beyond.
             </p>
           </div>
