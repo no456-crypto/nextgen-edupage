@@ -111,8 +111,8 @@ export function Header() {
               <GraduationCap className="h-4.5 w-4.5 text-primary-foreground" />
             </div>
             <div className="leading-tight">
-              <div className="font-display text-base tracking-tight text-foreground">St. Mary's School</div>
-              <div className="text-[9px] uppercase tracking-[0.22em] text-muted-foreground">
+              <div className="font-display text-base tracking-tight">St. Mary's School</div>
+              <div className={cn("text-[9px] uppercase tracking-[0.22em]", scrolled ? "text-muted-foreground" : "text-white/65")}>
                 Hisar · CBSE
               </div>
             </div>
