@@ -91,13 +91,17 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  const linkBase = scrolled
+    ? "text-foreground/85 hover:text-primary"
+    : "text-white/90 hover:text-white";
+
   return (
     <header
       className={cn(
         "fixed top-0 inset-x-0 z-50 transition-all duration-500",
         scrolled
-          ? "bg-ink/60 backdrop-blur-2xl backdrop-saturate-150 border-b border-white/10 shadow-[0_10px_40px_-20px_rgba(0,0,0,0.6)]"
-          : "bg-transparent border-b border-transparent"
+          ? "bg-cream/95 dark:bg-ink/95 backdrop-blur-2xl backdrop-saturate-150 border-b border-border/70 shadow-soft text-foreground"
+          : "bg-gradient-to-b from-black/70 via-black/30 to-transparent border-b border-transparent text-white"
       )}
     >
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
