@@ -57,19 +57,25 @@ const sections = [
       <>
         <Prose>
           <p>
-            The school is divided into four houses. Each house is under the supervision of a House Mistress and has its
-            own Prefect and House Captains (Boys &amp; Girls), who are responsible for maintaining discipline. Various
-            inter-house competitions run through the year, and each child participates in one individual and two group
-            activities per session.
+            The school has been divided into four houses:
+          </p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 my-6">
+            {houses.map((h) => (
+              <div key={h} className="rounded-2xl border border-border bg-card p-6 text-center">
+                <div className="font-display text-2xl text-primary">{h}</div>
+              </div>
+            ))}
+          </div>
+          <p>
+            Each House is under the supervision of a House Mistress and has its own Prefect and House captains
+            (Boys &amp; Girls) who are responsible for the maintenance of discipline in the House and largely in
+            school. Various inter-house competitions are intermingled in day to day activities as per the school
+            calendar.
+          </p>
+          <p>
+            Each child can participate in one individual and two group activities during an academic session.
           </p>
         </Prose>
-        <div className="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {houses.map((h) => (
-            <div key={h} className="rounded-2xl border border-border bg-card p-6 text-center">
-              <div className="font-display text-2xl text-primary">{h}</div>
-            </div>
-          ))}
-        </div>
       </>
     ),
   },
