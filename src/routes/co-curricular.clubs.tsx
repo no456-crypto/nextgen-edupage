@@ -144,15 +144,16 @@ const sections = [
     body: (
       <Prose>
         <p>
-          Well planned and well executed Morning Assemblies help children identify their talents, set future goals and
-          develop intra-personal intelligence. They serve as a platform for transmitting cultural values and sharing
-          information about school activities and current events.
-        </p>
-        <p>
-          <strong>Special Assemblies</strong> are an important part of school education. Through them, each child can
-          develop leadership skills. They provide opportunities to reinforce and instill values such as respect,
-          empathy and kindness — exposing students to positive role models and examples that encourage them to embrace
-          these values in their daily lives.
+          Well planned and well executed Morning Assemblies can help children identify their talents, set future goals
+          and develop intra-personal intelligence. They serve as a platform for transmitting cultural values and sharing
+          important information about school activities and current events. Along with this, SPECIAL ASSEMBLIES are also
+          an important part of our school education. By participating in these assemblies, each child can develop
+          leadership skills. These assemblies provide opportunities to reinforce and instill values such as respect,
+          empathy and kindness among students. Through different themes, speeches, stories and discussions during
+          assemblies, students are exposed to positive role models and examples that encourage them to embrace these
+          values in their daily lives. Ultimately, these special assemblies are just like a crucial tool for nurturing
+          the best human resources to lead future generations. School ensures maximum participation of the class during
+          these assemblies.
         </p>
       </Prose>
     ),
