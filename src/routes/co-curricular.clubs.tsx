@@ -80,13 +80,14 @@ const sections = [
     body: (
       <Prose>
         <p>
-          "I hear and I forget; I see and I remember; I do and I comprehend." Excursions are an important part of
-          school education — travelling expands horizons and school life is incomplete without educational tours.
-        </p>
-        <p>
-          St. Mary's organises educational trips to strategically and historically important places so students can
-          reach for information beyond their textbooks. Every year, excursions are meticulously planned to add fun and
-          enthusiasm and to give students a break from their hectic daily schedule.
+          There is a proverb that goes, "I hear and I forget; I see and I remember; I do and I comprehend" and it
+          refers to the idea that seeing something being done at a certain location helps students remember it better.
+          Excursions are an important part of school education. Travelling expands horizons and school life is incomplete
+          without the fun of educational Tours and Excursions. St Mary's discreetly organises educational trips to
+          strategically and historically important places and facilitates for students to reach out for information
+          beyond the textbooks. These trips give exciting educational experience which is deeper than the regular School
+          environment affords. Every year, excursions are meticulously planned to add fun and enthusiasm which give the
+          students and an opportunity to have a break from their hectic daily schedule.
         </p>
       </Prose>
     ),
