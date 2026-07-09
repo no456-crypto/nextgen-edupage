@@ -17,10 +17,17 @@ import { Route as DownloadsRouteImport } from './routes/downloads'
 import { Route as DisclosureRouteImport } from './routes/disclosure'
 import { Route as DateSheetRouteImport } from './routes/date-sheet'
 import { Route as CareersRouteImport } from './routes/careers'
+import { Route as ActivitiesRouteImport } from './routes/activities'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AcademicsIndexRouteImport } from './routes/academics.index'
 import { Route as AboutIndexRouteImport } from './routes/about.index'
+import { Route as CoCurricularTripsRouteImport } from './routes/co-curricular.trips'
+import { Route as CoCurricularSportsRouteImport } from './routes/co-curricular.sports'
+import { Route as CoCurricularNccNssRouteImport } from './routes/co-curricular.ncc-nss'
+import { Route as CoCurricularHousesRouteImport } from './routes/co-curricular.houses'
 import { Route as CoCurricularClubsRouteImport } from './routes/co-curricular.clubs'
+import { Route as CoCurricularAssemblyRouteImport } from './routes/co-curricular.assembly'
+import { Route as CoCurricularArtMusicRouteImport } from './routes/co-curricular.art-music'
 import { Route as ApiSmartSearchRouteImport } from './routes/api/smart-search'
 import { Route as ApiChatRouteImport } from './routes/api/chat'
 import { Route as AdmissionsTcRouteImport } from './routes/admissions.tc'
@@ -83,6 +90,11 @@ const CareersRoute = CareersRouteImport.update({
   path: '/careers',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ActivitiesRoute = ActivitiesRouteImport.update({
+  id: '/activities',
+  path: '/activities',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -98,9 +110,39 @@ const AboutIndexRoute = AboutIndexRouteImport.update({
   path: '/about/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CoCurricularTripsRoute = CoCurricularTripsRouteImport.update({
+  id: '/co-curricular/trips',
+  path: '/co-curricular/trips',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoCurricularSportsRoute = CoCurricularSportsRouteImport.update({
+  id: '/co-curricular/sports',
+  path: '/co-curricular/sports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoCurricularNccNssRoute = CoCurricularNccNssRouteImport.update({
+  id: '/co-curricular/ncc-nss',
+  path: '/co-curricular/ncc-nss',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoCurricularHousesRoute = CoCurricularHousesRouteImport.update({
+  id: '/co-curricular/houses',
+  path: '/co-curricular/houses',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CoCurricularClubsRoute = CoCurricularClubsRouteImport.update({
   id: '/co-curricular/clubs',
   path: '/co-curricular/clubs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoCurricularAssemblyRoute = CoCurricularAssemblyRouteImport.update({
+  id: '/co-curricular/assembly',
+  path: '/co-curricular/assembly',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoCurricularArtMusicRoute = CoCurricularArtMusicRouteImport.update({
+  id: '/co-curricular/art-music',
+  path: '/co-curricular/art-music',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiSmartSearchRoute = ApiSmartSearchRouteImport.update({
@@ -212,6 +254,7 @@ const AboutAimsRoute = AboutAimsRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/activities': typeof ActivitiesRoute
   '/careers': typeof CareersRoute
   '/date-sheet': typeof DateSheetRoute
   '/disclosure': typeof DisclosureRoute
@@ -241,12 +284,19 @@ export interface FileRoutesByFullPath {
   '/admissions/tc': typeof AdmissionsTcRoute
   '/api/chat': typeof ApiChatRoute
   '/api/smart-search': typeof ApiSmartSearchRoute
+  '/co-curricular/art-music': typeof CoCurricularArtMusicRoute
+  '/co-curricular/assembly': typeof CoCurricularAssemblyRoute
   '/co-curricular/clubs': typeof CoCurricularClubsRoute
+  '/co-curricular/houses': typeof CoCurricularHousesRoute
+  '/co-curricular/ncc-nss': typeof CoCurricularNccNssRoute
+  '/co-curricular/sports': typeof CoCurricularSportsRoute
+  '/co-curricular/trips': typeof CoCurricularTripsRoute
   '/about/': typeof AboutIndexRoute
   '/academics/': typeof AcademicsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/activities': typeof ActivitiesRoute
   '/careers': typeof CareersRoute
   '/date-sheet': typeof DateSheetRoute
   '/disclosure': typeof DisclosureRoute
@@ -276,13 +326,20 @@ export interface FileRoutesByTo {
   '/admissions/tc': typeof AdmissionsTcRoute
   '/api/chat': typeof ApiChatRoute
   '/api/smart-search': typeof ApiSmartSearchRoute
+  '/co-curricular/art-music': typeof CoCurricularArtMusicRoute
+  '/co-curricular/assembly': typeof CoCurricularAssemblyRoute
   '/co-curricular/clubs': typeof CoCurricularClubsRoute
+  '/co-curricular/houses': typeof CoCurricularHousesRoute
+  '/co-curricular/ncc-nss': typeof CoCurricularNccNssRoute
+  '/co-curricular/sports': typeof CoCurricularSportsRoute
+  '/co-curricular/trips': typeof CoCurricularTripsRoute
   '/about': typeof AboutIndexRoute
   '/academics': typeof AcademicsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/activities': typeof ActivitiesRoute
   '/careers': typeof CareersRoute
   '/date-sheet': typeof DateSheetRoute
   '/disclosure': typeof DisclosureRoute
@@ -312,7 +369,13 @@ export interface FileRoutesById {
   '/admissions/tc': typeof AdmissionsTcRoute
   '/api/chat': typeof ApiChatRoute
   '/api/smart-search': typeof ApiSmartSearchRoute
+  '/co-curricular/art-music': typeof CoCurricularArtMusicRoute
+  '/co-curricular/assembly': typeof CoCurricularAssemblyRoute
   '/co-curricular/clubs': typeof CoCurricularClubsRoute
+  '/co-curricular/houses': typeof CoCurricularHousesRoute
+  '/co-curricular/ncc-nss': typeof CoCurricularNccNssRoute
+  '/co-curricular/sports': typeof CoCurricularSportsRoute
+  '/co-curricular/trips': typeof CoCurricularTripsRoute
   '/about/': typeof AboutIndexRoute
   '/academics/': typeof AcademicsIndexRoute
 }
@@ -320,6 +383,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/activities'
     | '/careers'
     | '/date-sheet'
     | '/disclosure'
@@ -349,12 +413,19 @@ export interface FileRouteTypes {
     | '/admissions/tc'
     | '/api/chat'
     | '/api/smart-search'
+    | '/co-curricular/art-music'
+    | '/co-curricular/assembly'
     | '/co-curricular/clubs'
+    | '/co-curricular/houses'
+    | '/co-curricular/ncc-nss'
+    | '/co-curricular/sports'
+    | '/co-curricular/trips'
     | '/about/'
     | '/academics/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/activities'
     | '/careers'
     | '/date-sheet'
     | '/disclosure'
@@ -384,12 +455,19 @@ export interface FileRouteTypes {
     | '/admissions/tc'
     | '/api/chat'
     | '/api/smart-search'
+    | '/co-curricular/art-music'
+    | '/co-curricular/assembly'
     | '/co-curricular/clubs'
+    | '/co-curricular/houses'
+    | '/co-curricular/ncc-nss'
+    | '/co-curricular/sports'
+    | '/co-curricular/trips'
     | '/about'
     | '/academics'
   id:
     | '__root__'
     | '/'
+    | '/activities'
     | '/careers'
     | '/date-sheet'
     | '/disclosure'
@@ -419,13 +497,20 @@ export interface FileRouteTypes {
     | '/admissions/tc'
     | '/api/chat'
     | '/api/smart-search'
+    | '/co-curricular/art-music'
+    | '/co-curricular/assembly'
     | '/co-curricular/clubs'
+    | '/co-curricular/houses'
+    | '/co-curricular/ncc-nss'
+    | '/co-curricular/sports'
+    | '/co-curricular/trips'
     | '/about/'
     | '/academics/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ActivitiesRoute: typeof ActivitiesRoute
   CareersRoute: typeof CareersRoute
   DateSheetRoute: typeof DateSheetRoute
   DisclosureRoute: typeof DisclosureRoute
@@ -455,7 +540,13 @@ export interface RootRouteChildren {
   AdmissionsTcRoute: typeof AdmissionsTcRoute
   ApiChatRoute: typeof ApiChatRoute
   ApiSmartSearchRoute: typeof ApiSmartSearchRoute
+  CoCurricularArtMusicRoute: typeof CoCurricularArtMusicRoute
+  CoCurricularAssemblyRoute: typeof CoCurricularAssemblyRoute
   CoCurricularClubsRoute: typeof CoCurricularClubsRoute
+  CoCurricularHousesRoute: typeof CoCurricularHousesRoute
+  CoCurricularNccNssRoute: typeof CoCurricularNccNssRoute
+  CoCurricularSportsRoute: typeof CoCurricularSportsRoute
+  CoCurricularTripsRoute: typeof CoCurricularTripsRoute
   AboutIndexRoute: typeof AboutIndexRoute
   AcademicsIndexRoute: typeof AcademicsIndexRoute
 }
@@ -518,6 +609,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CareersRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/activities': {
+      id: '/activities'
+      path: '/activities'
+      fullPath: '/activities'
+      preLoaderRoute: typeof ActivitiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -539,11 +637,53 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/co-curricular/trips': {
+      id: '/co-curricular/trips'
+      path: '/co-curricular/trips'
+      fullPath: '/co-curricular/trips'
+      preLoaderRoute: typeof CoCurricularTripsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/co-curricular/sports': {
+      id: '/co-curricular/sports'
+      path: '/co-curricular/sports'
+      fullPath: '/co-curricular/sports'
+      preLoaderRoute: typeof CoCurricularSportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/co-curricular/ncc-nss': {
+      id: '/co-curricular/ncc-nss'
+      path: '/co-curricular/ncc-nss'
+      fullPath: '/co-curricular/ncc-nss'
+      preLoaderRoute: typeof CoCurricularNccNssRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/co-curricular/houses': {
+      id: '/co-curricular/houses'
+      path: '/co-curricular/houses'
+      fullPath: '/co-curricular/houses'
+      preLoaderRoute: typeof CoCurricularHousesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/co-curricular/clubs': {
       id: '/co-curricular/clubs'
       path: '/co-curricular/clubs'
       fullPath: '/co-curricular/clubs'
       preLoaderRoute: typeof CoCurricularClubsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/co-curricular/assembly': {
+      id: '/co-curricular/assembly'
+      path: '/co-curricular/assembly'
+      fullPath: '/co-curricular/assembly'
+      preLoaderRoute: typeof CoCurricularAssemblyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/co-curricular/art-music': {
+      id: '/co-curricular/art-music'
+      path: '/co-curricular/art-music'
+      fullPath: '/co-curricular/art-music'
+      preLoaderRoute: typeof CoCurricularArtMusicRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/smart-search': {
@@ -698,6 +838,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ActivitiesRoute: ActivitiesRoute,
   CareersRoute: CareersRoute,
   DateSheetRoute: DateSheetRoute,
   DisclosureRoute: DisclosureRoute,
@@ -727,7 +868,13 @@ const rootRouteChildren: RootRouteChildren = {
   AdmissionsTcRoute: AdmissionsTcRoute,
   ApiChatRoute: ApiChatRoute,
   ApiSmartSearchRoute: ApiSmartSearchRoute,
+  CoCurricularArtMusicRoute: CoCurricularArtMusicRoute,
+  CoCurricularAssemblyRoute: CoCurricularAssemblyRoute,
   CoCurricularClubsRoute: CoCurricularClubsRoute,
+  CoCurricularHousesRoute: CoCurricularHousesRoute,
+  CoCurricularNccNssRoute: CoCurricularNccNssRoute,
+  CoCurricularSportsRoute: CoCurricularSportsRoute,
+  CoCurricularTripsRoute: CoCurricularTripsRoute,
   AboutIndexRoute: AboutIndexRoute,
   AcademicsIndexRoute: AcademicsIndexRoute,
 }
