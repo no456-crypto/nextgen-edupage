@@ -17,6 +17,34 @@ const sports = [
   "Football", "Judo", "Skating", "Trekking", "Table Tennis", "Volleyball",
 ];
 
+const calendar = [
+  { occasion: "World Health Day", date: "7 Apr 2026", c1_3: "Introduction Activity", c4_6: "Salad Decoration (Art Dept.) Inter House", c7_8: "Healthy Menu Card (Science Dept.) Inter House", c9_10: "" },
+  { occasion: "World Heritage Day", date: "18 Apr 2026", c1_3: "Shape Sorting", c4_6: "", c7_8: "Heritage quiz Classes 7-8 (S.St. Dept.) Inter House", c9_10: "" },
+  { occasion: "Earth Day", date: "22 Apr 2026", c1_3: "Fresher's Party (Class I), English Calligraphy (Class II & III)", c4_6: "Slogan Writing on Earth Day (Science Dept.) Intra Class", c7_8: "", c9_10: "Poster Making on Earth Day (S.St. Dept.) Intra Class" },
+  { occasion: "International Dance Day", date: "29 Apr 2026", c1_3: "Fashion Show, Ramp Walk (Activity & Computer Dept.)", c4_6: "Fashion Show, Ramp Walk (Activity & Computer Dept.)", c7_8: "Fashion Show, Ramp Walk (Activity & Computer Dept.)", c9_10: "Fashion Show, Ramp Walk (Activity & Computer Dept.)" },
+  { occasion: "Labour Day", date: "1 May 2026", c1_3: "Helper awareness activity", c4_6: "Thank You card making (Activity Dept.) Intra Class", c7_8: "", c9_10: "" },
+  { occasion: "Rabindranath Jayanti", date: "7 May 2026", c1_3: "Hindi Calligraphy", c4_6: "English Poem Recitation (English Dept.) Inter House", c7_8: "Poem Recitation (Hindi Dept.) Inter House", c9_10: "" },
+  { occasion: "World Red Cross Day", date: "8 May 2026", c1_3: "First Aid Training", c4_6: "First Aid Box Making (Co-ordinator) Judgement by Ms. Santosh Medical (Intra Class)", c7_8: "", c9_10: "First Aid Training by Ms Santosh" },
+  { occasion: "Kargil Vijay Diwas", date: "25 Jul 2026", c1_3: "Pool Party", c4_6: "", c7_8: "Singing Competition (Patriotic Song) (English Dept.) Inter House", c9_10: "" },
+  { occasion: "Independence Cultural Fest", date: "15 Aug 2026", c1_3: "", c4_6: "", c7_8: "Dance Performances of Various Forms (Music Dept.)", c9_10: "" },
+  { occasion: "National Sports Day", date: "29 Aug 2026", c1_3: "Little Chef Fiesta", c4_6: "Races (Sports Dept.) Inter House", c7_8: "Yoga Competition (7-8) (Sports Dept.) Inter House", c9_10: "" },
+  { occasion: "Hindi Diwas", date: "8 Sep 2026", c1_3: "Hindi Poem/Song Activity", c4_6: "", c7_8: "Celebration by 7-8, Students (Hindi Dept)", c9_10: "" },
+  { occasion: "International Day of Older People", date: "1 Oct 2026", c1_3: "Grandparent's Day Celebration (Classes 1 to 4)", c4_6: "", c7_8: "", c9_10: "" },
+  { occasion: "Gandhi Jayanti", date: "2 Oct 2026", c1_3: "", c4_6: "Cleanliness Drive (Co-ordinator)", c7_8: "Cleanliness Drive (Co-ordinator)", c9_10: "" },
+  { occasion: "Indian Airforce Day", date: "8 Oct 2026", c1_3: "Clay Moulding", c4_6: "Paper folding activity (Art Dept.) Intra Class", c7_8: "News Paper Dress Making (Art Dept.) Inter House", c9_10: "PPT Presentation (Comp. Dept.) Inter House" },
+  { occasion: "U.N. Day", date: "24 Oct 2026", c1_3: "Toy Talk Show", c4_6: "U.N. Day Quiz (S.St. Dept.) Inter House", c7_8: "Book character competition (Eng Dept.) Intra Class", c9_10: "" },
+  { occasion: "National Unity Day", date: "31 Oct 2026", c1_3: "", c4_6: "English Calligraphy (4-5) Eng. Dept., Hindi Calligraphy (6) Hindi Dept. Intra Class", c7_8: "", c9_10: "Declamation (Eng. Dept.) Inter House" },
+  { occasion: "Deepawali", date: "5 Nov 2026", c1_3: "Ramayana (1-6) Hindi & Activity Dept.", c4_6: "", c7_8: "Rangoli Theme: Deepawali (Art Dept.) Intra Class (7 to 10)", c9_10: "" },
+  { occasion: "National Cancer Awareness Day", date: "7 Nov 2026", c1_3: "Groom Yourself", c4_6: "Role Play (S.St. Dept.) Intra Class", c7_8: "Science Quiz (Science Dept.) Inter Class", c9_10: "" },
+  { occasion: "Children's Day", date: "13 Nov 2026", c1_3: "Picnic", c4_6: "Picnic", c7_8: "", c9_10: "Races (Sports Dept.) (7 to 10)" },
+  { occasion: "School Banking Simulation", date: "20 Nov 2026", c1_3: "School Banking Simulation (7 to 12)", c4_6: "", c7_8: "", c9_10: "" },
+  { occasion: "Constitution Day", date: "26 Nov 2026", c1_3: "Pyjama Party", c4_6: "", c7_8: "", c9_10: "Mock Parliament (S.St. Dept.)" },
+  { occasion: "World AIDS Day", date: "1 Dec 2026", c1_3: "Painting on the Spot", c4_6: "", c7_8: "", c9_10: "Mime (Maths Dept.) Inter House" },
+  { occasion: "Exhibition", date: "3 Dec 2026", c1_3: "Exhibition for classes (5-10)", c4_6: "", c7_8: "", c9_10: "" },
+  { occasion: "Energy Conservation", date: "14 Dec 2026", c1_3: "Movie Time", c4_6: "Nukkad Natak (Hindi Dept.) Inter House", c7_8: "Class 7: Slogan Writing Save Water; Class 8: Poster Making Say no to Plastic (Art Dept.) Intra Class", c9_10: "" },
+  { occasion: "Mathematics Day", date: "22 Dec 2026", c1_3: "Number Treasure Hunt", c4_6: "Maths Relay (Intra Class)", c7_8: "Maths Puzzle Suduko (Intra Class)", c9_10: "Maths Quiz (Maths Dept.) Inter House" },
+];
+
 const sections = [
   {
     id: "clubs",
