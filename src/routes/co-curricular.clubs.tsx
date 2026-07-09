@@ -237,6 +237,48 @@ const sections = [
       </Prose>
     ),
   },
+  {
+    id: "activity-calendar",
+    icon: Calendar,
+    title: "Activity Calendar 2026-27",
+    body: (
+      <>
+        <Prose>
+          <p>
+            The annual activity calendar maps out the year-round co-curricular engagements for every class group.
+            From health and heritage celebrations to sports, arts and national observances, each event is designed to
+            complement classroom learning with hands-on experience.
+          </p>
+        </Prose>
+        <div className="mt-6 overflow-x-auto rounded-2xl border border-border bg-card">
+          <table className="min-w-[900px] w-full text-sm">
+            <thead>
+              <tr className="border-b border-border bg-primary-soft text-left">
+                <th className="px-4 py-3 font-display text-foreground whitespace-nowrap">Occasion</th>
+                <th className="px-4 py-3 font-display text-foreground whitespace-nowrap">Date</th>
+                <th className="px-4 py-3 font-display text-foreground whitespace-nowrap">Classes 1-3</th>
+                <th className="px-4 py-3 font-display text-foreground whitespace-nowrap">Classes 4-6</th>
+                <th className="px-4 py-3 font-display text-foreground whitespace-nowrap">Classes 7-8</th>
+                <th className="px-4 py-3 font-display text-foreground whitespace-nowrap">Classes 9-10</th>
+              </tr>
+            </thead>
+            <tbody>
+              {calendar.map((row, i) => (
+                <tr key={i} className="border-b border-border last:border-b-0 hover:bg-muted/30 transition-colors">
+                  <td className="px-4 py-3 align-top font-medium text-foreground whitespace-nowrap">{row.occasion}</td>
+                  <td className="px-4 py-3 align-top text-muted-foreground whitespace-nowrap">{row.date}</td>
+                  <td className="px-4 py-3 align-top text-foreground/80 min-w-[180px]">{row.c1_3 || "—"}</td>
+                  <td className="px-4 py-3 align-top text-foreground/80 min-w-[180px]">{row.c4_6 || "—"}</td>
+                  <td className="px-4 py-3 align-top text-foreground/80 min-w-[180px]">{row.c7_8 || "—"}</td>
+                  <td className="px-4 py-3 align-top text-foreground/80 min-w-[180px]">{row.c9_10 || "—"}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </>
+    ),
+  },
 ];
 
 export const Route = createFileRoute("/co-curricular/clubs")({
