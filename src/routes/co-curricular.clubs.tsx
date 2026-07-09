@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose, GridList } from "@/components/site/SimplePage";
-import { Sparkles, Calculator, Cpu, BookOpen, HeartHandshake, Trophy, Music2, Palette, Megaphone, MapPin, Shield, Home } from "lucide-react";
+import { Sparkles, Calculator, Cpu, BookOpen, HeartHandshake, Trophy, Music2, Palette, Megaphone, MapPin, Shield, Home, Calendar } from "lucide-react";
 
 const clubs = [
   { icon: Sparkles, name: "Incredible India", desc: "Depicting cultural heritage, festivals and unity in diversity. Visits to historical places are regularly organised." },
