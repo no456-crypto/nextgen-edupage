@@ -100,8 +100,8 @@ export function Header() {
       className={cn(
         "fixed top-0 inset-x-0 z-50 transition-all duration-500",
         scrolled
-          ? "bg-background/75 dark:bg-background/65 backdrop-blur-2xl backdrop-saturate-150 shadow-soft text-foreground"
-          : "bg-gradient-to-b from-black/60 via-black/20 to-transparent text-white"
+          ? "bg-background/75 dark:bg-background/65 backdrop-blur-2xl backdrop-saturate-150 border-b border-border/40 shadow-soft text-foreground"
+          : "bg-gradient-to-b from-black/60 via-black/20 to-transparent border-b border-white/10 text-white"
       )}
     >
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
