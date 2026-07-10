@@ -167,7 +167,7 @@ function Home() {
       </section>
 
       {/* FUTURE-READY / AI SECTION */}
-      <section className="relative py-20 lg:py-28 overflow-hidden bg-ink text-cream">
+      <section className="relative py-20 lg:py-28 overflow-hidden bg-ink text-white">
         <div aria-hidden className="absolute inset-0 bg-grid opacity-40 pointer-events-none" />
         <div aria-hidden className="glow-orb animate-pulse-glow h-96 w-96 top-10 left-1/2 -translate-x-1/2 bg-primary/50" />
         <div className="relative mx-auto max-w-7xl px-4 lg:px-8">
@@ -178,7 +178,7 @@ function Home() {
             <h2 className="font-display text-4xl md:text-5xl lg:text-6xl leading-tight">
               An <em className="not-italic text-gold">AI-powered</em> campus, built for tomorrow's leaders.
             </h2>
-            <p className="mt-5 text-lg text-cream/90 max-w-2xl text-shadow">
+            <p className="mt-5 text-lg text-white/90 max-w-2xl text-shadow">
               From a 24/7 AI admissions counsellor to robotics labs and immersive learning — Saint Mary's prepares students for the careers of 2030 and beyond.
             </p>
           </div>
