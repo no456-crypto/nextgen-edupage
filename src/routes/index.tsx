@@ -167,7 +167,7 @@ function Home() {
       </section>
 
       {/* FUTURE-READY / AI SECTION */}
-      <section className="relative py-20 lg:py-28 overflow-hidden bg-ink text-cream">
+      <section className="relative py-20 lg:py-28 overflow-hidden bg-ink text-white">
         <div aria-hidden className="absolute inset-0 bg-grid opacity-40 pointer-events-none" />
         <div aria-hidden className="glow-orb animate-pulse-glow h-96 w-96 top-10 left-1/2 -translate-x-1/2 bg-primary/50" />
         <div className="relative mx-auto max-w-7xl px-4 lg:px-8">
@@ -178,7 +178,7 @@ function Home() {
             <h2 className="font-display text-4xl md:text-5xl lg:text-6xl leading-tight">
               An <em className="not-italic text-gold">AI-powered</em> campus, built for tomorrow's leaders.
             </h2>
-            <p className="mt-5 text-lg text-cream/90 max-w-2xl text-shadow">
+            <p className="mt-5 text-lg text-white/90 max-w-2xl text-shadow">
               From a 24/7 AI admissions counsellor to robotics labs and immersive learning — Saint Mary's prepares students for the careers of 2030 and beyond.
             </p>
           </div>
@@ -190,12 +190,12 @@ function Home() {
               { i: Cpu, t: "Smart Classrooms", d: "Interactive panels, adaptive learning and AR-powered lessons." },
               { i: ShieldCheck, t: "Safe Digital Campus", d: "Biometric attendance, RFID gates and parent-app updates." },
             ].map((f) => (
-              <div key={f.t} className="group rounded-2xl border border-cream/10 bg-cream/[0.03] backdrop-blur p-6 hover:border-gold/40 hover:bg-cream/[0.06] transition">
+              <div key={f.t} className="group rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur p-6 hover:border-gold/40 hover:bg-white/[0.06] transition">
                 <div className="h-11 w-11 rounded-xl bg-gradient-emerald grid place-items-center shadow-glow group-hover:scale-110 transition">
                   <f.i className="h-5 w-5 text-primary-foreground" />
                 </div>
-                <div className="mt-5 font-display text-xl text-shadow">{f.t}</div>
-                <p className="mt-2 text-sm text-cream/85">{f.d}</p>
+                <div className="mt-5 font-display text-xl text-white text-shadow">{f.t}</div>
+                <p className="mt-2 text-sm text-white/90">{f.d}</p>
               </div>
             ))}
           </div>
@@ -204,7 +204,7 @@ function Home() {
             <Link to="/admissions/apply" className="inline-flex items-center gap-2 rounded-full bg-gold text-gold-foreground px-6 py-3 text-sm font-medium hover:opacity-90 transition shadow-glow whitespace-nowrap">
               Reserve a Seat for 2025–26 <ArrowRight className="h-4 w-4 shrink-0" />
             </Link>
-            <Link to="/academics" className="inline-flex items-center gap-2 rounded-full border border-cream/20 px-6 py-3 text-sm font-medium hover:border-gold hover:text-gold transition">
+            <Link to="/academics" className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-white hover:border-gold hover:text-gold transition">
               Explore Curriculum
             </Link>
           </div>
