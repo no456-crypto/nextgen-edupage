@@ -92,7 +92,6 @@ function Home() {
                 className="group inline-flex items-center gap-2 rounded-full bg-white text-ink px-7 py-3.5 text-sm font-semibold tracking-wide shadow-lg shadow-black/25 hover:bg-primary hover:text-primary-foreground hover:shadow-xl hover:shadow-primary/30 hover:-translate-y-0.5 transition-all duration-300"
               >
                 Begin Admission
-                <ArrowRight className="{"
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>
               <Link
