@@ -105,28 +105,28 @@ function Home() {
         </div>
 
         {/* Bottom statistics */}
-        <div className="relative border-t border-white/10 backdrop-blur-md bg-ink/30">
-          <div className="mx-auto max-w-7xl px-4 lg:px-8 grid grid-cols-2 md:grid-cols-4">
-            {[
-              { v: "2500+", l: "Students" },
-              { v: "98%", l: "Success" },
-              { v: "27+", l: "Years" },
-              { v: "150+", l: "Faculty" },
-            ].map((s, i) => (
-              <div
-                key={s.l}
-                className={cn(
-                  "py-8 lg:py-10 px-4 text-white",
-                  i !== 0 && "md:border-l border-white/10",
-                  i === 1 && "border-l md:border-l",
-                  i === 2 && "border-t md:border-t-0 md:border-l",
-                  i === 3 && "border-t md:border-t-0 md:border-l border-white/10"
-                )}
-              >
-                <div className="font-display text-4xl lg:text-5xl tracking-tight text-shadow-lg">{s.v}</div>
-                <div className="mt-2 text-[10px] uppercase tracking-[0.3em] text-white/70">{s.l}</div>
+        <div className="relative">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="relative -mt-8 mb-12 rounded-3xl bg-cream/10 backdrop-blur-xl border border-white/10 shadow-2xl overflow-hidden">
+              <div aria-hidden className="absolute inset-0 bg-gradient-to-br from-white/10 via-transparent to-primary/10" />
+              <div className="relative grid grid-cols-2 md:grid-cols-4 divide-x-0 md:divide-x divide-white/10 divide-y md:divide-y-0">
+                {[
+                  { v: "2500+", l: "Students" },
+                  { v: "98%", l: "Success" },
+                  { v: "27+", l: "Years" },
+                  { v: "150+", l: "Faculty" },
+                ].map((s, i) => (
+                  <div
+                    key={s.l}
+                    className="group py-8 lg:py-10 px-4 text-center text-white hover:bg-white/5 transition-colors duration-300"
+                    style={{ animationDelay: `${i * 0.1}s` }}
+                  >
+                    <div className="font-display text-4xl lg:text-5xl tracking-tight text-shadow-lg group-hover:scale-105 transition-transform duration-300">{s.v}</div>
+                    <div className="mt-2 text-[10px] uppercase tracking-[0.3em] text-white/70">{s.l}</div>
+                  </div>
+                ))}
               </div>
-            ))}
+            </div>
           </div>
         </div>
 
