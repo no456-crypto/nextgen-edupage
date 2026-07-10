@@ -81,7 +81,12 @@ function Home() {
               Est. 1998 · Hisar
               <span className="h-px w-10 bg-white/90" />
             </div>
-            <div className="mb-8 flex flex-wrap justify-center gap-4 animate-fade-up" style={{ animationDelay: "0.3s" }}>
+            <h1 className="font-display font-medium text-white text-[clamp(3.5rem,12vw,10rem)] leading-[0.88] tracking-[-0.045em] animate-fade-up text-shadow-xl">
+              SHAPING<br />
+              FUTURE<br />
+              <span className="text-primary italic text-shadow-xl">LEADERS</span>
+            </h1>
+            <div className="mt-8 flex flex-wrap justify-center gap-4 animate-fade-up" style={{ animationDelay: "0.3s" }}>
               <Link
                 to="/admissions/apply"
                 className="group inline-flex items-center gap-2 rounded-full bg-white text-ink px-7 py-3.5 text-sm font-semibold tracking-wide shadow-lg shadow-black/25 hover:bg-primary hover:text-primary-foreground hover:shadow-xl hover:shadow-primary/30 hover:-translate-y-0.5 transition-all duration-300"
@@ -96,11 +101,6 @@ function Home() {
                 Discover Saint Mary's
               </Link>
             </div>
-            <h1 className="font-display font-medium text-white text-[clamp(3.5rem,12vw,10rem)] leading-[0.88] tracking-[-0.045em] animate-fade-up text-shadow-xl">
-              SHAPING<br />
-              FUTURE<br />
-              <span className="text-primary italic text-shadow-xl">LEADERS</span>
-            </h1>
           </div>
         </div>
 
