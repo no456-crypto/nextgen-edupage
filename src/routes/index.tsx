@@ -190,12 +190,12 @@ function Home() {
               { i: Cpu, t: "Smart Classrooms", d: "Interactive panels, adaptive learning and AR-powered lessons." },
               { i: ShieldCheck, t: "Safe Digital Campus", d: "Biometric attendance, RFID gates and parent-app updates." },
             ].map((f) => (
-              <div key={f.t} className="group rounded-2xl border border-cream/10 bg-cream/[0.03] backdrop-blur p-6 hover:border-gold/40 hover:bg-cream/[0.06] transition">
+              <div key={f.t} className="group rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur p-6 hover:border-gold/40 hover:bg-white/[0.06] transition">
                 <div className="h-11 w-11 rounded-xl bg-gradient-emerald grid place-items-center shadow-glow group-hover:scale-110 transition">
                   <f.i className="h-5 w-5 text-primary-foreground" />
                 </div>
-                <div className="mt-5 font-display text-xl text-shadow">{f.t}</div>
-                <p className="mt-2 text-sm text-cream/85">{f.d}</p>
+                <div className="mt-5 font-display text-xl text-white text-shadow">{f.t}</div>
+                <p className="mt-2 text-sm text-white/90">{f.d}</p>
               </div>
             ))}
           </div>
@@ -204,7 +204,7 @@ function Home() {
             <Link to="/admissions/apply" className="inline-flex items-center gap-2 rounded-full bg-gold text-gold-foreground px-6 py-3 text-sm font-medium hover:opacity-90 transition shadow-glow whitespace-nowrap">
               Reserve a Seat for 2025–26 <ArrowRight className="h-4 w-4 shrink-0" />
             </Link>
-            <Link to="/academics" className="inline-flex items-center gap-2 rounded-full border border-cream/20 px-6 py-3 text-sm font-medium hover:border-gold hover:text-gold transition">
+            <Link to="/academics" className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-white hover:border-gold hover:text-gold transition">
               Explore Curriculum
             </Link>
           </div>
