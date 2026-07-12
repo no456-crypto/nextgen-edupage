@@ -36,7 +36,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={label}
-                  className="h-9 w-9 rounded-full border border-cream/20 grid place-items-center hover:bg-gold hover:text-gold-foreground hover:border-gold transition-all"
+                  className="h-9 w-9 rounded-full border border-gold/20 grid place-items-center hover:bg-gold hover:text-gold-foreground hover:border-gold transition-all"
                 >
                   <Icon className="h-4 w-4" />
                 </a>
@@ -68,19 +68,19 @@ export function Footer() {
           </div>
 
           <div className="lg:col-span-4">
-            <h4 className="text-cream text-sm font-semibold mb-4">Reach Us</h4>
-            <ul className="space-y-3 text-sm text-cream/85">
+            <h4 className="text-gold text-sm font-semibold mb-4">Reach Us</h4>
+            <ul className="space-y-3 text-sm text-gold/85">
               <li className="flex gap-3">
                 <MapPin className="h-4 w-4 mt-0.5 text-gold shrink-0" />
                 <span>Tosham Road, Hisar — 125 005, Haryana, India</span>
               </li>
               <li className="flex gap-3">
                 <Phone className="h-4 w-4 mt-0.5 text-gold shrink-0" />
-                <a href="tel:+918607777930" className="hover:text-gold">8607777930 · 8607777931 · 8295052282</a>
+                <a href="tel:+918607777930" className="hover:text-white">8607777930 · 8607777931 · 8295052282</a>
               </li>
               <li className="flex gap-3">
                 <Mail className="h-4 w-4 mt-0.5 text-gold shrink-0" />
-                <a href="mailto:stmary9hsr.hr@gmail.com" className="hover:text-gold break-all">stmary9hsr.hr@gmail.com</a>
+                <a href="mailto:stmary9hsr.hr@gmail.com" className="hover:text-white break-all">stmary9hsr.hr@gmail.com</a>
               </li>
             </ul>
             <div className="mt-6 rounded-xl bg-gold/5 border border-gold/10 p-4">
@@ -90,14 +90,14 @@ export function Footer() {
           </div>
         </div>
 
-          <div className="mt-12 pt-6 border-t border-gold/10 flex flex-col sm:flex-row justify-between gap-3 text-xs text-gold/70">
-            <div>© {new Date().getFullYear()} St. Mary's School, Hisar. All rights reserved.</div>
-            <div className="flex gap-5">
-              <Link to="/disclosure" className="hover:text-white">Mandatory Disclosure</Link>
-              <a href="#" className="hover:text-white">Privacy</a>
-              <a href="#" className="hover:text-white">Terms</a>
-            </div>
+        <div className="mt-12 pt-6 border-t border-gold/10 flex flex-col sm:flex-row justify-between gap-3 text-xs text-gold/70">
+          <div>© {new Date().getFullYear()} St. Mary's School, Hisar. All rights reserved.</div>
+          <div className="flex gap-5">
+            <Link to="/disclosure" className="hover:text-white">Mandatory Disclosure</Link>
+            <a href="#" className="hover:text-white">Privacy</a>
+            <a href="#" className="hover:text-white">Terms</a>
           </div>
+        </div>
       </div>
     </footer>
   );
