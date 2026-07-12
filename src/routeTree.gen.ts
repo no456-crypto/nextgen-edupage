@@ -16,6 +16,7 @@ import { Route as FacultyRouteImport } from './routes/faculty'
 import { Route as DownloadsRouteImport } from './routes/downloads'
 import { Route as DisclosureRouteImport } from './routes/disclosure'
 import { Route as DateSheetRouteImport } from './routes/date-sheet'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CareersRouteImport } from './routes/careers'
 import { Route as ActivitiesRouteImport } from './routes/activities'
 import { Route as IndexRouteImport } from './routes/index'
@@ -83,6 +84,11 @@ const DisclosureRoute = DisclosureRouteImport.update({
 const DateSheetRoute = DateSheetRouteImport.update({
   id: '/date-sheet',
   path: '/date-sheet',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CareersRoute = CareersRouteImport.update({
@@ -256,6 +262,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/activities': typeof ActivitiesRoute
   '/careers': typeof CareersRoute
+  '/contact': typeof ContactRoute
   '/date-sheet': typeof DateSheetRoute
   '/disclosure': typeof DisclosureRoute
   '/downloads': typeof DownloadsRoute
@@ -298,6 +305,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/activities': typeof ActivitiesRoute
   '/careers': typeof CareersRoute
+  '/contact': typeof ContactRoute
   '/date-sheet': typeof DateSheetRoute
   '/disclosure': typeof DisclosureRoute
   '/downloads': typeof DownloadsRoute
@@ -341,6 +349,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/activities': typeof ActivitiesRoute
   '/careers': typeof CareersRoute
+  '/contact': typeof ContactRoute
   '/date-sheet': typeof DateSheetRoute
   '/disclosure': typeof DisclosureRoute
   '/downloads': typeof DownloadsRoute
@@ -385,6 +394,7 @@ export interface FileRouteTypes {
     | '/'
     | '/activities'
     | '/careers'
+    | '/contact'
     | '/date-sheet'
     | '/disclosure'
     | '/downloads'
@@ -427,6 +437,7 @@ export interface FileRouteTypes {
     | '/'
     | '/activities'
     | '/careers'
+    | '/contact'
     | '/date-sheet'
     | '/disclosure'
     | '/downloads'
@@ -469,6 +480,7 @@ export interface FileRouteTypes {
     | '/'
     | '/activities'
     | '/careers'
+    | '/contact'
     | '/date-sheet'
     | '/disclosure'
     | '/downloads'
@@ -512,6 +524,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ActivitiesRoute: typeof ActivitiesRoute
   CareersRoute: typeof CareersRoute
+  ContactRoute: typeof ContactRoute
   DateSheetRoute: typeof DateSheetRoute
   DisclosureRoute: typeof DisclosureRoute
   DownloadsRoute: typeof DownloadsRoute
@@ -600,6 +613,13 @@ declare module '@tanstack/react-router' {
       path: '/date-sheet'
       fullPath: '/date-sheet'
       preLoaderRoute: typeof DateSheetRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/careers': {
@@ -840,6 +860,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ActivitiesRoute: ActivitiesRoute,
   CareersRoute: CareersRoute,
+  ContactRoute: ContactRoute,
   DateSheetRoute: DateSheetRoute,
   DisclosureRoute: DisclosureRoute,
   DownloadsRoute: DownloadsRoute,
@@ -881,3 +902,12 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { createStart } from '@tanstack/react-start'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+  }
+}
