@@ -17,6 +17,7 @@ import scienceImg from "@/assets/science-lab.jpg";
 import sportsImg from "@/assets/sports.jpg";
 import libraryImg from "@/assets/library.jpg";
 import culturalImg from "@/assets/cultural.jpg";
+import principalPhoto from "@/assets/principal.jpeg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
