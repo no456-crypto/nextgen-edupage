@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, PersonCard } from "@/components/site/SimplePage";
+import principalPhoto from "@/assets/principal.jpeg.asset.json";
 
 export const Route = createFileRoute("/about/principal")({
   head: () => ({ meta: [{ title: "Principal's Message — St. Mary's School, Hisar" }] }),
@@ -10,6 +11,7 @@ export const Route = createFileRoute("/about/principal")({
         role="Principal · M.Sc., B.Ed."
         initials="SM"
         color="gold"
+        photo={principalPhoto.url}
         message={`The learning of a child involves and revolves around an effective partnership between home and school. The information on this website will give you the answer to many of your questions. We also know that learning is social and in this context, we encourage you to come and speak to us in person for a more detailed perspective.
 
 We value regular contact with parents/guardians and regard the home-school partnership as an essential part of the education process. We are always looking for new ways to involve parents in the smooth running of the school and are always open to refreshing views and suggestions which can add more value to the students of our school.
