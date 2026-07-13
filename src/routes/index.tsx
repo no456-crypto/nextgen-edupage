@@ -328,9 +328,11 @@ function Home() {
                 "Education is not the filling of a pail, but the lighting of a fire. At Saint Mary's, we tend that fire — patiently, joyfully — every single day."
               </p>
               <div className="mt-8 flex items-center gap-4">
-                <div className="h-12 w-12 rounded-full bg-cream/20 grid place-items-center font-display text-lg">
-                  Dr
-                </div>
+                <img
+                  src={principalPhoto.url}
+                  alt="Mrs. Shailly Mehta, Principal"
+                  className="h-14 w-14 rounded-full object-cover ring-2 ring-gold/60"
+                />
                 <div>
                   <div className="font-medium">Shaily Mehta</div>
                   <div className="text-sm text-cream/85">Principal · Saint Mary's School</div>
