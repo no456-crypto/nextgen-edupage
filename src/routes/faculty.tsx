@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage } from "@/components/site/SimplePage";
+import staffPhoto from "@/assets/staff.jpg.asset.json";
 
 type Person = { n: string; q: string; r: string; e: string };
 
@@ -144,6 +145,17 @@ export const Route = createFileRoute("/faculty")({
       description="The faculty at SMS comprises 104+ well-qualified, learned and empathetic teachers with a desire to share the love of their subject with the students."
       breadcrumbs={[{ label: "Home", to: "/" }, { label: "Faculty" }]}
     >
+      <figure className="mb-12 rounded-3xl overflow-hidden border border-border bg-card shadow-soft">
+        <img
+          src={staffPhoto.url}
+          alt="Faculty and staff of St. Mary's School, Hisar"
+          className="w-full h-auto object-cover"
+          loading="lazy"
+        />
+        <figcaption className="px-5 py-4 text-sm text-muted-foreground text-center">
+          The Saint Mary's School faculty — 104+ educators dedicated to nurturing every child.
+        </figcaption>
+      </figure>
       <p className="text-foreground/80 max-w-3xl mb-12">
         We are fortunate to have teachers who are eager to improvise and adapt to new challenges and demands of today's
         competitive world. Creativity and innovation are the benchmarks in the field of pedagogy and we continuously

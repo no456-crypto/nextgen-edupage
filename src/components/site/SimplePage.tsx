@@ -63,16 +63,26 @@ export function CalloutCard({ title, items, to, ctaLabel }: { title: string; ite
 }
 
 export function PersonCard({
-  name, role, initials, message, color = "primary",
-}: { name: string; role: string; initials: string; message: string; color?: "primary" | "gold" }) {
+  name, role, initials, message, color = "primary", photo,
+}: { name: string; role: string; initials: string; message: string; color?: "primary" | "gold"; photo?: string }) {
   return (
     <div className="rounded-2xl border border-border bg-card overflow-hidden">
-      <div className={`p-6 ${color === "primary" ? "bg-primary-soft" : "bg-gold/15"}`}>
-        <div className={`h-16 w-16 rounded-full grid place-items-center font-display text-xl ${color === "primary" ? "bg-primary text-primary-foreground" : "bg-gold text-gold-foreground"}`}>
-          {initials}
+      <div className={`p-6 flex flex-col sm:flex-row gap-6 items-start ${color === "primary" ? "bg-primary-soft" : "bg-gold/15"}`}>
+        {photo ? (
+          <img
+            src={photo}
+            alt={name}
+            className="h-40 w-40 sm:h-48 sm:w-48 rounded-2xl object-cover shrink-0 shadow-soft"
+          />
+        ) : (
+          <div className={`h-16 w-16 rounded-full grid place-items-center font-display text-xl shrink-0 ${color === "primary" ? "bg-primary text-primary-foreground" : "bg-gold text-gold-foreground"}`}>
+            {initials}
+          </div>
+        )}
+        <div className="min-w-0">
+          <div className="font-display text-xl">{name}</div>
+          <div className="text-sm text-muted-foreground">{role}</div>
         </div>
-        <div className="mt-4 font-display text-xl">{name}</div>
-        <div className="text-sm text-muted-foreground">{role}</div>
       </div>
       <div className="p-6 text-sm leading-relaxed text-foreground/80 whitespace-pre-line">{message}</div>
     </div>
