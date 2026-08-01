@@ -188,7 +188,7 @@ export function Header() {
               {NAV.map((item) =>
                 item.children ? (
                   <details key={item.label} className="group">
-                    <summary className="flex items-center justify-between px-3 py-2.5 text-sm font-medium cursor-pointer rounded-lg hover:bg-muted">
+                    <summary className="flex items-center justify-between px-3 py-2.5 text-sm font-medium cursor-pointer rounded-lg text-white hover:bg-white/10">
                       {item.label}
                       <ChevronDown className="h-4 w-4 group-open:rotate-180 transition-transform" />
                     </summary>
@@ -198,10 +198,7 @@ export function Header() {
                           key={c.to}
                           to={c.to}
                           onClick={() => setMobileOpen(false)}
-                          className={cn(
-                            "block rounded-md px-3 py-2 text-sm transition-colors",
-                            scrolled ? "text-muted-foreground hover:text-primary" : "text-white/80 hover:text-white"
-                          )}
+                          className="block rounded-md px-3 py-2 text-sm transition-colors text-white/80 hover:text-white hover:bg-white/10"
                         >
                           {c.label}
                         </Link>
@@ -213,7 +210,7 @@ export function Header() {
                     key={item.label}
                     to={item.to!}
                     onClick={() => setMobileOpen(false)}
-                    className="block rounded-lg px-3 py-2.5 text-sm font-medium hover:bg-muted"
+                    className="block rounded-lg px-3 py-2.5 text-sm font-medium text-white hover:bg-white/10"
                   >
                     {item.label}
                   </Link>
