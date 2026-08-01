@@ -91,21 +91,16 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const linkBase = scrolled
-    ? "text-foreground/85 hover:text-primary"
-    : "text-white/90 hover:text-white";
+  const linkBase = "text-white/90 hover:text-white";
 
   return (
     <header
       className={cn(
-        "fixed top-0 inset-x-0 z-50 transition-all duration-500",
-        scrolled
-          ? "bg-background/75 dark:bg-background/65 backdrop-blur-2xl backdrop-saturate-150 border-b border-border/40 shadow-soft text-foreground"
-          : "bg-gradient-to-b from-black/60 via-black/20 to-transparent border-b border-white/10 text-white"
+        "fixed top-0 inset-x-0 z-50 transition-all duration-500 bg-ink/80 backdrop-blur-2xl backdrop-saturate-150 border-b border-white/10 text-white shadow-soft"
       )}
     >
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
-        <div className={cn("flex items-center justify-between gap-4 transition-all duration-500", scrolled ? "h-12 lg:h-14" : "h-14 lg:h-20")}>
+        <div className={cn("flex items-center justify-between gap-4 transition-all duration-500 h-14 lg:h-16")}>
           <Link to="/" className="flex items-center gap-2.5 shrink-0 group">
             <div className="h-9 w-9 rounded-xl bg-gradient-emerald grid place-items-center shadow-glow group-hover:scale-105 transition-transform">
               <GraduationCap className="h-4.5 w-4.5 text-primary-foreground" />
