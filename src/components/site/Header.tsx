@@ -126,7 +126,7 @@ export function Header() {
                   <Link
                     to={item.to}
                     className={cn("px-3 py-2 text-sm font-medium transition-colors rounded-md", linkBase)}
-                    activeProps={{ className: scrolled ? "text-primary" : "text-white" }}
+                    activeProps={{ className: "text-primary" }}
                     activeOptions={{ exact: item.to === "/" }}
                   >
                     {item.label}
