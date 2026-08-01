@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Menu, X, ChevronDown, GraduationCap, Search } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { SmartSearch } from "./SmartSearch";
