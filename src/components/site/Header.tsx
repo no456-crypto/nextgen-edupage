@@ -159,12 +159,7 @@ export function Header() {
           <div className="flex items-center gap-2">
             <button
               onClick={() => setSearchOpen(true)}
-              className={cn(
-                "inline-flex items-center gap-2 rounded-full border px-3 py-2 text-xs transition",
-                scrolled
-                  ? "border-border/70 bg-background/60 text-muted-foreground hover:text-foreground hover:bg-background"
-                  : "border-white/30 bg-white/10 text-white/80 hover:text-white hover:bg-white/15"
-              )}
+              className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-3 py-2 text-xs transition text-white/80 hover:text-white hover:bg-white/15"
               aria-label="Search"
             >
               <Search className="h-3.5 w-3.5" />
