@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Menu, X, ChevronDown, GraduationCap, Search } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { SmartSearch } from "./SmartSearch";
@@ -79,40 +79,27 @@ const NAV: NavItem[] = [
 ];
 
 export function Header() {
-  const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const [searchOpen, setSearchOpen] = useState(false);
 
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
-  const linkBase = scrolled
-    ? "text-foreground/85 hover:text-primary"
-    : "text-white/90 hover:text-white";
+  const linkBase = "text-white/90 hover:text-white";
 
   return (
     <header
       className={cn(
-        "fixed top-0 inset-x-0 z-50 transition-all duration-500",
-        scrolled
-          ? "bg-background/75 dark:bg-background/65 backdrop-blur-2xl backdrop-saturate-150 border-b border-border/40 shadow-soft text-foreground"
-          : "bg-gradient-to-b from-black/60 via-black/20 to-transparent border-b border-white/10 text-white"
+        "fixed top-0 inset-x-0 z-50 transition-all duration-500 bg-ink/80 backdrop-blur-2xl backdrop-saturate-150 border-b border-white/10 text-white shadow-soft"
       )}
     >
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
-        <div className={cn("flex items-center justify-between gap-4 transition-all duration-500", scrolled ? "h-12 lg:h-14" : "h-14 lg:h-20")}>
+        <div className={cn("flex items-center justify-between gap-4 transition-all duration-500 h-14 lg:h-16")}>
           <Link to="/" className="flex items-center gap-2.5 shrink-0 group">
             <div className="h-9 w-9 rounded-xl bg-gradient-emerald grid place-items-center shadow-glow group-hover:scale-105 transition-transform">
               <GraduationCap className="h-4.5 w-4.5 text-primary-foreground" />
             </div>
             <div className="leading-tight">
-              <div className="font-display text-base tracking-tight">St. Mary's School</div>
-              <div className={cn("text-[9px] uppercase tracking-[0.22em]", scrolled ? "text-muted-foreground" : "text-white/65")}>
+              <div className="font-display text-base tracking-tight text-white">St. Mary's School</div>
+              <div className="text-[9px] uppercase tracking-[0.22em] text-white/65">
                 Hisar · CBSE
               </div>
             </div>
@@ -131,7 +118,7 @@ export function Header() {
                   <Link
                     to={item.to}
                     className={cn("px-3 py-2 text-sm font-medium transition-colors rounded-md", linkBase)}
-                    activeProps={{ className: scrolled ? "text-primary" : "text-white" }}
+                    activeProps={{ className: "text-primary" }}
                     activeOptions={{ exact: item.to === "/" }}
                   >
                     {item.label}
@@ -144,12 +131,12 @@ export function Header() {
                 )}
                 {item.children && openMenu === item.label && (
                   <div className="absolute top-full left-0 pt-2 animate-fade-in">
-                    <div className="min-w-56 rounded-2xl bg-card/95 backdrop-blur-xl border border-border shadow-glow p-2">
+                    <div className="min-w-56 rounded-2xl bg-ink/95 backdrop-blur-xl border border-white/15 shadow-glow p-2">
                       {item.children.map((c) => (
                         <Link
                           key={c.to}
                           to={c.to}
-                          className="block rounded-lg px-3 py-2 text-sm text-foreground/85 hover:bg-primary-soft hover:text-primary transition-colors"
+                          className="block rounded-lg px-3 py-2 text-sm text-cream/85 hover:bg-primary/30 hover:text-white transition-colors"
                         >
                           {c.label}
                         </Link>
@@ -164,12 +151,7 @@ export function Header() {
           <div className="flex items-center gap-2">
             <button
               onClick={() => setSearchOpen(true)}
-              className={cn(
-                "inline-flex items-center gap-2 rounded-full border px-3 py-2 text-xs transition",
-                scrolled
-                  ? "border-border/70 bg-background/60 text-muted-foreground hover:text-foreground hover:bg-background"
-                  : "border-white/30 bg-white/10 text-white/80 hover:text-white hover:bg-white/15"
-              )}
+              className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-3 py-2 text-xs transition text-white/80 hover:text-white hover:bg-white/15"
               aria-label="Search"
             >
               <Search className="h-3.5 w-3.5" />
@@ -183,7 +165,7 @@ export function Header() {
               Apply Online
             </Link>
             <button
-              className="xl:hidden inline-flex h-9 w-9 items-center justify-center rounded-lg hover:bg-muted"
+              className="xl:hidden inline-flex h-9 w-9 items-center justify-center rounded-lg text-white hover:bg-white/10"
               onClick={() => setMobileOpen((v) => !v)}
               aria-label="Menu"
             >
@@ -198,7 +180,7 @@ export function Header() {
               {NAV.map((item) =>
                 item.children ? (
                   <details key={item.label} className="group">
-                    <summary className="flex items-center justify-between px-3 py-2.5 text-sm font-medium cursor-pointer rounded-lg hover:bg-muted">
+                    <summary className="flex items-center justify-between px-3 py-2.5 text-sm font-medium cursor-pointer rounded-lg text-white hover:bg-white/10">
                       {item.label}
                       <ChevronDown className="h-4 w-4 group-open:rotate-180 transition-transform" />
                     </summary>
@@ -208,10 +190,7 @@ export function Header() {
                           key={c.to}
                           to={c.to}
                           onClick={() => setMobileOpen(false)}
-                          className={cn(
-                            "block rounded-md px-3 py-2 text-sm transition-colors",
-                            scrolled ? "text-muted-foreground hover:text-primary" : "text-white/80 hover:text-white"
-                          )}
+                          className="block rounded-md px-3 py-2 text-sm transition-colors text-white/80 hover:text-white hover:bg-white/10"
                         >
                           {c.label}
                         </Link>
@@ -223,7 +202,7 @@ export function Header() {
                     key={item.label}
                     to={item.to!}
                     onClick={() => setMobileOpen(false)}
-                    className="block rounded-lg px-3 py-2.5 text-sm font-medium hover:bg-muted"
+                    className="block rounded-lg px-3 py-2.5 text-sm font-medium text-white hover:bg-white/10"
                   >
                     {item.label}
                   </Link>
