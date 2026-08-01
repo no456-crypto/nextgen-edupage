@@ -139,12 +139,12 @@ export function Header() {
                 )}
                 {item.children && openMenu === item.label && (
                   <div className="absolute top-full left-0 pt-2 animate-fade-in">
-                    <div className="min-w-56 rounded-2xl bg-card/95 backdrop-blur-xl border border-border shadow-glow p-2">
+                    <div className="min-w-56 rounded-2xl bg-ink/95 backdrop-blur-xl border border-white/15 shadow-glow p-2">
                       {item.children.map((c) => (
                         <Link
                           key={c.to}
                           to={c.to}
-                          className="block rounded-lg px-3 py-2 text-sm text-foreground/85 hover:bg-primary-soft hover:text-primary transition-colors"
+                          className="block rounded-lg px-3 py-2 text-sm text-cream/85 hover:bg-primary/30 hover:text-white transition-colors"
                         >
                           {c.label}
                         </Link>
