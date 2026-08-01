@@ -48,16 +48,16 @@ function Home() {
   return (
     <SiteLayout>
       {/* ARCHITECTURAL HERO — dimensional school image frame */}
-      <section className="relative min-h-screen flex flex-col overflow-hidden bg-ink pt-28 pb-16 lg:pt-32 lg:pb-24">
+      <section className="relative min-h-screen flex flex-col overflow-hidden bg-cream pt-28 pb-16 lg:pt-32 lg:pb-24">
         {/* Atmospheric depth blurs */}
         <div aria-hidden className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute -top-24 -left-24 w-[520px] h-[520px] rounded-full bg-primary/30 blur-3xl opacity-70 animate-pulse-glow" />
-          <div className="absolute -bottom-24 -right-24 w-[520px] h-[520px] rounded-full bg-gold/25 blur-3xl opacity-70 animate-pulse-glow" style={{ animationDelay: "3s" }} />
+          <div className="absolute -top-24 -left-24 w-[520px] h-[520px] rounded-full bg-primary/12 blur-3xl opacity-70 animate-pulse-glow" />
+          <div className="absolute -bottom-24 -right-24 w-[520px] h-[520px] rounded-full bg-gold/18 blur-3xl opacity-70 animate-pulse-glow" style={{ animationDelay: "3s" }} />
         </div>
 
-        {/* Dimensional framed hero */}
+        {/* Dimensional framed hero — slightly darker beige than the background */}
         <div className="relative z-10 mx-auto w-full max-w-6xl px-4 lg:px-8 flex-1 flex items-center">
-          <div className="w-full bg-ink/60 backdrop-blur-xl rounded-[36px] lg:rounded-[48px] p-3 md:p-5 lg:p-6 shadow-[0_48px_100px_-24px_rgba(0,0,0,0.6)] border border-primary/30">
+          <div className="w-full bg-secondary rounded-[36px] lg:rounded-[48px] p-3 md:p-5 lg:p-6 shadow-[0_48px_100px_-24px_rgba(99,115,51,0.20)] border border-border">
             {/* Image stage */}
             <div className="relative h-[55vh] md:h-[60vh] lg:h-[600px] w-full overflow-hidden rounded-[24px] lg:rounded-[32px] group">
               <img
@@ -65,46 +65,46 @@ function Home() {
                 alt="Saint Mary's School campus"
                 className="absolute inset-0 h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105 animate-blur-in"
               />
-              {/* Cinematic overlays for legibility — dark overlay */}
-              <div aria-hidden className="absolute inset-0 bg-gradient-to-tr from-ink/90 via-ink/45 to-transparent" />
-              <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,rgba(0,0,0,0.7)_0%,transparent_60%)]" />
+              {/* Light warm overlays for legibility */}
+              <div aria-hidden className="absolute inset-0 bg-gradient-to-tr from-cream/92 via-cream/55 to-transparent" />
+              <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,rgba(245,241,228,0.85)_0%,transparent_60%)]" />
 
-              {/* Floating glass badge */}
+              {/* Floating glass badge — a little darker beige */}
               <div className="absolute top-6 right-6 z-20 hidden lg:block">
-                <div className="bg-white/10 backdrop-blur-xl border border-white/20 p-6 rounded-2xl shadow-2xl max-w-[260px] transform hover:rotate-2 transition-transform duration-500">
+                <div className="bg-secondary/90 backdrop-blur-xl border border-border/70 p-6 rounded-2xl shadow-soft max-w-[260px] transform hover:rotate-2 transition-transform duration-500">
                   <div className="flex items-baseline gap-2 mb-1">
-                    <span className="text-3xl font-display text-white">2500+</span>
-                    <span className="text-sm font-semibold text-gold">Students</span>
+                    <span className="text-3xl font-display text-ink">2500+</span>
+                    <span className="text-sm font-semibold text-primary">Students</span>
                   </div>
-                  <div className="h-1 w-10 bg-gold mb-3" />
-                  <p className="text-sm text-cream/90 leading-snug">A thriving CBSE co‑ed community in the heart of Hisar.</p>
+                  <div className="h-1 w-10 bg-primary mb-3" />
+                  <p className="text-sm text-foreground/80 leading-snug">A thriving CBSE co‑ed community in the heart of Hisar.</p>
                 </div>
               </div>
 
               {/* Headline */}
               <div className="absolute inset-0 flex flex-col justify-end p-6 md:p-10 lg:p-16">
-                <div className="max-w-2xl text-cream">
-                  <div className="inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.4em] text-cream/85 animate-fade-in text-shadow">
-                    <span className="h-px w-10 bg-white/90" />
+                <div className="max-w-2xl text-ink">
+                  <div className="inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.4em] text-foreground/65 animate-fade-in">
+                    <span className="h-px w-10 bg-foreground/40" />
                     Est. 1998 · Hisar
-                    <span className="h-px w-10 bg-white/90" />
+                    <span className="h-px w-10 bg-foreground/40" />
                   </div>
-                  <h1 className="mt-6 md:mt-8 font-display font-medium text-white text-[clamp(2.4rem,8vw,7rem)] leading-[0.88] tracking-[-0.045em] animate-fade-up text-shadow-xl">
+                  <h1 className="mt-6 md:mt-8 font-display font-medium text-ink text-[clamp(2.4rem,8vw,7rem)] leading-[0.88] tracking-[-0.045em] animate-fade-up">
                     SHAPING<br />
                     FUTURE<br />
-                    <span className="text-primary italic text-shadow-xl">LEADERS</span>
+                    <span className="text-primary italic">LEADERS</span>
                   </h1>
                   <div className="mt-6 md:mt-8 flex flex-wrap gap-3 animate-fade-up" style={{ animationDelay: "0.3s" }}>
                     <Link
                       to="/admissions/apply"
-                      className="group inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-5 py-2.5 text-xs font-medium tracking-wide hover:bg-primary/90 transition-all duration-300 shadow-glow"
+                      className="group inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-5 py-2.5 text-xs font-medium tracking-wide hover:bg-primary/90 transition-all duration-300 shadow-soft"
                     >
                       Begin Admission
                       <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                     </Link>
                     <Link
                       to="/about"
-                      className="group inline-flex items-center gap-2 rounded-full border border-white/30 backdrop-blur-md px-5 py-2.5 text-xs font-medium tracking-wide text-white hover:border-primary hover:text-primary transition-all duration-300"
+                      className="group inline-flex items-center gap-2 rounded-full border border-ink/20 bg-secondary/70 backdrop-blur-md px-5 py-2.5 text-xs font-medium tracking-wide text-ink hover:border-primary hover:text-primary transition-all duration-300"
                     >
                       Discover Saint Mary's
                     </Link>
@@ -113,9 +113,9 @@ function Home() {
               </div>
             </div>
 
-            {/* Offset stat panel — pops out over the image */}
+            {/* Offset stat panel — a little darker beige, pops out over the image */}
             <div className="relative z-20 -mt-10 md:-mt-12 mx-auto w-full max-w-3xl">
-              <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10 lg:gap-12 bg-ink/80 backdrop-blur-xl px-6 md:px-10 lg:px-12 py-5 md:py-6 rounded-[28px] shadow-glow border border-primary/30">
+              <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10 lg:gap-12 bg-secondary px-6 md:px-10 lg:px-12 py-5 md:py-6 rounded-[28px] shadow-soft border border-border">
                 {[
                   { v: "2500+", l: "Students" },
                   { v: "98%", l: "Success" },
@@ -123,8 +123,8 @@ function Home() {
                   { v: "150+", l: "Faculty" },
                 ].map((s, i) => (
                   <div key={s.l} className="flex flex-col items-center text-center min-w-[80px]">
-                    <div className="font-display text-2xl md:text-3xl lg:text-4xl tracking-tight text-white">{s.v}</div>
-                    <div className="mt-1 text-[10px] uppercase tracking-[0.25em] text-cream/70">{s.l}</div>
+                    <div className="font-display text-2xl md:text-3xl lg:text-4xl tracking-tight text-ink">{s.v}</div>
+                    <div className="mt-1 text-[10px] uppercase tracking-[0.25em] text-muted-foreground">{s.l}</div>
                   </div>
                 ))}
               </div>
