@@ -11,6 +11,16 @@ import img7 from "@/assets/gallery/120.jpg_.asset.json";
 import img8 from "@/assets/gallery/105.jpg_.asset.json";
 import img9 from "@/assets/gallery/104.jpg_.asset.json";
 import img10 from "@/assets/gallery/smshr1.jpg_.asset.json";
+import img11 from "@/assets/gallery/122.jpg.asset.json";
+import img12 from "@/assets/gallery/BH3A6995.jpg.asset.json";
+import img13 from "@/assets/gallery/BH3A6994.jpg.asset.json";
+import img14 from "@/assets/gallery/BH3A6944.jpg.asset.json";
+import img15 from "@/assets/gallery/BH3A6907.jpg.asset.json";
+import img16 from "@/assets/gallery/game4_11252025122524.jpg.asset.json";
+import img17 from "@/assets/gallery/game7_11252025122159.jpg.asset.json";
+import img18 from "@/assets/gallery/2024-4.jpg.asset.json";
+import img19 from "@/assets/gallery/2024-3-3.jpg.asset.json";
+import img20 from "@/assets/gallery/2024-2-3.jpg.asset.json";
 
 const photos = [
   { src: img1.url, caption: "Annual Day — Cultural Performance" },
@@ -23,6 +33,16 @@ const photos = [
   { src: img8.url, caption: "Morning Assembly" },
   { src: img9.url, caption: "Annual School Function" },
   { src: img10.url, caption: "Sports Achievement Recognition" },
+  { src: img11.url, caption: "Excursion Fun — Ride Time" },
+  { src: img12.url, caption: "Harmonium Practice — Music Room" },
+  { src: img13.url, caption: "Keyboard Lesson — Music Room" },
+  { src: img14.url, caption: "Basketball in the School Courtyard" },
+  { src: img15.url, caption: "Senior Students in the Academic Block" },
+  { src: img16.url, caption: "Sahodaya Inter-School Basketball Championship" },
+  { src: img17.url, caption: "Champions — U-17 Girls Basketball" },
+  { src: img18.url, caption: "Rajasthani Folk Dance — Annual Day" },
+  { src: img19.url, caption: "Giddha Performance by Junior Students" },
+  { src: img20.url, caption: "Bhangra Performance in Traditional Attire" },
 ];
 
 export const Route = createFileRoute("/gallery")({

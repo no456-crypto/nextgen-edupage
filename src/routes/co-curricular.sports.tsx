@@ -3,6 +3,9 @@ import { SimplePage, Prose } from "@/components/site/SimplePage";
 import ph1 from "@/assets/gallery/harsita.jpeg_.asset.json";
 import ph2 from "@/assets/gallery/harshita1.jpeg_.asset.json";
 import ph3 from "@/assets/gallery/smshr1.jpg_.asset.json";
+import ph4 from "@/assets/gallery/BH3A6944.jpg.asset.json";
+import ph5 from "@/assets/gallery/game4_11252025122524.jpg.asset.json";
+import ph6 from "@/assets/gallery/game7_11252025122159.jpg.asset.json";
 
 const sports = [
   "Aerobics", "Athletics", "Badminton", "Basketball", "Camping", "Cricket",
@@ -49,6 +52,18 @@ export const Route = createFileRoute("/co-curricular/sports")({
         <figure key="2" className="overflow-hidden rounded-2xl border border-border bg-card">
           <img src={ph3.url} alt="Athletics achievement recognition" loading="lazy" className="aspect-[4/3] w-full object-cover" />
           <figcaption className="p-3 text-xs text-foreground/70">Athletics achievement recognition</figcaption>
+        </figure>
+        <figure key="3" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph4.url} alt="Students playing basketball in the school courtyard" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Basketball practice in the school courtyard</figcaption>
+        </figure>
+        <figure key="4" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph5.url} alt="Sahodaya Inter School Basketball Championship team with trophy" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Sahodaya Inter-School Basketball Championship — U-17 Girls</figcaption>
+        </figure>
+        <figure key="5" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph6.url} alt="Girls basketball team celebrating with the championship trophy" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Champions — celebrating the winning moment</figcaption>
         </figure>
       </div>
       <div className="mt-6 flex flex-wrap gap-2">

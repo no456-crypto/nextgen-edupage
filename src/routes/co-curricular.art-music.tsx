@@ -3,6 +3,11 @@ import { SimplePage, Prose } from "@/components/site/SimplePage";
 import ph1 from "@/assets/gallery/2024-1.jpg_.asset.json";
 import ph2 from "@/assets/gallery/2024-2.jpg_.asset.json";
 import ph3 from "@/assets/gallery/2024-3.jpg_.asset.json";
+import ph4 from "@/assets/gallery/BH3A6994.jpg.asset.json";
+import ph5 from "@/assets/gallery/BH3A6995.jpg.asset.json";
+import ph6 from "@/assets/gallery/2024-4.jpg.asset.json";
+import ph7 from "@/assets/gallery/2024-3-3.jpg.asset.json";
+import ph8 from "@/assets/gallery/2024-2-3.jpg.asset.json";
 
 export const Route = createFileRoute("/co-curricular/art-music")({
   head: () => ({
@@ -44,6 +49,26 @@ export const Route = createFileRoute("/co-curricular/art-music")({
         <figure key="2" className="overflow-hidden rounded-2xl border border-border bg-card">
           <img src={ph3.url} alt="Group cultural performance" loading="lazy" className="aspect-[4/3] w-full object-cover" />
           <figcaption className="p-3 text-xs text-foreground/70">Group cultural performance</figcaption>
+        </figure>
+        <figure key="3" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph4.url} alt="Student playing the keyboard in the school music room" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Keyboard practice in the music room</figcaption>
+        </figure>
+        <figure key="4" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph5.url} alt="Senior student playing the harmonium" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Learning the harmonium</figcaption>
+        </figure>
+        <figure key="5" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph6.url} alt="Students in colourful traditional costume performing a folk dance" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Rajasthani folk dance on Annual Day</figcaption>
+        </figure>
+        <figure key="6" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph7.url} alt="Large group of students performing a Punjabi folk dance on stage" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Giddha performance by junior students</figcaption>
+        </figure>
+        <figure key="7" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph8.url} alt="Young performers with red turbans on stage" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Bhangra performance in traditional attire</figcaption>
         </figure>
       </div>
     </SimplePage>

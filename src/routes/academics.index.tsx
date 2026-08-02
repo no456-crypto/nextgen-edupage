@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose, ProseLayout, CalloutCard } from "@/components/site/SimplePage";
+import studyImg from "@/assets/gallery/BH3A6907.jpg.asset.json";
 
 export const Route = createFileRoute("/academics/")({
   head: () => ({
@@ -25,8 +26,13 @@ export const Route = createFileRoute("/academics/")({
           />
         }
       >
+        <figure className="mb-8 overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={studyImg.url} alt="Senior students reading science textbooks in the academic block" loading="lazy" className="aspect-[16/9] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Senior students at St. Mary's, Hisar</figcaption>
+        </figure>
         <Prose>
           <p>
+
             St. Mary's School nurtures a community of evolving learners by providing engaging educational experiences
             through progressive pedagogical practices. The curriculum focuses on multi-skill, learner-centric
             activities to develop thinking skills, action-oriented abilities and value-based societal sensibilities.
