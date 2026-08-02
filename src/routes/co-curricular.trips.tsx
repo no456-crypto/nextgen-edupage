@@ -36,6 +36,10 @@ export const Route = createFileRoute("/co-curricular/trips")({
           <img src={ph1.url} alt="Heritage village educational trip" loading="lazy" className="aspect-[4/3] w-full object-cover" />
           <figcaption className="p-3 text-xs text-foreground/70">Heritage village educational trip</figcaption>
         </figure>
+        <figure key="1" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph2.url} alt="Students enjoying a toy train ride during a school excursion" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Fun on the ride during a school excursion</figcaption>
+        </figure>
       </div>
     </SimplePage>
   ),
