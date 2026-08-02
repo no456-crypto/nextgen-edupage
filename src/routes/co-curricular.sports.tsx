@@ -3,6 +3,9 @@ import { SimplePage, Prose } from "@/components/site/SimplePage";
 import ph1 from "@/assets/gallery/harsita.jpeg_.asset.json";
 import ph2 from "@/assets/gallery/harshita1.jpeg_.asset.json";
 import ph3 from "@/assets/gallery/smshr1.jpg_.asset.json";
+import ph4 from "@/assets/gallery/BH3A6944.jpg.asset.json";
+import ph5 from "@/assets/gallery/game4_11252025122524.jpg.asset.json";
+import ph6 from "@/assets/gallery/game7_11252025122159.jpg.asset.json";
 
 const sports = [
   "Aerobics", "Athletics", "Badminton", "Basketball", "Camping", "Cricket",
