@@ -57,7 +57,7 @@ function Home() {
 
         {/* Dimensional framed hero — slightly darker beige than the background */}
         <div className="relative z-10 mx-auto w-full max-w-6xl px-4 lg:px-8 flex-1 flex items-center">
-          <div className="w-full bg-secondary rounded-[36px] lg:rounded-[48px] p-3 md:p-5 lg:p-6 shadow-[0_48px_100px_-24px_rgba(99,115,51,0.20)] border border-border">
+          <div className="w-full bg-secondary rounded-[36px] lg:rounded-[48px] p-3 md:p-5 lg:p-6 shadow-[0_48px_100px_-24px_rgba(99,115,51,0.20)] border-2 border-cream">
             {/* Image stage */}
             <div className="relative h-[55vh] md:h-[60vh] lg:h-[600px] w-full overflow-hidden rounded-[24px] lg:rounded-[32px] group">
               <img
