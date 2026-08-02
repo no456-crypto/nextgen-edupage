@@ -53,6 +53,18 @@ export const Route = createFileRoute("/co-curricular/sports")({
           <img src={ph3.url} alt="Athletics achievement recognition" loading="lazy" className="aspect-[4/3] w-full object-cover" />
           <figcaption className="p-3 text-xs text-foreground/70">Athletics achievement recognition</figcaption>
         </figure>
+        <figure key="3" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph4.url} alt="Students playing basketball in the school courtyard" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Basketball practice in the school courtyard</figcaption>
+        </figure>
+        <figure key="4" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph5.url} alt="Sahodaya Inter School Basketball Championship team with trophy" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Sahodaya Inter-School Basketball Championship — U-17 Girls</figcaption>
+        </figure>
+        <figure key="5" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph6.url} alt="Girls basketball team celebrating with the championship trophy" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Champions — celebrating the winning moment</figcaption>
+        </figure>
       </div>
       <div className="mt-6 flex flex-wrap gap-2">
         {sports.map((s) => (
