@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose, ProseLayout, CalloutCard } from "@/components/site/SimplePage";
+import studyImg from "@/assets/gallery/BH3A6907.jpg.asset.json";
 
 export const Route = createFileRoute("/academics/")({
   head: () => ({
