@@ -83,12 +83,12 @@ export function Header() {
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const [searchOpen, setSearchOpen] = useState(false);
 
-  const linkBase = "text-white/90 hover:text-white";
+  const linkBase = "text-ink/75 hover:text-ink";
 
   return (
     <header
       className={cn(
-        "fixed top-0 inset-x-0 z-50 transition-all duration-500 bg-ink/80 backdrop-blur-2xl backdrop-saturate-150 border-b border-white/10 text-white shadow-soft"
+        "fixed top-0 inset-x-0 z-50 transition-all duration-500 bg-cream/85 backdrop-blur-2xl backdrop-saturate-150 border-b border-cream shadow-soft"
       )}
     >
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
@@ -98,8 +98,8 @@ export function Header() {
               <GraduationCap className="h-4.5 w-4.5 text-primary-foreground" />
             </div>
             <div className="leading-tight">
-              <div className="font-display text-base tracking-tight text-white">St. Mary's School</div>
-              <div className="text-[9px] uppercase tracking-[0.22em] text-white/65">
+              <div className="font-display text-base tracking-tight text-ink">St. Mary's School</div>
+              <div className="text-[9px] uppercase tracking-[0.22em] text-muted-foreground">
                 Hisar · CBSE
               </div>
             </div>
@@ -131,12 +131,12 @@ export function Header() {
                 )}
                 {item.children && openMenu === item.label && (
                   <div className="absolute top-full left-0 pt-2 animate-fade-in">
-                    <div className="min-w-56 rounded-2xl bg-ink/95 backdrop-blur-xl border border-white/15 shadow-glow p-2">
+                    <div className="min-w-56 rounded-2xl bg-cream/95 backdrop-blur-xl border border-cream shadow-glow p-2">
                       {item.children.map((c) => (
                         <Link
                           key={c.to}
                           to={c.to}
-                          className="block rounded-lg px-3 py-2 text-sm text-cream/85 hover:bg-primary/30 hover:text-white transition-colors"
+                          className="block rounded-lg px-3 py-2 text-sm text-ink/80 hover:bg-primary/15 hover:text-ink transition-colors"
                         >
                           {c.label}
                         </Link>
@@ -151,7 +151,7 @@ export function Header() {
           <div className="flex items-center gap-2">
             <button
               onClick={() => setSearchOpen(true)}
-              className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-3 py-2 text-xs transition text-white/80 hover:text-white hover:bg-white/15"
+              className="inline-flex items-center gap-2 rounded-full border border-ink/15 bg-ink/5 px-3 py-2 text-xs transition text-ink/70 hover:text-ink hover:bg-ink/10"
               aria-label="Search"
             >
               <Search className="h-3.5 w-3.5" />
@@ -165,7 +165,7 @@ export function Header() {
               Apply Online
             </Link>
             <button
-              className="xl:hidden inline-flex h-9 w-9 items-center justify-center rounded-lg text-white hover:bg-white/10"
+              className="xl:hidden inline-flex h-9 w-9 items-center justify-center rounded-lg text-ink hover:bg-ink/10"
               onClick={() => setMobileOpen((v) => !v)}
               aria-label="Menu"
             >
@@ -180,7 +180,7 @@ export function Header() {
               {NAV.map((item) =>
                 item.children ? (
                   <details key={item.label} className="group">
-                    <summary className="flex items-center justify-between px-3 py-2.5 text-sm font-medium cursor-pointer rounded-lg text-white hover:bg-white/10">
+                    <summary className="flex items-center justify-between px-3 py-2.5 text-sm font-medium cursor-pointer rounded-lg text-ink hover:bg-ink/10">
                       {item.label}
                       <ChevronDown className="h-4 w-4 group-open:rotate-180 transition-transform" />
                     </summary>
@@ -190,7 +190,7 @@ export function Header() {
                           key={c.to}
                           to={c.to}
                           onClick={() => setMobileOpen(false)}
-                          className="block rounded-md px-3 py-2 text-sm transition-colors text-white/80 hover:text-white hover:bg-white/10"
+                          className="block rounded-md px-3 py-2 text-sm transition-colors text-ink/75 hover:text-ink hover:bg-ink/10"
                         >
                           {c.label}
                         </Link>
@@ -202,7 +202,7 @@ export function Header() {
                     key={item.label}
                     to={item.to!}
                     onClick={() => setMobileOpen(false)}
-                    className="block rounded-lg px-3 py-2.5 text-sm font-medium text-white hover:bg-white/10"
+                    className="block rounded-lg px-3 py-2.5 text-sm font-medium text-ink hover:bg-ink/10"
                   >
                     {item.label}
                   </Link>
