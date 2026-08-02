@@ -3,6 +3,11 @@ import { SimplePage, Prose } from "@/components/site/SimplePage";
 import ph1 from "@/assets/gallery/2024-1.jpg_.asset.json";
 import ph2 from "@/assets/gallery/2024-2.jpg_.asset.json";
 import ph3 from "@/assets/gallery/2024-3.jpg_.asset.json";
+import ph4 from "@/assets/gallery/BH3A6994.jpg.asset.json";
+import ph5 from "@/assets/gallery/BH3A6995.jpg.asset.json";
+import ph6 from "@/assets/gallery/2024-4.jpg.asset.json";
+import ph7 from "@/assets/gallery/2024-3-3.jpg.asset.json";
+import ph8 from "@/assets/gallery/2024-2-3.jpg.asset.json";
 
 export const Route = createFileRoute("/co-curricular/art-music")({
   head: () => ({
