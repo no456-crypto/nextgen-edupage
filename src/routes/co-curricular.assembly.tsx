@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
+import ph1 from "@/assets/gallery/105.jpg_.asset.json";
+import ph2 from "@/assets/gallery/205_DSC0135.jfif_.asset.json";
 
 export const Route = createFileRoute("/co-curricular/assembly")({
   head: () => ({
@@ -31,6 +33,16 @@ export const Route = createFileRoute("/co-curricular/assembly")({
           these assemblies.
         </p>
       </Prose>
+      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <figure key="0" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph1.url} alt="Morning Assembly in the school quadrangle" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Morning Assembly in the school quadrangle</figcaption>
+        </figure>
+        <figure key="1" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph2.url} alt="Independence Day march past" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Independence Day march past</figcaption>
+        </figure>
+      </div>
     </SimplePage>
   ),
 });
