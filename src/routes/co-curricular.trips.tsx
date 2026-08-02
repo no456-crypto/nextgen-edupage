@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
+import ph1 from "@/assets/gallery/120.jpg_.asset.json";
 
 export const Route = createFileRoute("/co-curricular/trips")({
   head: () => ({
@@ -29,6 +30,12 @@ export const Route = createFileRoute("/co-curricular/trips")({
           which give the students an opportunity to have a break from their hectic daily schedule.
         </p>
       </Prose>
+      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <figure key="0" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph1.url} alt="Heritage village educational trip" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Heritage village educational trip</figcaption>
+        </figure>
+      </div>
     </SimplePage>
   ),
 });

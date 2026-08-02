@@ -1,5 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
+import ph1 from "@/assets/gallery/2024-1.jpg_.asset.json";
+import ph2 from "@/assets/gallery/2024-2.jpg_.asset.json";
+import ph3 from "@/assets/gallery/2024-3.jpg_.asset.json";
 
 export const Route = createFileRoute("/co-curricular/art-music")({
   head: () => ({
@@ -29,6 +32,20 @@ export const Route = createFileRoute("/co-curricular/art-music")({
           shape a person's growth.
         </p>
       </Prose>
+      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <figure key="0" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph1.url} alt="Folk dance performance on Annual Day" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Folk dance performance on Annual Day</figcaption>
+        </figure>
+        <figure key="1" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph2.url} alt="Young performers in traditional costume" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Young performers in traditional costume</figcaption>
+        </figure>
+        <figure key="2" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph3.url} alt="Group cultural performance" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Group cultural performance</figcaption>
+        </figure>
+      </div>
     </SimplePage>
   ),
 });

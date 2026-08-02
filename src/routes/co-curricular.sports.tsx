@@ -1,5 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
+import ph1 from "@/assets/gallery/harsita.jpeg_.asset.json";
+import ph2 from "@/assets/gallery/harshita1.jpeg_.asset.json";
+import ph3 from "@/assets/gallery/smshr1.jpg_.asset.json";
 
 const sports = [
   "Aerobics", "Athletics", "Badminton", "Basketball", "Camping", "Cricket",
@@ -34,6 +37,20 @@ export const Route = createFileRoute("/co-curricular/sports")({
           education should allow students to build knowledge, skills, positive attitude and personality.
         </p>
       </Prose>
+      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <figure key="0" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph1.url} alt="Representing India on the world stage" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Representing India on the world stage</figcaption>
+        </figure>
+        <figure key="1" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph2.url} alt="U17 World Wrestling Championship podium" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">U17 World Wrestling Championship podium</figcaption>
+        </figure>
+        <figure key="2" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph3.url} alt="Athletics achievement recognition" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Athletics achievement recognition</figcaption>
+        </figure>
+      </div>
       <div className="mt-6 flex flex-wrap gap-2">
         {sports.map((s) => (
           <span key={s} className="rounded-full border border-border bg-card px-4 py-1.5 text-xs">{s}</span>

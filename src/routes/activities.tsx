@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
+import ph1 from "@/assets/gallery/104.jpg_.asset.json";
+import ph2 from "@/assets/gallery/2024-3.jpg_.asset.json";
 
 const calendar = [
   { occasion: "World Health Day", date: "7 Apr 2026", c1_3: "Introduction Activity", c4_6: "Salad Decoration (Art Dept.) Inter House", c7_8: "Healthy Menu Card (Science Dept.) Inter House", c9_10: "" },
@@ -52,6 +54,16 @@ export const Route = createFileRoute("/activities")({
           complement classroom learning with hands-on experience.
         </p>
       </Prose>
+      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <figure key="0" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph1.url} alt="Annual school function grounds" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Annual school function grounds</figcaption>
+        </figure>
+        <figure key="1" className="overflow-hidden rounded-2xl border border-border bg-card">
+          <img src={ph2.url} alt="Cultural performance during the fest" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figcaption className="p-3 text-xs text-foreground/70">Cultural performance during the fest</figcaption>
+        </figure>
+      </div>
       <div className="mt-6 overflow-x-auto rounded-2xl border border-border bg-card">
         <table className="min-w-[900px] w-full text-sm">
           <thead>
