@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
 import ph1 from "@/assets/gallery/120.jpg_.asset.json";
+import ph2 from "@/assets/gallery/122.jpg.asset.json";
 
 export const Route = createFileRoute("/co-curricular/trips")({
   head: () => ({
