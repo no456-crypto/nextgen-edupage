@@ -84,7 +84,7 @@ export const Route = createFileRoute("/contact")({
             <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
               <li className="flex justify-between">
                 <span>Monday – Saturday</span>
-                <span className="font-medium text-foreground">7:45 AM – 2:30 PM</span>
+                <span className="font-medium text-foreground">7:20 AM – 2:30 PM</span>
               </li>
               <li className="flex justify-between">
                 <span>Sunday</span>
