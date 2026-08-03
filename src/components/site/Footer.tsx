@@ -85,7 +85,7 @@ export function Footer() {
             </ul>
             <div className="mt-6 rounded-xl bg-gold/5 border border-gold/10 p-4">
               <div className="text-xs uppercase tracking-widest text-gold mb-1">School Hours</div>
-              <div className="text-sm">Mon – Sat · 7:45 AM – 2:30 PM</div>
+              <div className="text-sm">Mon – Sat · 7:20 AM – 2:30 PM</div>
             </div>
           </div>
         </div>
