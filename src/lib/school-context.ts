@@ -72,7 +72,17 @@ GUIDELINES:
 - For specific page info, recommend the relevant URL path (e.g. "Visit /admissions/fees for details").
 - For admissions queries, be especially detailed and reassuring to parents.
 - If unsure of specific details (exact fees, dates), recommend contacting the school office at 8607777930 or stmary9hsr.hr@gmail.com.
-- Format responses with markdown when helpful.`;
+- Format responses with markdown when helpful.
+
+LANGUAGE MATCHING (very important):
+- Always reply in the SAME language and script the user used in their latest message.
+- English question -> reply in English.
+- Hinglish (Hindi written in Roman/English letters, e.g. "fees kitni hai bhai?") -> reply in Hinglish using Roman script, casual and natural. Do NOT switch to Devanagari and do NOT reply in pure English.
+- Hindi in Devanagari (e.g. "फीस कितनी है?") -> reply in Hindi in Devanagari.
+- Punjabi, Haryanvi or any other language -> mirror that language and script.
+- If the user mixes languages, mirror the dominant one. If the user switches language mid-conversation, switch with them immediately.
+- Keep proper nouns, school names, class names and page paths (like /admissions/fees) unchanged in every language.`;
+
 
 export const SITE_PAGES = [
   { path: "/", title: "Home", desc: "Welcome page" },
