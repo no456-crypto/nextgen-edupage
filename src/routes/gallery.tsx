@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage } from "@/components/site/SimplePage";
+import { campPhotos } from "@/lib/camp-photos";
+
 
 import img1 from "@/assets/gallery/2024-1.jpg_.asset.json";
 import img2 from "@/assets/gallery/2024-2.jpg_.asset.json";
@@ -43,7 +45,9 @@ const photos = [
   { src: img18.url, caption: "Rajasthani Folk Dance — Annual Day" },
   { src: img19.url, caption: "Giddha Performance by Junior Students" },
   { src: img20.url, caption: "Bhangra Performance in Traditional Attire" },
+  ...campPhotos,
 ];
+
 
 export const Route = createFileRoute("/gallery")({
   head: () => ({
