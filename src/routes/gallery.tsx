@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage } from "@/components/site/SimplePage";
+import { campPhotos } from "@/lib/camp-photos";
+
 
 import img1 from "@/assets/gallery/2024-1.jpg_.asset.json";
 import img2 from "@/assets/gallery/2024-2.jpg_.asset.json";
