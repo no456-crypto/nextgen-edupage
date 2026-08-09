@@ -261,6 +261,10 @@ function Home() {
               { src: scienceImg, t: "Science Labs", d: "Hands‑on discovery" },
               { src: libraryImg, t: "The Library", d: "12,000+ titles" },
               { src: sportsImg, t: "Sports", d: "14 disciplines, 6 houses" },
+              { src: musicImg.url, t: "Music & Arts", d: "Harmonium, keyboard & more" },
+              { src: tripImg.url, t: "Adventure Trips", d: "Learning beyond the classroom" },
+              { src: culturalDanceImg.url, t: "Cultural Events", d: "Folk dance & celebrations" },
+              { src: heritageImg.url, t: "Heritage Walks", d: "History comes alive" },
             ].map((c, i) => (
               <div key={c.t} className={`group relative overflow-hidden rounded-2xl shadow-soft ${i === 0 ? "row-span-2 col-span-2 lg:col-span-2 lg:row-span-2 aspect-square" : "aspect-[4/5]"}`}>
                 <img src={c.src} alt={c.t} loading="lazy" width={1280} height={960} className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
