@@ -17,6 +17,11 @@ import scienceImg from "@/assets/science-lab.jpg";
 import sportsImg from "@/assets/sports.jpg";
 import libraryImg from "@/assets/library.jpg";
 import culturalImg from "@/assets/cultural.jpg";
+import musicImg from "@/assets/gallery/BH3A6995.jpg.asset.json";
+import tripImg from "@/assets/gallery/122.jpg.asset.json";
+import culturalDanceImg from "@/assets/gallery/2024-4.jpg.asset.json";
+import heritageImg from "@/assets/gallery/120.jpg_.asset.json";
+import readingImg from "@/assets/gallery/BH3A6907.jpg.asset.json";
 import principalPhoto from "@/assets/principal.jpeg.asset.json";
 
 export const Route = createFileRoute("/")({
@@ -238,6 +243,25 @@ function Home() {
               ))}
             </div>
           </div>
+
+          {/* Photo collage */}
+          <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 lg:gap-5">
+            {[
+              { src: readingImg.url, t: "Academic Focus", d: "Students immersed in learning" },
+              { src: culturalImg, t: "Creative Expression", d: "Art, music & cultural events" },
+              { src: tripImg.url, t: "Field Experiences", d: "Learning beyond four walls" },
+              { src: musicImg.url, t: "Music Practice", d: "Harmonium & keyboard sessions" },
+            ].map((c) => (
+              <div key={c.t} className="group relative overflow-hidden rounded-2xl shadow-soft aspect-[4/3]">
+                <img src={c.src} alt={c.t} loading="lazy" width={800} height={600} className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3 text-cream">
+                  <div className="text-[10px] uppercase tracking-widest text-gold">{c.d}</div>
+                  <div className="font-display text-base mt-0.5">{c.t}</div>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -256,6 +280,10 @@ function Home() {
               { src: scienceImg, t: "Science Labs", d: "Hands‑on discovery" },
               { src: libraryImg, t: "The Library", d: "12,000+ titles" },
               { src: sportsImg, t: "Sports", d: "14 disciplines, 6 houses" },
+              { src: musicImg.url, t: "Music & Arts", d: "Harmonium, keyboard & more" },
+              { src: tripImg.url, t: "Adventure Trips", d: "Learning beyond the classroom" },
+              { src: culturalDanceImg.url, t: "Cultural Events", d: "Folk dance & celebrations" },
+              { src: heritageImg.url, t: "Heritage Walks", d: "History comes alive" },
             ].map((c, i) => (
               <div key={c.t} className={`group relative overflow-hidden rounded-2xl shadow-soft ${i === 0 ? "row-span-2 col-span-2 lg:col-span-2 lg:row-span-2 aspect-square" : "aspect-[4/5]"}`}>
                 <img src={c.src} alt={c.t} loading="lazy" width={1280} height={960} className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
@@ -373,20 +401,35 @@ function Home() {
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <div className="grid sm:grid-cols-3 gap-5">
-            <div className="rounded-2xl border border-border bg-card p-6">
-              <Building2 className="h-5 w-5 text-primary mb-3" />
-              <div className="font-display text-lg">Visit Campus</div>
-              <p className="text-sm text-muted-foreground mt-1">Schedule a guided tour of our 22‑acre campus, by appointment.</p>
+            <div className="rounded-2xl border border-border bg-card overflow-hidden">
+              <div className="relative aspect-[16/9] overflow-hidden">
+                <img src={heroImg} alt="Visit Campus" loading="lazy" width={800} height={450} className="absolute inset-0 h-full w-full object-cover" />
+              </div>
+              <div className="p-6">
+                <Building2 className="h-5 w-5 text-primary mb-3" />
+                <div className="font-display text-lg">Visit Campus</div>
+                <p className="text-sm text-muted-foreground mt-1">Schedule a guided tour of our 22‑acre campus, by appointment.</p>
+              </div>
             </div>
-            <div className="rounded-2xl border border-border bg-card p-6">
-              <BookOpen className="h-5 w-5 text-primary mb-3" />
-              <div className="font-display text-lg">Prospectus</div>
-              <p className="text-sm text-muted-foreground mt-1">Download the school prospectus and curriculum guide for 2025–26.</p>
+            <div className="rounded-2xl border border-border bg-card overflow-hidden">
+              <div className="relative aspect-[16/9] overflow-hidden">
+                <img src={libraryImg} alt="Prospectus" loading="lazy" width={800} height={450} className="absolute inset-0 h-full w-full object-cover" />
+              </div>
+              <div className="p-6">
+                <BookOpen className="h-5 w-5 text-primary mb-3" />
+                <div className="font-display text-lg">Prospectus</div>
+                <p className="text-sm text-muted-foreground mt-1">Download the school prospectus and curriculum guide for 2025–26.</p>
+              </div>
             </div>
-            <div className="rounded-2xl border border-border bg-card p-6">
-              <Music2 className="h-5 w-5 text-primary mb-3" />
-              <div className="font-display text-lg">Talk to us</div>
-              <p className="text-sm text-muted-foreground mt-1">Speak to our admissions team — we'd love to answer your questions.</p>
+            <div className="rounded-2xl border border-border bg-card overflow-hidden">
+              <div className="relative aspect-[16/9] overflow-hidden">
+                <img src={musicImg.url} alt="Talk to us" loading="lazy" width={800} height={450} className="absolute inset-0 h-full w-full object-cover" />
+              </div>
+              <div className="p-6">
+                <Music2 className="h-5 w-5 text-primary mb-3" />
+                <div className="font-display text-lg">Talk to us</div>
+                <p className="text-sm text-muted-foreground mt-1">Speak to our admissions team — we'd love to answer your questions.</p>
+              </div>
             </div>
           </div>
         </div>
