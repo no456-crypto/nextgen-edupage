@@ -17,6 +17,11 @@ import scienceImg from "@/assets/science-lab.jpg";
 import sportsImg from "@/assets/sports.jpg";
 import libraryImg from "@/assets/library.jpg";
 import culturalImg from "@/assets/cultural.jpg";
+import musicImg from "@/assets/gallery/BH3A6995.jpg.asset.json";
+import tripImg from "@/assets/gallery/122.jpg.asset.json";
+import culturalDanceImg from "@/assets/gallery/2024-4.jpg.asset.json";
+import heritageImg from "@/assets/gallery/120.jpg_.asset.json";
+import readingImg from "@/assets/gallery/BH3A6907.jpg.asset.json";
 import principalPhoto from "@/assets/principal.jpeg.asset.json";
 
 export const Route = createFileRoute("/")({
