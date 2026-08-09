@@ -243,6 +243,25 @@ function Home() {
               ))}
             </div>
           </div>
+
+          {/* Photo collage */}
+          <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 lg:gap-5">
+            {[
+              { src: readingImg.url, t: "Academic Focus", d: "Students immersed in learning" },
+              { src: culturalImg, t: "Creative Expression", d: "Art, music & cultural events" },
+              { src: tripImg.url, t: "Field Experiences", d: "Learning beyond four walls" },
+              { src: musicImg.url, t: "Music Practice", d: "Harmonium & keyboard sessions" },
+            ].map((c) => (
+              <div key={c.t} className="group relative overflow-hidden rounded-2xl shadow-soft aspect-[4/3]">
+                <img src={c.src} alt={c.t} loading="lazy" width={800} height={600} className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3 text-cream">
+                  <div className="text-[10px] uppercase tracking-widest text-gold">{c.d}</div>
+                  <div className="font-display text-base mt-0.5">{c.t}</div>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
