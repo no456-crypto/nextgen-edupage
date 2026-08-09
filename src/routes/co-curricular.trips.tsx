@@ -41,6 +41,28 @@ export const Route = createFileRoute("/co-curricular/trips")({
           <figcaption className="p-3 text-xs text-foreground/70">Fun on the ride during a school excursion</figcaption>
         </figure>
       </div>
+
+      <h2 className="mt-14 text-2xl font-semibold tracking-tight">Adventure Camp</h2>
+      <p className="mt-2 max-w-3xl text-sm text-foreground/70">
+        Our residential Adventure Camp puts students outdoors — obstacle courses, rope activities, trails and team
+        challenges that build confidence, resilience and friendship far beyond the classroom.
+      </p>
+      <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {campPhotos.map((p, i) => (
+          <figure key={i} className="group overflow-hidden rounded-2xl border border-border bg-card">
+            <div className="aspect-[4/3] overflow-hidden bg-muted">
+              <img
+                src={p.src}
+                alt={p.caption}
+                loading="lazy"
+                className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+            </div>
+            <figcaption className="p-3 text-xs text-foreground/70">{p.caption}</figcaption>
+          </figure>
+        ))}
+      </div>
     </SimplePage>
   ),
 });
+
