@@ -285,7 +285,7 @@ function Home() {
               { src: culturalDanceImg.url, t: "Cultural Events", d: "Folk dance & celebrations" },
               { src: heritageImg.url, t: "Heritage Walks", d: "History comes alive" },
             ].map((c, i) => (
-              <div key={c.t} className={`group relative overflow-hidden rounded-2xl shadow-soft ${i === 0 ? "row-span-2 col-span-2 lg:col-span-2 lg:row-span-2 aspect-square" : "aspect-[4/5]"}`}>
+              <div key={c.t} className={`group relative overflow-hidden rounded-2xl shadow-soft ${i === 0 ? "row-span-2 col-span-2 lg:col-span-2 lg:row-span-2" : "aspect-[4/5]"}`}>
                 <img src={c.src} alt={c.t} loading="lazy" width={1280} height={960} className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent" />
                 <div className="absolute bottom-4 left-4 right-4 text-cream">
