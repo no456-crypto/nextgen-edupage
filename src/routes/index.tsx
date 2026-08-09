@@ -401,20 +401,35 @@ function Home() {
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <div className="grid sm:grid-cols-3 gap-5">
-            <div className="rounded-2xl border border-border bg-card p-6">
-              <Building2 className="h-5 w-5 text-primary mb-3" />
-              <div className="font-display text-lg">Visit Campus</div>
-              <p className="text-sm text-muted-foreground mt-1">Schedule a guided tour of our 22‑acre campus, by appointment.</p>
+            <div className="rounded-2xl border border-border bg-card overflow-hidden">
+              <div className="relative aspect-[16/9] overflow-hidden">
+                <img src={heroImg} alt="Visit Campus" loading="lazy" width={800} height={450} className="absolute inset-0 h-full w-full object-cover" />
+              </div>
+              <div className="p-6">
+                <Building2 className="h-5 w-5 text-primary mb-3" />
+                <div className="font-display text-lg">Visit Campus</div>
+                <p className="text-sm text-muted-foreground mt-1">Schedule a guided tour of our 22‑acre campus, by appointment.</p>
+              </div>
             </div>
-            <div className="rounded-2xl border border-border bg-card p-6">
-              <BookOpen className="h-5 w-5 text-primary mb-3" />
-              <div className="font-display text-lg">Prospectus</div>
-              <p className="text-sm text-muted-foreground mt-1">Download the school prospectus and curriculum guide for 2025–26.</p>
+            <div className="rounded-2xl border border-border bg-card overflow-hidden">
+              <div className="relative aspect-[16/9] overflow-hidden">
+                <img src={libraryImg} alt="Prospectus" loading="lazy" width={800} height={450} className="absolute inset-0 h-full w-full object-cover" />
+              </div>
+              <div className="p-6">
+                <BookOpen className="h-5 w-5 text-primary mb-3" />
+                <div className="font-display text-lg">Prospectus</div>
+                <p className="text-sm text-muted-foreground mt-1">Download the school prospectus and curriculum guide for 2025–26.</p>
+              </div>
             </div>
-            <div className="rounded-2xl border border-border bg-card p-6">
-              <Music2 className="h-5 w-5 text-primary mb-3" />
-              <div className="font-display text-lg">Talk to us</div>
-              <p className="text-sm text-muted-foreground mt-1">Speak to our admissions team — we'd love to answer your questions.</p>
+            <div className="rounded-2xl border border-border bg-card overflow-hidden">
+              <div className="relative aspect-[16/9] overflow-hidden">
+                <img src={musicImg.url} alt="Talk to us" loading="lazy" width={800} height={450} className="absolute inset-0 h-full w-full object-cover" />
+              </div>
+              <div className="p-6">
+                <Music2 className="h-5 w-5 text-primary mb-3" />
+                <div className="font-display text-lg">Talk to us</div>
+                <p className="text-sm text-muted-foreground mt-1">Speak to our admissions team — we'd love to answer your questions.</p>
+              </div>
             </div>
           </div>
         </div>
