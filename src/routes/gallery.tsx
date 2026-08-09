@@ -45,7 +45,9 @@ const photos = [
   { src: img18.url, caption: "Rajasthani Folk Dance — Annual Day" },
   { src: img19.url, caption: "Giddha Performance by Junior Students" },
   { src: img20.url, caption: "Bhangra Performance in Traditional Attire" },
+  ...campPhotos,
 ];
+
 
 export const Route = createFileRoute("/gallery")({
   head: () => ({
