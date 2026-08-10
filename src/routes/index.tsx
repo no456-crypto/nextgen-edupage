@@ -279,7 +279,7 @@ function Home() {
               { src: classroomImg, t: "Classrooms", d: "Where ideas take shape" },
               { src: scienceImg, t: "Science Labs", d: "Hands‑on discovery" },
               { src: libraryImg, t: "The Library", d: "12,000+ titles" },
-              { src: sportsImg, t: "Sports", d: "14 disciplines, 6 houses" },
+              { src: sportsImg, t: "Sports", d: "4 HOUSES" },
               { src: musicImg.url, t: "Music & Arts", d: "Harmonium, keyboard & more" },
               { src: tripImg.url, t: "Adventure Trips", d: "Learning beyond the classroom" },
               { src: culturalDanceImg.url, t: "Cultural Events", d: "Folk dance & celebrations" },
