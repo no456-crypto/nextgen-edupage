@@ -195,7 +195,7 @@ function Home() {
               { i: Bot, t: "AI Admissions Counsellor", d: "Get instant answers about fees, classes & process — anytime." },
               { i: Rocket, t: "Robotics & STEM Labs", d: "Hands-on AI, IoT, drones and 3D printing from Class VI." },
               { i: Cpu, t: "Smart Classrooms", d: "Interactive panels, adaptive learning and AR-powered lessons." },
-              { i: ShieldCheck, t: "Safe Digital Campus", d: "Biometric attendance, RFID gates and parent-app updates." },
+              { i: ShieldCheck, t: "Safe Digital Campus", d: "guards at gate ,no entry without gate pass" },
             ].map((f) => (
               <div key={f.t} className="group rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur p-6 hover:border-gold/40 hover:bg-white/[0.06] transition">
                 <div className="h-11 w-11 rounded-xl bg-gradient-emerald grid place-items-center shadow-glow group-hover:scale-110 transition">
