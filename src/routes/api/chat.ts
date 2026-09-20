@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SCHOOL_CONTEXT } from "@/lib/school-context";
 
 export const Route = createFileRoute("/api/chat")({
+  staticData: { sitemap: false },
   server: {
     handlers: {
       POST: async ({ request }) => {

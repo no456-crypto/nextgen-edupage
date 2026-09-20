@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SITE_PAGES } from "@/lib/school-context";
 
 export const Route = createFileRoute("/api/smart-search")({
+  staticData: { sitemap: false },
   server: {
     handlers: {
       POST: async ({ request }) => {
