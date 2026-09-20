@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage } from "@/components/site/SimplePage";
 
@@ -9,11 +10,11 @@ const items = [
 ];
 
 export const Route = createFileRoute("/downloads")({
-  head: () => ({
-    meta: [
-      { title: "Downloads — St. Mary's School, Hisar" },
-      { name: "description", content: "Activity Calendar, Fee Structure, Book List and Annual Report — available for download." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/downloads",
+    title: "Downloads — St. Mary's School, Hisar",
+    description: "Activity Calendar, Fee Structure, Book List and Annual Report — available for download.",
   }),
   component: () => (
     <SimplePage eyebrow="Resources" title="Downloads" description="Forms, circulars and reports." breadcrumbs={[{ label: "Home", to: "/" }, { label: "Downloads" }]}>

@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage } from "@/components/site/SimplePage";
 
@@ -37,7 +38,12 @@ const faqs = [
 ];
 
 export const Route = createFileRoute("/admissions/faqs")({
-  head: () => ({ meta: [{ title: "Admission FAQs — St. Mary's School, Hisar" }] }),
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/admissions/faqs",
+    title: "Admission FAQs — St. Mary's School, Hisar",
+    description: "Frequently asked questions about admission to St. Mary's School, Tosham Road, Hisar.",
+  }),
   component: () => (
     <SimplePage eyebrow="Admissions" title="Frequently Asked Questions" breadcrumbs={[{ label: "Admissions" }, { label: "FAQs" }]}>
       <div className="space-y-3 max-w-3xl">

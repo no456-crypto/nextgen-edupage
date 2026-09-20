@@ -1,9 +1,15 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, PersonCard } from "@/components/site/SimplePage";
 import principalPhoto from "@/assets/principal.jpeg.asset.json";
 
 export const Route = createFileRoute("/about/principal")({
-  head: () => ({ meta: [{ title: "Principal's Message — St. Mary's School, Hisar" }] }),
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/about/principal",
+    title: "Principal's Message — St. Mary's School, Hisar",
+    description: "Message from Principal Shaily Mehta of St. Mary's School, Tosham Road, Hisar.",
+  }),
   component: () => (
     <SimplePage eyebrow="Leadership" title="Principal's Message" breadcrumbs={[{ label: "About", to: "/about" }, { label: "Principal" }]}>
       <PersonCard

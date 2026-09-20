@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage } from "@/components/site/SimplePage";
 
@@ -41,11 +42,11 @@ const smsStudentsSeniorSec = [
 ];
 
 export const Route = createFileRoute("/admissions/fees")({
-  head: () => ({
-    meta: [
-      { title: "Fee Structure 2026–27 — Saint Mary's School, Hisar" },
-      { name: "description", content: "Saint Mary's School, Tosham Road, Hisar — official fee structure for the academic session 2026–27, effective 01 April 2026." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/admissions/fees",
+    title: "Fee Structure 2026–27 — Saint Mary's School, Hisar",
+    description: "Saint Mary's School, Tosham Road, Hisar — official fee structure for the academic session 2026–27, effective 01 April 2026.",
   }),
   component: FeesPage,
 });

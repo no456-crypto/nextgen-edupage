@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
 import { campPhotos } from "@/lib/camp-photos";
@@ -6,13 +7,11 @@ import ph1 from "@/assets/gallery/120.jpg_.asset.json";
 import ph2 from "@/assets/gallery/122.jpg.asset.json";
 
 export const Route = createFileRoute("/co-curricular/trips")({
-  head: () => ({
-    meta: [
-      { title: "Trips & Excursions · Co-Curricular · St. Mary's, Hisar" },
-      { name: "description", content: "Educational trips and excursions at St. Mary's expand student horizons and give them practical learning beyond textbooks." },
-      { property: "og:title", content: "Trips & Excursions · St. Mary's, Hisar" },
-      { property: "og:description", content: "Learning beyond the textbook — meticulously planned educational trips." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/co-curricular/trips",
+    title: "Trips & Excursions · Co-Curricular · St. Mary's, Hisar",
+    description: "Educational trips and excursions at St. Mary's expand student horizons and give them practical learning beyond textbooks.",
   }),
   component: () => (
     <SimplePage

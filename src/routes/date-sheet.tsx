@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage } from "@/components/site/SimplePage";
 
@@ -6,11 +7,11 @@ const items = [
 ];
 
 export const Route = createFileRoute("/date-sheet")({
-  head: () => ({
-    meta: [
-      { title: "Exam Date Sheet — St. Mary's School, Hisar" },
-      { name: "description", content: "Latest examination schedules for Periodic, Term and Board examinations." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/date-sheet",
+    title: "Exam Date Sheet — St. Mary's School, Hisar",
+    description: "Latest examination schedules for Periodic, Term and Board examinations.",
   }),
   component: () => (
     <SimplePage eyebrow="Examinations" title="Exam Date Sheet" description="Schedules for upcoming examinations." breadcrumbs={[{ label: "Home", to: "/" }, { label: "Date Sheet" }]}>

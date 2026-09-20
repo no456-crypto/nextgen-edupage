@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
 import ph1 from "@/assets/gallery/harsita.jpeg_.asset.json";
@@ -13,13 +14,11 @@ const sports = [
 ];
 
 export const Route = createFileRoute("/co-curricular/sports")({
-  head: () => ({
-    meta: [
-      { title: "Sports · Co-Curricular · St. Mary's, Hisar" },
-      { name: "description", content: "World-class sports facilities and coaching at St. Mary's — from cricket, football and hockey to badminton, basketball, judo and more." },
-      { property: "og:title", content: "Sports · St. Mary's, Hisar" },
-      { property: "og:description", content: "World-class facilities and coaching across a vast range of sports." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/co-curricular/sports",
+    title: "Sports · Co-Curricular · St. Mary's, Hisar",
+    description: "World-class sports facilities and coaching at St. Mary's — from cricket, football and hockey to badminton, basketball, judo and more.",
   }),
   component: () => (
     <SimplePage

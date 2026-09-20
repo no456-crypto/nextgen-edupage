@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage } from "@/components/site/SimplePage";
 import { FileText, Download } from "lucide-react";
@@ -10,7 +11,12 @@ const reports = [
 ];
 
 export const Route = createFileRoute("/about/annual-report")({
-  head: () => ({ meta: [{ title: "Annual Reports — Saint Mary's" }] }),
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/about/annual-report",
+    title: "Annual Reports — Saint Mary's",
+    description: "Annual reports of St. Mary's School, Tosham Road, Hisar \u2014 a year-by-year record of academics, activities and achievements.",
+  }),
   component: () => (
     <SimplePage eyebrow="About" title="Annual Reports" description="A transparent yearly account of academics, finances, infrastructure and student life." breadcrumbs={[{ label: "About", to: "/about" }, { label: "Annual Report" }]}>
       <div className="grid sm:grid-cols-2 gap-5">

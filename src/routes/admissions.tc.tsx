@@ -1,8 +1,14 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/admissions/tc")({
-  head: () => ({ meta: [{ title: "Transfer Certificate — Saint Mary's" }] }),
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/admissions/tc",
+    title: "Transfer Certificate — Saint Mary's",
+    description: "How to apply for a Transfer Certificate from St. Mary's School, Hisar.",
+  }),
   component: () => (
     <SimplePage eyebrow="Admissions" title="Transfer Certificate" breadcrumbs={[{ label: "Admissions" }, { label: "Transfer Certificate" }]}>
       <Prose>

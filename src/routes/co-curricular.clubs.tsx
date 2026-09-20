@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose, GridList } from "@/components/site/SimplePage";
 import { Sparkles, Calculator, Cpu, BookOpen, HeartHandshake, Trophy, Music2, Palette, Megaphone, MapPin, Shield, Home, Calendar } from "lucide-react";
@@ -282,11 +283,11 @@ const sections = [
 ];
 
 export const Route = createFileRoute("/co-curricular/clubs")({
-  head: () => ({
-    meta: [
-      { title: "Co-Curricular — Clubs, Houses, Sports, NCC/NSS · St. Mary's, Hisar" },
-      { name: "description", content: "Clubs, House System, Trips, Art & Music, Sports, Special Assemblies and NCC/NSS at St. Mary's School, Hisar." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/co-curricular/clubs",
+    title: "Co-Curricular — Clubs, Houses, Sports, NCC/NSS · St. Mary's, Hisar",
+    description: "Clubs, House System, Trips, Art & Music, Sports, Special Assemblies and NCC/NSS at St. Mary's School, Hisar.",
   }),
   component: () => (
     <SimplePage

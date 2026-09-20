@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage } from "@/components/site/SimplePage";
 
@@ -84,11 +85,11 @@ function KV({ rows }: { rows: [string, string][] }) {
 }
 
 export const Route = createFileRoute("/disclosure")({
-  head: () => ({
-    meta: [
-      { title: "Mandatory Public Disclosure — St. Mary's School, Hisar" },
-      { name: "description", content: "CBSE Mandatory Public Disclosure: affiliation, documents, results and infrastructure for St. Mary's School, Hisar." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/disclosure",
+    title: "Mandatory Public Disclosure — St. Mary's School, Hisar",
+    description: "CBSE Mandatory Public Disclosure: affiliation, documents, results and infrastructure for St. Mary's School, Hisar.",
   }),
   component: () => (
     <SimplePage

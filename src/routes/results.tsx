@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
 
@@ -11,11 +12,11 @@ const rows = [
 ];
 
 export const Route = createFileRoute("/results")({
-  head: () => ({
-    meta: [
-      { title: "Results — St. Mary's School, Hisar" },
-      { name: "description", content: "Class X and Class XII CBSE Board results at St. Mary's School, Hisar — three consecutive years of 100% pass." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/results",
+    title: "Results — St. Mary's School, Hisar",
+    description: "Class X and Class XII CBSE Board results at St. Mary's School, Hisar — three consecutive years of 100% pass.",
   }),
   component: () => (
     <SimplePage eyebrow="Academics" title="CBSE Board Results" description="Three consecutive years of 100% pass at both Class X and Class XII." breadcrumbs={[{ label: "Home", to: "/" }, { label: "Results" }]}>

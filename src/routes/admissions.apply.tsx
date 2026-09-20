@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage } from "@/components/site/SimplePage";
 import { useState } from "react";
@@ -18,7 +19,12 @@ const schema = z.object({
 });
 
 export const Route = createFileRoute("/admissions/apply")({
-  head: () => ({ meta: [{ title: "Apply Online — Saint Mary's Admissions" }, { name: "description", content: "Submit your child's online admission application for the 2025–26 session." }] }),
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/admissions/apply",
+    title: "Apply Online — Saint Mary's Admissions",
+    description: "Submit your child's online admission application for the 2025–26 session.",
+  }),
   component: ApplyPage,
 });
 

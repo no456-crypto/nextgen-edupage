@@ -1,8 +1,14 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose, ProseLayout, CalloutCard } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/about/vision")({
-  head: () => ({ meta: [{ title: "Vision & Mission — St. Mary's School, Hisar" }, { name: "description", content: "Our vision and mission — a Centre of Excellence rooted in holistic, inclusive education." }] }),
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/about/vision",
+    title: "Vision & Mission — St. Mary's School, Hisar",
+    description: "Our vision and mission — a Centre of Excellence rooted in holistic, inclusive education.",
+  }),
   component: () => (
     <SimplePage
       eyebrow="About"

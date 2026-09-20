@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage } from "@/components/site/SimplePage";
 import staffPhoto from "@/assets/staff.jpg.asset.json";
@@ -132,11 +133,11 @@ const groups: { title: string; members: Person[] }[] = [
 ];
 
 export const Route = createFileRoute("/faculty")({
-  head: () => ({
-    meta: [
-      { title: "Our Faculty — St. Mary's School, Hisar" },
-      { name: "description", content: "104+ qualified, learned and empathetic teachers across Administration, PGT, TGT, PRT, PET and support staff at St. Mary's, Hisar." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/faculty",
+    title: "Our Faculty — St. Mary's School, Hisar",
+    description: "104+ qualified, learned and empathetic teachers across Administration, PGT, TGT, PRT, PET and support staff at St. Mary's, Hisar.",
   }),
   component: () => (
     <SimplePage

@@ -1,14 +1,13 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/co-curricular/ncc-nss")({
-  head: () => ({
-    meta: [
-      { title: "NCC / NSS · Co-Curricular · St. Mary's, Hisar" },
-      { name: "description", content: "NCC and NSS at St. Mary's — building character, leadership and community service through 'Education Through Service'." },
-      { property: "og:title", content: "NCC / NSS · St. Mary's, Hisar" },
-      { property: "og:description", content: "Education Through Service — building character, leadership and citizenship." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/co-curricular/ncc-nss",
+    title: "NCC / NSS · Co-Curricular · St. Mary's, Hisar",
+    description: "NCC and NSS at St. Mary's — building character, leadership and community service through 'Education Through Service'.",
   }),
   component: () => (
     <SimplePage

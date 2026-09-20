@@ -1,8 +1,14 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose, ProseLayout, CalloutCard } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/academics/environment")({
-  head: () => ({ meta: [{ title: "Learning Environment — St. Mary's School, Hisar" }] }),
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/academics/environment",
+    title: "Learning Environment — St. Mary's School, Hisar",
+    description: "The learning environment at St. Mary's School, Hisar \u2014 classrooms, labs, library and campus facilities.",
+  }),
   component: () => (
     <SimplePage eyebrow="Academics" title="Learning Environment at SMS" breadcrumbs={[{ label: "Academics", to: "/academics" }, { label: "Learning Environment" }]}>
       <ProseLayout sidebar={<CalloutCard title="Facilities" items={["Smart-board classrooms", "Two-lakh sq. ft. campus", "Senior & Junior libraries", "Music & Art rooms", "Indoor & outdoor sports", "CCTV-monitored campus", "Medical room with nurse", "Hygienic canteen"]} to="/about/excellence" ctaLabel="See achievements" />}>

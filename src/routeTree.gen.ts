@@ -9,6 +9,7 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as ResultsRouteImport } from './routes/results'
 import { Route as NewsRouteImport } from './routes/news'
 import { Route as GalleryRouteImport } from './routes/gallery'
@@ -51,6 +52,11 @@ import { Route as AboutChairmanRouteImport } from './routes/about.chairman'
 import { Route as AboutAnnualReportRouteImport } from './routes/about.annual-report'
 import { Route as AboutAimsRouteImport } from './routes/about.aims'
 
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResultsRoute = ResultsRouteImport.update({
   id: '/results',
   path: '/results',
@@ -270,6 +276,7 @@ export interface FileRoutesByFullPath {
   '/gallery': typeof GalleryRoute
   '/news': typeof NewsRoute
   '/results': typeof ResultsRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/about/aims': typeof AboutAimsRoute
   '/about/annual-report': typeof AboutAnnualReportRoute
   '/about/chairman': typeof AboutChairmanRoute
@@ -313,6 +320,7 @@ export interface FileRoutesByTo {
   '/gallery': typeof GalleryRoute
   '/news': typeof NewsRoute
   '/results': typeof ResultsRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/about/aims': typeof AboutAimsRoute
   '/about/annual-report': typeof AboutAnnualReportRoute
   '/about/chairman': typeof AboutChairmanRoute
@@ -357,6 +365,7 @@ export interface FileRoutesById {
   '/gallery': typeof GalleryRoute
   '/news': typeof NewsRoute
   '/results': typeof ResultsRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/about/aims': typeof AboutAimsRoute
   '/about/annual-report': typeof AboutAnnualReportRoute
   '/about/chairman': typeof AboutChairmanRoute
@@ -402,6 +411,7 @@ export interface FileRouteTypes {
     | '/gallery'
     | '/news'
     | '/results'
+    | '/sitemap.xml'
     | '/about/aims'
     | '/about/annual-report'
     | '/about/chairman'
@@ -445,6 +455,7 @@ export interface FileRouteTypes {
     | '/gallery'
     | '/news'
     | '/results'
+    | '/sitemap.xml'
     | '/about/aims'
     | '/about/annual-report'
     | '/about/chairman'
@@ -488,6 +499,7 @@ export interface FileRouteTypes {
     | '/gallery'
     | '/news'
     | '/results'
+    | '/sitemap.xml'
     | '/about/aims'
     | '/about/annual-report'
     | '/about/chairman'
@@ -532,6 +544,7 @@ export interface RootRouteChildren {
   GalleryRoute: typeof GalleryRoute
   NewsRoute: typeof NewsRoute
   ResultsRoute: typeof ResultsRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   AboutAimsRoute: typeof AboutAimsRoute
   AboutAnnualReportRoute: typeof AboutAnnualReportRoute
   AboutChairmanRoute: typeof AboutChairmanRoute
@@ -566,6 +579,13 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/results': {
       id: '/results'
       path: '/results'
@@ -868,6 +888,7 @@ const rootRouteChildren: RootRouteChildren = {
   GalleryRoute: GalleryRoute,
   NewsRoute: NewsRoute,
   ResultsRoute: ResultsRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   AboutAimsRoute: AboutAimsRoute,
   AboutAnnualReportRoute: AboutAnnualReportRoute,
   AboutChairmanRoute: AboutChairmanRoute,

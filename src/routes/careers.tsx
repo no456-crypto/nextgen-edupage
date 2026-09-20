@@ -1,12 +1,13 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/careers")({
-  head: () => ({
-    meta: [
-      { title: "Employment Opportunities — St. Mary's School, Hisar" },
-      { name: "description", content: "Join the St. Mary's faculty and staff team. Current openings and how to apply." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/careers",
+    title: "Employment Opportunities — St. Mary's School, Hisar",
+    description: "Join the St. Mary's faculty and staff team. Current openings and how to apply.",
   }),
   component: () => (
     <SimplePage eyebrow="Work With Us" title="Employment Opportunities" description="Open positions and how to apply." breadcrumbs={[{ label: "Home", to: "/" }, { label: "Careers" }]}>

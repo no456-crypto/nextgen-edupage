@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
 import ph1 from "@/assets/gallery/2024-1.jpg_.asset.json";
@@ -10,13 +11,11 @@ import ph7 from "@/assets/gallery/2024-3-3.jpg.asset.json";
 import ph8 from "@/assets/gallery/2024-2-3.jpg.asset.json";
 
 export const Route = createFileRoute("/co-curricular/art-music")({
-  head: () => ({
-    meta: [
-      { title: "Art & Music · Co-Curricular · St. Mary's, Hisar" },
-      { name: "description", content: "Art and music education at St. Mary's — nurturing creativity through collaborative learning, singing, acting, dance and creative arts." },
-      { property: "og:title", content: "Art & Music · St. Mary's, Hisar" },
-      { property: "og:description", content: "Nurturing creativity through collaborative art, music and dance." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/co-curricular/art-music",
+    title: "Art & Music · Co-Curricular · St. Mary's, Hisar",
+    description: "Art and music education at St. Mary's — nurturing creativity through collaborative learning, singing, acting, dance and creative arts.",
   }),
   component: () => (
     <SimplePage

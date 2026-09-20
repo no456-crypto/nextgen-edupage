@@ -1,14 +1,13 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, ProseLayout, Prose, CalloutCard, Stat } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/about/")({
-  head: () => ({
-    meta: [
-      { title: "About Us — St. Mary's School, Hisar" },
-      { name: "description", content: "St. Mary's School, Tosham Road, Hisar — a CBSE co-educational institution offering Humanities, Science and Commerce, guided by the National Education Policy." },
-      { property: "og:title", content: "About St. Mary's School, Hisar" },
-      { property: "og:description", content: "A co-educational CBSE school dedicated to academic excellence and holistic growth." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/about/",
+    title: "About Us — St. Mary's School, Hisar",
+    description: "St. Mary's School, Tosham Road, Hisar — a CBSE co-educational institution offering Humanities, Science and Commerce, guided by the National Education Policy.",
   }),
   component: () => (
     <SimplePage

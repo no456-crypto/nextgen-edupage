@@ -1,13 +1,14 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose, ProseLayout, CalloutCard } from "@/components/site/SimplePage";
 import studyImg from "@/assets/gallery/BH3A6907.jpg.asset.json";
 
 export const Route = createFileRoute("/academics/")({
-  head: () => ({
-    meta: [
-      { title: "Academics Overview — St. Mary's School, Hisar" },
-      { name: "description", content: "Progressive, learner-centric pedagogy spanning Primary, Middle and Senior School at St. Mary's, Hisar." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/academics/",
+    title: "Academics Overview — St. Mary's School, Hisar",
+    description: "Progressive, learner-centric pedagogy spanning Primary, Middle and Senior School at St. Mary's, Hisar.",
   }),
   component: () => (
     <SimplePage
