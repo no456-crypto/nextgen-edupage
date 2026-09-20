@@ -1,6 +1,8 @@
 import { Outlet, Link, createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
 
+import { SITE_NAME, SITE_URL } from "@/lib/seo";
 import appCss from "../styles.css?url";
+
 
 function NotFoundComponent() {
   return (
