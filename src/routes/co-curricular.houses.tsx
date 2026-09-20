@@ -1,16 +1,15 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
 
 const houses = ["Venus", "Jupiter", "Mars", "Neptune"];
 
 export const Route = createFileRoute("/co-curricular/houses")({
-  head: () => ({
-    meta: [
-      { title: "House System · Co-Curricular · St. Mary's, Hisar" },
-      { name: "description", content: "Four houses — Venus, Jupiter, Mars and Neptune — power a spirited calendar of inter-house competitions at St. Mary's." },
-      { property: "og:title", content: "House System · St. Mary's, Hisar" },
-      { property: "og:description", content: "Venus, Jupiter, Mars and Neptune — a year of spirited inter-house competition." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/co-curricular/houses",
+    title: "House System · Co-Curricular · St. Mary's, Hisar",
+    description: "Four houses — Venus, Jupiter, Mars and Neptune — power a spirited calendar of inter-house competitions at St. Mary's.",
   }),
   component: () => (
     <SimplePage

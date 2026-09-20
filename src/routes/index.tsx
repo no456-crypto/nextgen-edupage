@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 import {
@@ -25,18 +26,11 @@ import readingImg from "@/assets/gallery/BH3A6907.jpg.asset.json";
 import principalPhoto from "@/assets/principal.jpeg.asset.json";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Saint Mary's School — Hisar | CBSE Co‑Ed" },
-      {
-        name: "description",
-        content:
-          "A modern CBSE co‑educational school in Hisar nurturing curiosity, character and leadership. Admissions open for 2025–26. Apply online today.",
-      },
-      { property: "og:title", content: "Saint Mary's School — Hisar" },
-      { property: "og:description", content: "Where curious minds grow into confident leaders." },
-      { property: "og:image", content: heroImg },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/",
+    title: "Saint Mary's School — Hisar | CBSE Co‑Ed",
+    description: "A modern CBSE co‑educational school in Hisar nurturing curiosity, character and leadership. Admissions open for 2025–26. Apply online today.",
   }),
   component: Home,
 });

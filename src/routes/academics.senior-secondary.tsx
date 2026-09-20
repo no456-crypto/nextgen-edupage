@@ -1,8 +1,14 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose, ProseLayout, CalloutCard } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/academics/senior-secondary")({
-  head: () => ({ meta: [{ title: "Senior Secondary (XI–XII) — St. Mary's School, Hisar" }] }),
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/academics/senior-secondary",
+    title: "Senior Secondary (XI–XII) — St. Mary's School, Hisar",
+    description: "Senior secondary, Classes XI and XII, at St. Mary's School, Hisar \u2014 Science, Commerce and Humanities streams.",
+  }),
   component: () => (
     <SimplePage eyebrow="Academics" title="Senior Secondary · Classes XI & XII" breadcrumbs={[{ label: "Academics", to: "/academics" }, { label: "Senior Secondary" }]}>
       <ProseLayout sidebar={<CalloutCard title="Streams Offered" items={["Science — Medical (PCB)", "Science — Non-Medical (PCM)", "Commerce (with/without Maths)", "Humanities / Arts"]} to="/admissions/procedure" ctaLabel="Admission steps" />}>

@@ -1,15 +1,14 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
 import { MapPin, Phone, Mail, Clock, ExternalLink } from "lucide-react";
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({
-    meta: [
-      { title: "Contact Us · St. Mary's School, Hisar" },
-      { name: "description", content: "Get in touch with St. Mary's School, Tosham Road, Hisar. Phone, email, address and school hours." },
-      { property: "og:title", content: "Contact Us · St. Mary's School, Hisar" },
-      { property: "og:description", content: "Get in touch with St. Mary's School, Tosham Road, Hisar." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/contact",
+    title: "Contact Us · St. Mary's School, Hisar",
+    description: "Get in touch with St. Mary's School, Tosham Road, Hisar. Phone, email, address and school hours.",
   }),
   component: () => (
     <SimplePage

@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, GridList } from "@/components/site/SimplePage";
 
@@ -21,7 +22,12 @@ const members = [
 ];
 
 export const Route = createFileRoute("/about/management")({
-  head: () => ({ meta: [{ title: "School Management Committee — St. Mary's School, Hisar" }] }),
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/about/management",
+    title: "School Management Committee — St. Mary's School, Hisar",
+    description: "The School Management Committee of St. Mary's School, Tosham Road, Hisar.",
+  }),
   component: () => (
     <SimplePage eyebrow="About" title="School Management Committee" description="Our SMC brings together educators, parents and community members committed to the long-term flourishing of the school." breadcrumbs={[{ label: "About", to: "/about" }, { label: "Management" }]}>
       <GridList

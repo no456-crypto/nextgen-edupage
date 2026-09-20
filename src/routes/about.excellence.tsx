@@ -1,8 +1,14 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Stat, Prose } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/about/excellence")({
-  head: () => ({ meta: [{ title: "Academic Excellence — St. Mary's School, Hisar" }] }),
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/about/excellence",
+    title: "Academic Excellence — St. Mary's School, Hisar",
+    description: "Academic excellence at St. Mary's School, Hisar \u2014 results, teaching practice and student achievement.",
+  }),
   component: () => (
     <SimplePage eyebrow="About" title="Academic Excellence" description="Excellence in Academics is the hallmark of any good institution — our results reflect a consistent upward graph." breadcrumbs={[{ label: "About", to: "/about" }, { label: "Academic Excellence" }]}>
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">

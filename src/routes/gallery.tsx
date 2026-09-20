@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage } from "@/components/site/SimplePage";
 import { campPhotos } from "@/lib/camp-photos";
@@ -50,11 +51,11 @@ const photos = [
 
 
 export const Route = createFileRoute("/gallery")({
-  head: () => ({
-    meta: [
-      { title: "Gallery — Saint Mary's School" },
-      { name: "description", content: "Photo gallery from campus life, events, sports and cultural programs at Saint Mary's School, Hisar." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/gallery",
+    title: "Gallery — Saint Mary's School",
+    description: "Photo gallery from campus life, events, sports and cultural programs at Saint Mary's School, Hisar.",
   }),
   component: () => (
     <SimplePage

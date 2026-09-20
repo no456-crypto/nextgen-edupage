@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
 import ph1 from "@/assets/gallery/104.jpg_.asset.json";
@@ -32,13 +33,11 @@ const calendar = [
 ];
 
 export const Route = createFileRoute("/activities")({
-  head: () => ({
-    meta: [
-      { title: "Activity Calendar 2026-27 · St. Mary's, Hisar" },
-      { name: "description", content: "The annual activity calendar at St. Mary's — year-round co-curricular events for every class group, from health and heritage to sports, arts and national observances." },
-      { property: "og:title", content: "Activity Calendar 2026-27 · St. Mary's, Hisar" },
-      { property: "og:description", content: "Year-round co-curricular engagements mapped for every class group." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/activities",
+    title: "Activity Calendar 2026-27 · St. Mary's, Hisar",
+    description: "The annual activity calendar at St. Mary's — year-round co-curricular events for every class group, from health and heritage to sports, arts and national observances.",
   }),
   component: () => (
     <SimplePage

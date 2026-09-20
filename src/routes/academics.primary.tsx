@@ -1,8 +1,14 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose, ProseLayout, CalloutCard } from "@/components/site/SimplePage";
 
 export const Route = createFileRoute("/academics/primary")({
-  head: () => ({ meta: [{ title: "Primary Section (I–V) — St. Mary's School, Hisar" }] }),
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/academics/primary",
+    title: "Primary Section (I–V) — St. Mary's School, Hisar",
+    description: "Primary section, Classes I to V, at St. Mary's School, Hisar \u2014 foundational literacy, numeracy and activity-based learning.",
+  }),
   component: () => (
     <SimplePage eyebrow="Academics" title="Primary Section · Classes I to V" breadcrumbs={[{ label: "Academics", to: "/academics" }, { label: "Primary" }]}>
       <ProseLayout sidebar={<CalloutCard title="At a glance" items={["Classes I to V", "Minimum age for Class I: 6+ years", "Foundational literacy & numeracy", "Active co-curricular calendar", "Special Assemblies & festivals"]} />}>

@@ -1,16 +1,15 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SimplePage, Prose } from "@/components/site/SimplePage";
 import ph1 from "@/assets/gallery/105.jpg_.asset.json";
 import ph2 from "@/assets/gallery/205_DSC0135.jfif_.asset.json";
 
 export const Route = createFileRoute("/co-curricular/assembly")({
-  head: () => ({
-    meta: [
-      { title: "Special Assembly · Co-Curricular · St. Mary's, Hisar" },
-      { name: "description", content: "Morning and Special Assemblies at St. Mary's help students identify talents, set goals and develop leadership, empathy and values." },
-      { property: "og:title", content: "Special Assembly · St. Mary's, Hisar" },
-      { property: "og:description", content: "A platform for values, leadership and cultural expression." },
-    ],
+  staticData: { sitemap: true },
+  head: () => pageHead({
+    path: "/co-curricular/assembly",
+    title: "Special Assembly · Co-Curricular · St. Mary's, Hisar",
+    description: "Morning and Special Assemblies at St. Mary's help students identify talents, set goals and develop leadership, empathy and values.",
   }),
   component: () => (
     <SimplePage
